@@ -1,0 +1,9 @@
+# Core runtime dependencies
+numpy>=1.24.0
+pyzx>=0.10.0
+
+# Optional benchmark & test dependencies (or install via `pip install -e ".[benchmarks,dev]"`)
+# qiskit>=1.4.5
+# pytket>=1.22.0
+# quizx>=0.3.0
+# pytest>=7.0.0

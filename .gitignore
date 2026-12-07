@@ -1,0 +1,34 @@
+# Python environments & bytecode
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Compiled C++11 native extensions (built locally via `pip install -e .` or `scripts/build_native.py`)
+luwu/_luwu_native*.so
+luwu/_luwu_native*.pyd
+luwu/_luwu_native*.dll
+*.o
+*.obj
+*.exp
+*.lib
+*.pdb
+*.exe
+scripts/quartz_cli_official
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*~

@@ -1,0 +1,1715 @@
+{
+  "title": "LuWu Unified 212-Circuit Unitary Benchmark Suite Manifest",
+  "total_circuits": 212,
+  "discovery_81_circuits": 81,
+  "unseen_131_circuits": 131,
+  "repositories": [
+    "AutoQ / VeriQ",
+    "FTCB / MQT / Benchpress",
+    "FastTODD / GUOQ",
+    "HamLib / ATQ / Chemistry",
+    "MQT / Scaling",
+    "Nam / Feynman",
+    "QASMBench",
+    "RevLib",
+    "VOQC / Nam"
+  ],
+  "circuits": [
+    {
+      "name": "feynman_hwb8",
+      "repository": "Nam / Feynman",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 12,
+      "input_gates": 14856,
+      "split": "unseen_131"
+    },
+    {
+      "name": "feynman_gf2^32_mult",
+      "repository": "Nam / Feynman",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 97,
+      "input_gates": 13562,
+      "split": "unseen_131"
+    },
+    {
+      "name": "feynman_mod_adder_1048576",
+      "repository": "Nam / Feynman",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 58,
+      "input_gates": 35990,
+      "split": "unseen_131"
+    },
+    {
+      "name": "feynman_gf2^64_mult",
+      "repository": "Nam / Feynman",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 193,
+      "input_gates": 53691,
+      "split": "unseen_131"
+    },
+    {
+      "name": "feynman_hwb10",
+      "repository": "Nam / Feynman",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 16,
+      "input_gates": 74534,
+      "split": "unseen_131"
+    },
+    {
+      "name": "feynman_gf2^128_mult",
+      "repository": "Nam / Feynman",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 385,
+      "input_gates": 213883,
+      "split": "unseen_131"
+    },
+    {
+      "name": "qasmbench_ghz_n255",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 255,
+      "input_gates": 255,
+      "split": "unseen_131"
+    },
+    {
+      "name": "qasmbench_cat_n260",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 260,
+      "input_gates": 260,
+      "split": "unseen_131"
+    },
+    {
+      "name": "qasmbench_bv_n280",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 280,
+      "input_gates": 712,
+      "split": "unseen_131"
+    },
+    {
+      "name": "qasmbench_swap_test_n361",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 361,
+      "input_gates": 3422,
+      "split": "unseen_131"
+    },
+    {
+      "name": "qasmbench_wstate_n380",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 380,
+      "input_gates": 3033,
+      "split": "unseen_131"
+    },
+    {
+      "name": "qasmbench_ising_n420",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 420,
+      "input_gates": 4614,
+      "split": "unseen_131"
+    },
+    {
+      "name": "qasmbench_adder_n433",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 433,
+      "input_gates": 6769,
+      "split": "unseen_131"
+    },
+    {
+      "name": "qasmbench_qft_n160",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 160,
+      "input_gates": 63760,
+      "split": "unseen_131"
+    },
+    {
+      "name": "qasmbench_QAOA_3SAT_N1000",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 1000,
+      "input_gates": 66137,
+      "split": "unseen_131"
+    },
+    {
+      "name": "cuccaro_128 (258q)",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 258,
+      "input_gates": 4353,
+      "split": "unseen_131"
+    },
+    {
+      "name": "cuccaro_256 (514q)",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 514,
+      "input_gates": 8705,
+      "split": "unseen_131"
+    },
+    {
+      "name": "cuccaro_512 (1026q)",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 1026,
+      "input_gates": 17409,
+      "split": "unseen_131"
+    },
+    {
+      "name": "cuccaro_1000 (2002q)",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 2002,
+      "input_gates": 34001,
+      "split": "unseen_131"
+    },
+    {
+      "name": "tof_128 (255q)",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 255,
+      "input_gates": 3795,
+      "split": "unseen_131"
+    },
+    {
+      "name": "tof_256 (511q)",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 511,
+      "input_gates": 7635,
+      "split": "unseen_131"
+    },
+    {
+      "name": "tof_512 (1023q)",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 1023,
+      "input_gates": 15315,
+      "split": "unseen_131"
+    },
+    {
+      "name": "tof_1000 (1999q)",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 1999,
+      "input_gates": 29955,
+      "split": "unseen_131"
+    },
+    {
+      "name": "trotter_250q_s2",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 250,
+      "input_gates": 8452,
+      "split": "unseen_131"
+    },
+    {
+      "name": "trotter_500q_s2",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 500,
+      "input_gates": 16952,
+      "split": "unseen_131"
+    },
+    {
+      "name": "trotter_1000q_s2",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 1000,
+      "input_gates": 33952,
+      "split": "unseen_131"
+    },
+    {
+      "name": "trotter_2000q_s2",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 2000,
+      "input_gates": 67952,
+      "split": "unseen_131"
+    },
+    {
+      "name": "aqft_256",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 256,
+      "input_gates": 9460,
+      "split": "unseen_131"
+    },
+    {
+      "name": "aqft_512",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 512,
+      "input_gates": 21580,
+      "split": "unseen_131"
+    },
+    {
+      "name": "aqft_1024",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 1024,
+      "input_gates": 48415,
+      "split": "unseen_131"
+    },
+    {
+      "name": "aqft_2048",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 2048,
+      "input_gates": 107245,
+      "split": "unseen_131"
+    },
+    {
+      "name": "qaoa_256q_p2",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 256,
+      "input_gates": 3072,
+      "split": "unseen_131"
+    },
+    {
+      "name": "qaoa_512q_p2",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 512,
+      "input_gates": 6144,
+      "split": "unseen_131"
+    },
+    {
+      "name": "qaoa_1000q_p2",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 1000,
+      "input_gates": 12000,
+      "split": "unseen_131"
+    },
+    {
+      "name": "qaoa_2000q_p2",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 2000,
+      "input_gates": 24000,
+      "split": "unseen_131"
+    },
+    {
+      "name": "bv_512",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 512,
+      "input_gates": 1790,
+      "split": "unseen_131"
+    },
+    {
+      "name": "bv_1024",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 1024,
+      "input_gates": 3582,
+      "split": "unseen_131"
+    },
+    {
+      "name": "graphstate_1000",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 1000,
+      "input_gates": 4750,
+      "split": "unseen_131"
+    },
+    {
+      "name": "ghz_2000",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 2000,
+      "input_gates": 5998,
+      "split": "unseen_131"
+    },
+    {
+      "name": "mod5_4",
+      "repository": "Nam / Feynman",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 5,
+      "input_gates": 63,
+      "split": "discovery_81"
+    },
+    {
+      "name": "tof_3",
+      "repository": "Nam / Feynman",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 5,
+      "input_gates": 45,
+      "split": "discovery_81"
+    },
+    {
+      "name": "tof_4",
+      "repository": "Nam / Feynman",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 7,
+      "input_gates": 75,
+      "split": "discovery_81"
+    },
+    {
+      "name": "tof_5",
+      "repository": "Nam / Feynman",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 9,
+      "input_gates": 105,
+      "split": "discovery_81"
+    },
+    {
+      "name": "tof_10",
+      "repository": "Nam / Feynman",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 19,
+      "input_gates": 255,
+      "split": "discovery_81"
+    },
+    {
+      "name": "barenco_tof_3",
+      "repository": "Nam / Feynman",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 5,
+      "input_gates": 58,
+      "split": "discovery_81"
+    },
+    {
+      "name": "barenco_tof_4",
+      "repository": "Nam / Feynman",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 7,
+      "input_gates": 114,
+      "split": "discovery_81"
+    },
+    {
+      "name": "barenco_tof_5",
+      "repository": "Nam / Feynman",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 9,
+      "input_gates": 170,
+      "split": "discovery_81"
+    },
+    {
+      "name": "barenco_tof_10",
+      "repository": "Nam / Feynman",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 19,
+      "input_gates": 450,
+      "split": "discovery_81"
+    },
+    {
+      "name": "vbe_adder_3",
+      "repository": "Nam / Feynman",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 10,
+      "input_gates": 150,
+      "split": "discovery_81"
+    },
+    {
+      "name": "csla_mux_3_original",
+      "repository": "Nam / Feynman",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 15,
+      "input_gates": 170,
+      "split": "discovery_81"
+    },
+    {
+      "name": "csum_mux_9_corrected",
+      "repository": "Nam / Feynman",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 30,
+      "input_gates": 448,
+      "split": "unseen_131"
+    },
+    {
+      "name": "rc_adder_6",
+      "repository": "Nam / Feynman",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 14,
+      "input_gates": 200,
+      "split": "discovery_81"
+    },
+    {
+      "name": "adder_8",
+      "repository": "Nam / Feynman",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 24,
+      "input_gates": 900,
+      "split": "discovery_81"
+    },
+    {
+      "name": "qcla_com_7",
+      "repository": "Nam / Feynman",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 24,
+      "input_gates": 443,
+      "split": "discovery_81"
+    },
+    {
+      "name": "qcla_mod_7",
+      "repository": "Nam / Feynman",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 26,
+      "input_gates": 884,
+      "split": "discovery_81"
+    },
+    {
+      "name": "qcla_adder_10",
+      "repository": "Nam / Feynman",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 36,
+      "input_gates": 521,
+      "split": "unseen_131"
+    },
+    {
+      "name": "mod_mult_55",
+      "repository": "Nam / Feynman",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 9,
+      "input_gates": 119,
+      "split": "discovery_81"
+    },
+    {
+      "name": "mod_red_21",
+      "repository": "Nam / Feynman",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 11,
+      "input_gates": 278,
+      "split": "discovery_81"
+    },
+    {
+      "name": "gf2^4_mult",
+      "repository": "Nam / Feynman",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 12,
+      "input_gates": 243,
+      "split": "discovery_81"
+    },
+    {
+      "name": "gf2^5_mult",
+      "repository": "Nam / Feynman",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 15,
+      "input_gates": 379,
+      "split": "discovery_81"
+    },
+    {
+      "name": "gf2^6_mult",
+      "repository": "Nam / Feynman",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 18,
+      "input_gates": 545,
+      "split": "discovery_81"
+    },
+    {
+      "name": "gf2^7_mult",
+      "repository": "Nam / Feynman",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 21,
+      "input_gates": 741,
+      "split": "discovery_81"
+    },
+    {
+      "name": "gf2^8_mult",
+      "repository": "Nam / Feynman",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 24,
+      "input_gates": 981,
+      "split": "discovery_81"
+    },
+    {
+      "name": "gf2^9_mult",
+      "repository": "Nam / Feynman",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 27,
+      "input_gates": 1223,
+      "split": "discovery_81"
+    },
+    {
+      "name": "gf2^10_mult",
+      "repository": "Nam / Feynman",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 30,
+      "input_gates": 1509,
+      "split": "unseen_131"
+    },
+    {
+      "name": "gf2^16_mult",
+      "repository": "Nam / Feynman",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 48,
+      "input_gates": 3885,
+      "split": "unseen_131"
+    },
+    {
+      "name": "QFT8",
+      "repository": "Nam / Feynman",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 8,
+      "input_gates": 148,
+      "split": "discovery_81"
+    },
+    {
+      "name": "QFT16",
+      "repository": "Nam / Feynman",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 16,
+      "input_gates": 586,
+      "split": "discovery_81"
+    },
+    {
+      "name": "QFT32",
+      "repository": "Nam / Feynman",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 32,
+      "input_gates": 1562,
+      "split": "unseen_131"
+    },
+    {
+      "name": "Adder8",
+      "repository": "Nam / Feynman",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 23,
+      "input_gates": 637,
+      "split": "discovery_81"
+    },
+    {
+      "name": "Adder16",
+      "repository": "Nam / Feynman",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 47,
+      "input_gates": 1437,
+      "split": "unseen_131"
+    },
+    {
+      "name": "Adder32",
+      "repository": "Nam / Feynman",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 95,
+      "input_gates": 3037,
+      "split": "unseen_131"
+    },
+    {
+      "name": "Adder64",
+      "repository": "Nam / Feynman",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 191,
+      "input_gates": 6237,
+      "split": "unseen_131"
+    },
+    {
+      "name": "QFTAdd16",
+      "repository": "Nam / Feynman",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 32,
+      "input_gates": 1822,
+      "split": "unseen_131"
+    },
+    {
+      "name": "QFTAdd32",
+      "repository": "Nam / Feynman",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 64,
+      "input_gates": 4814,
+      "split": "unseen_131"
+    },
+    {
+      "name": "QFTAdd8",
+      "repository": "Nam / Feynman",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 16,
+      "input_gates": 476,
+      "split": "discovery_81"
+    },
+    {
+      "name": "mod_adder_1024",
+      "repository": "Nam / Feynman",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 28,
+      "input_gates": 4285,
+      "split": "discovery_81"
+    },
+    {
+      "name": "qft_20",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 20,
+      "input_gates": 1000,
+      "split": "discovery_81"
+    },
+    {
+      "name": "qft_32",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 32,
+      "input_gates": 2560,
+      "split": "unseen_131"
+    },
+    {
+      "name": "qpe_exact_24",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 24,
+      "input_gates": 1460,
+      "split": "discovery_81"
+    },
+    {
+      "name": "qaoa_24q_p2",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 24,
+      "input_gates": 288,
+      "split": "discovery_81"
+    },
+    {
+      "name": "qaoa_48q_p2",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 48,
+      "input_gates": 576,
+      "split": "unseen_131"
+    },
+    {
+      "name": "qaoa_80q_p2",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 80,
+      "input_gates": 960,
+      "split": "unseen_131"
+    },
+    {
+      "name": "qaoa_100q_p2",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 100,
+      "input_gates": 1200,
+      "split": "unseen_131"
+    },
+    {
+      "name": "trotter_24q_s2",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 24,
+      "input_gates": 768,
+      "split": "discovery_81"
+    },
+    {
+      "name": "trotter_48q_s2",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 48,
+      "input_gates": 1584,
+      "split": "unseen_131"
+    },
+    {
+      "name": "trotter_80q_s2",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 80,
+      "input_gates": 2672,
+      "split": "unseen_131"
+    },
+    {
+      "name": "trotter_100q_s2",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 100,
+      "input_gates": 3352,
+      "split": "unseen_131"
+    },
+    {
+      "name": "cuccaro_adder_16 (34q)",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 34,
+      "input_gates": 545,
+      "split": "unseen_131"
+    },
+    {
+      "name": "cuccaro_adder_32 (66q)",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 66,
+      "input_gates": 1089,
+      "split": "unseen_131"
+    },
+    {
+      "name": "cuccaro_adder_50 (102q)",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 102,
+      "input_gates": 1701,
+      "split": "unseen_131"
+    },
+    {
+      "name": "tof_20 (39q)",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 39,
+      "input_gates": 555,
+      "split": "unseen_131"
+    },
+    {
+      "name": "tof_35 (69q)",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 69,
+      "input_gates": 1005,
+      "split": "unseen_131"
+    },
+    {
+      "name": "tof_50 (99q)",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 99,
+      "input_gates": 1455,
+      "split": "unseen_131"
+    },
+    {
+      "name": "bv_64",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 64,
+      "input_gates": 222,
+      "split": "unseen_131"
+    },
+    {
+      "name": "dj_64",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 64,
+      "input_gates": 255,
+      "split": "unseen_131"
+    },
+    {
+      "name": "graphstate_64",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 64,
+      "input_gates": 304,
+      "split": "unseen_131"
+    },
+    {
+      "name": "ghz_100",
+      "repository": "MQT / Scaling",
+      "source_url": "Internal deterministic generator (benchmarks/scaling_generators.py)",
+      "qubits": 100,
+      "input_gates": 298,
+      "split": "unseen_131"
+    },
+    {
+      "name": "bqskit__adder9",
+      "repository": "VOQC / Nam",
+      "source_url": "https://github.com/BQSKit/bqskit",
+      "qubits": 9,
+      "input_gates": 194,
+      "split": "discovery_81"
+    },
+    {
+      "name": "qbm__multiplier_n15",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 15,
+      "input_gates": 574,
+      "split": "discovery_81"
+    },
+    {
+      "name": "qbm__qec9xz_n17",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 17,
+      "input_gates": 53,
+      "split": "discovery_81"
+    },
+    {
+      "name": "qbm__sat_n11",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 11,
+      "input_gates": 679,
+      "split": "discovery_81"
+    },
+    {
+      "name": "feyn__ham15-med",
+      "repository": "VOQC / Nam",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 17,
+      "input_gates": 1272,
+      "split": "discovery_81"
+    },
+    {
+      "name": "qbm__square_root_n18",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 18,
+      "input_gates": 2300,
+      "split": "discovery_81"
+    },
+    {
+      "name": "revlib__urf6_160",
+      "repository": "RevLib",
+      "source_url": "https://www.revlib.org",
+      "qubits": 15,
+      "input_gates": 171840,
+      "split": "discovery_81"
+    },
+    {
+      "name": "atq__cuccaro_adder_n10",
+      "repository": "HamLib / ATQ / Chemistry",
+      "source_url": "https://github.com/google-deepmind/alphatensor_quantum",
+      "qubits": 21,
+      "input_gates": 340,
+      "split": "discovery_81"
+    },
+    {
+      "name": "revlib__clip_206",
+      "repository": "RevLib",
+      "source_url": "https://www.revlib.org",
+      "qubits": 14,
+      "input_gates": 33827,
+      "split": "discovery_81"
+    },
+    {
+      "name": "revlib__urf5_158",
+      "repository": "RevLib",
+      "source_url": "https://www.revlib.org",
+      "qubits": 9,
+      "input_gates": 164416,
+      "split": "discovery_81"
+    },
+    {
+      "name": "qbm__qf21_n15",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 15,
+      "input_gates": 309,
+      "split": "discovery_81"
+    },
+    {
+      "name": "revlib__co14_215",
+      "repository": "RevLib",
+      "source_url": "https://www.revlib.org",
+      "qubits": 15,
+      "input_gates": 17936,
+      "split": "discovery_81"
+    },
+    {
+      "name": "revlib__dc2_222",
+      "repository": "RevLib",
+      "source_url": "https://www.revlib.org",
+      "qubits": 15,
+      "input_gates": 9462,
+      "split": "discovery_81"
+    },
+    {
+      "name": "revlib__plus63mod8192_164",
+      "repository": "RevLib",
+      "source_url": "https://www.revlib.org",
+      "qubits": 14,
+      "input_gates": 187112,
+      "split": "discovery_81"
+    },
+    {
+      "name": "revlib__plus63mod4096_163",
+      "repository": "RevLib",
+      "source_url": "https://www.revlib.org",
+      "qubits": 13,
+      "input_gates": 128744,
+      "split": "discovery_81"
+    },
+    {
+      "name": "revlib__dist_223",
+      "repository": "RevLib",
+      "source_url": "https://www.revlib.org",
+      "qubits": 13,
+      "input_gates": 38046,
+      "split": "discovery_81"
+    },
+    {
+      "name": "revlib__sao2_257",
+      "repository": "RevLib",
+      "source_url": "https://www.revlib.org",
+      "qubits": 14,
+      "input_gates": 38577,
+      "split": "discovery_81"
+    },
+    {
+      "name": "qbl__adder_n28",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 28,
+      "input_gates": 424,
+      "split": "discovery_81"
+    },
+    {
+      "name": "revlib__urf1_149",
+      "repository": "RevLib",
+      "source_url": "https://www.revlib.org",
+      "qubits": 9,
+      "input_gates": 184864,
+      "split": "discovery_81"
+    },
+    {
+      "name": "revlib__rd73_252",
+      "repository": "RevLib",
+      "source_url": "https://www.revlib.org",
+      "qubits": 10,
+      "input_gates": 5321,
+      "split": "discovery_81"
+    },
+    {
+      "name": "revlib__sym10_262",
+      "repository": "RevLib",
+      "source_url": "https://www.revlib.org",
+      "qubits": 12,
+      "input_gates": 64283,
+      "split": "discovery_81"
+    },
+    {
+      "name": "revlib__cycle10_2_110",
+      "repository": "RevLib",
+      "source_url": "https://www.revlib.org",
+      "qubits": 12,
+      "input_gates": 6050,
+      "split": "discovery_81"
+    },
+    {
+      "name": "revlib__9symml_195",
+      "repository": "RevLib",
+      "source_url": "https://www.revlib.org",
+      "qubits": 11,
+      "input_gates": 34881,
+      "split": "discovery_81"
+    },
+    {
+      "name": "qbm__bwt_n21",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 21,
+      "input_gates": 462001,
+      "split": "discovery_81"
+    },
+    {
+      "name": "revlib__urf2_152",
+      "repository": "RevLib",
+      "source_url": "https://www.revlib.org",
+      "qubits": 8,
+      "input_gates": 80480,
+      "split": "discovery_81"
+    },
+    {
+      "name": "revlib__rd84_253",
+      "repository": "RevLib",
+      "source_url": "https://www.revlib.org",
+      "qubits": 12,
+      "input_gates": 13658,
+      "split": "discovery_81"
+    },
+    {
+      "name": "revlib__sym9_148",
+      "repository": "RevLib",
+      "source_url": "https://www.revlib.org",
+      "qubits": 10,
+      "input_gates": 21504,
+      "split": "discovery_81"
+    },
+    {
+      "name": "local_fast__grover_5",
+      "repository": "FastTODD / GUOQ",
+      "source_url": "https://github.com/VivienVandaele/quantum-circuit-optimization",
+      "qubits": 9,
+      "input_gates": 831,
+      "split": "discovery_81"
+    },
+    {
+      "name": "revlib__max46_240",
+      "repository": "RevLib",
+      "source_url": "https://www.revlib.org",
+      "qubits": 10,
+      "input_gates": 27126,
+      "split": "discovery_81"
+    },
+    {
+      "name": "qbm__bigadder_n18",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 18,
+      "input_gates": 284,
+      "split": "discovery_81"
+    },
+    {
+      "name": "revlib__hwb9_119",
+      "repository": "RevLib",
+      "source_url": "https://www.revlib.org",
+      "qubits": 10,
+      "input_gates": 207775,
+      "split": "discovery_81"
+    },
+    {
+      "name": "revlib__hwb7_59",
+      "repository": "RevLib",
+      "source_url": "https://www.revlib.org",
+      "qubits": 8,
+      "input_gates": 24379,
+      "split": "discovery_81"
+    },
+    {
+      "name": "qbm__qram_n20",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 20,
+      "input_gates": 321,
+      "split": "discovery_81"
+    },
+    {
+      "name": "feyn__hwb12",
+      "repository": "VOQC / Nam",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 20,
+      "input_gates": 416432,
+      "split": "discovery_81"
+    },
+    {
+      "name": "qbm__seca_n11",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 11,
+      "input_gates": 182,
+      "split": "discovery_81"
+    },
+    {
+      "name": "revlib__square_root_7",
+      "repository": "RevLib",
+      "source_url": "https://www.revlib.org",
+      "qubits": 15,
+      "input_gates": 7630,
+      "split": "discovery_81"
+    },
+    {
+      "name": "feyn__hwb11",
+      "repository": "VOQC / Nam",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 15,
+      "input_gates": 208069,
+      "split": "discovery_81"
+    },
+    {
+      "name": "local_fast__ham15-low",
+      "repository": "FastTODD / GUOQ",
+      "source_url": "https://github.com/VivienVandaele/quantum-circuit-optimization",
+      "qubits": 17,
+      "input_gates": 443,
+      "split": "discovery_81"
+    },
+    {
+      "name": "local_fast__hwb6",
+      "repository": "FastTODD / GUOQ",
+      "source_url": "https://github.com/VivienVandaele/quantum-circuit-optimization",
+      "qubits": 7,
+      "input_gates": 259,
+      "split": "discovery_81"
+    },
+    {
+      "name": "qbm__qft_n18",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 18,
+      "input_gates": 783,
+      "split": "discovery_81"
+    },
+    {
+      "name": "guoq__shor_15_7",
+      "repository": "FastTODD / GUOQ",
+      "source_url": "https://github.com/qqq-wisc/wisq",
+      "qubits": 12,
+      "input_gates": 36598,
+      "split": "discovery_81"
+    },
+    {
+      "name": "qbm__multiply_n13",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 13,
+      "input_gates": 98,
+      "split": "discovery_81"
+    },
+    {
+      "name": "feyn__fprenorm",
+      "repository": "VOQC / Nam",
+      "source_url": "https://github.com/meamy/feynman",
+      "qubits": 10,
+      "input_gates": 266,
+      "split": "discovery_81"
+    },
+    {
+      "name": "ftcb__qsvt_10q",
+      "repository": "FTCB / MQT / Benchpress",
+      "source_url": "https://github.com/pnnl/FTCircuitBench",
+      "qubits": 10,
+      "input_gates": 286087,
+      "split": "discovery_81"
+    },
+    {
+      "name": "bqskit__heisenberg16",
+      "repository": "VOQC / Nam",
+      "source_url": "https://github.com/BQSKit/bqskit",
+      "qubits": 16,
+      "input_gates": 1028,
+      "split": "discovery_81"
+    },
+    {
+      "name": "qbm__ising_n26",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 26,
+      "input_gates": 280,
+      "split": "discovery_81"
+    },
+    {
+      "name": "hamlib__Na2_JW_24q",
+      "repository": "HamLib / ATQ / Chemistry",
+      "source_url": "https://portal.nersc.gov/cfs/m888/dcamps/hamlib/",
+      "qubits": 24,
+      "input_gates": 371588,
+      "split": "discovery_81"
+    },
+    {
+      "name": "ftcb__hhl_12q",
+      "repository": "FTCB / MQT / Benchpress",
+      "source_url": "https://github.com/pnnl/FTCircuitBench",
+      "qubits": 12,
+      "input_gates": 18211,
+      "split": "discovery_81"
+    },
+    {
+      "name": "ftcb__hhl_21q",
+      "repository": "FTCB / MQT / Benchpress",
+      "source_url": "https://github.com/pnnl/FTCircuitBench",
+      "qubits": 21,
+      "input_gates": 175090,
+      "split": "discovery_81"
+    },
+    {
+      "name": "qbl__multiplier_n400",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 400,
+      "input_gates": 501877,
+      "split": "unseen_131"
+    },
+    {
+      "name": "mqt__graphstate_42q",
+      "repository": "FTCB / MQT / Benchpress",
+      "source_url": "https://github.com/munich-quantum-toolkit/bench",
+      "qubits": 42,
+      "input_gates": 84,
+      "split": "unseen_131"
+    },
+    {
+      "name": "voqc__Adder2048",
+      "repository": "VOQC / Nam",
+      "source_url": "https://github.com/inQWIRE/SQIR",
+      "qubits": 6143,
+      "input_gates": 204637,
+      "split": "unseen_131"
+    },
+    {
+      "name": "voqc__Adder1024",
+      "repository": "VOQC / Nam",
+      "source_url": "https://github.com/inQWIRE/SQIR",
+      "qubits": 3071,
+      "input_gates": 102237,
+      "split": "unseen_131"
+    },
+    {
+      "name": "qbl__multiplier_n45",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 45,
+      "input_gates": 5981,
+      "split": "unseen_131"
+    },
+    {
+      "name": "nwq__qec_9qubit_34q",
+      "repository": "AutoQ / VeriQ",
+      "source_url": "https://github.com/pnnl/nwqbench",
+      "qubits": 34,
+      "input_gates": 106,
+      "split": "unseen_131"
+    },
+    {
+      "name": "qbl__multiplier_n350",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 350,
+      "input_gates": 383844,
+      "split": "unseen_131"
+    },
+    {
+      "name": "qbl__multiplier_n75",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 75,
+      "input_gates": 17077,
+      "split": "unseen_131"
+    },
+    {
+      "name": "atq__unary_iteration_n5",
+      "repository": "HamLib / ATQ / Chemistry",
+      "source_url": "https://github.com/google-deepmind/alphatensor_quantum",
+      "qubits": 42,
+      "input_gates": 943,
+      "split": "unseen_131"
+    },
+    {
+      "name": "pyzx__cycle17_3-corrected",
+      "repository": "VOQC / Nam",
+      "source_url": "https://github.com/zxcalc/pyzx",
+      "qubits": 35,
+      "input_gates": 10158,
+      "split": "unseen_131"
+    },
+    {
+      "name": "autoq__grover_40q",
+      "repository": "AutoQ / VeriQ",
+      "source_url": "https://github.com/fmlab-iis/AutoQ",
+      "qubits": 40,
+      "input_gates": 974471,
+      "split": "unseen_131"
+    },
+    {
+      "name": "veriq__grover_99q",
+      "repository": "AutoQ / VeriQ",
+      "source_url": "https://github.com/Veri-Q/Benchmark",
+      "qubits": 99,
+      "input_gates": 3134,
+      "split": "unseen_131"
+    },
+    {
+      "name": "qbl__square_root_n60",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 60,
+      "input_gates": 1061939,
+      "split": "unseen_131"
+    },
+    {
+      "name": "autoq__oegrover_199q",
+      "repository": "AutoQ / VeriQ",
+      "source_url": "https://github.com/fmlab-iis/AutoQ",
+      "qubits": 199,
+      "input_gates": 6383,
+      "split": "unseen_131"
+    },
+    {
+      "name": "autoq__mctoffoli_2000q",
+      "repository": "AutoQ / VeriQ",
+      "source_url": "https://github.com/fmlab-iis/AutoQ",
+      "qubits": 2000,
+      "input_gates": 29971,
+      "split": "unseen_131"
+    },
+    {
+      "name": "qbl__adder_n118",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 118,
+      "input_gates": 1834,
+      "split": "unseen_131"
+    },
+    {
+      "name": "qbl__adder_n64",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 64,
+      "input_gates": 988,
+      "split": "unseen_131"
+    },
+    {
+      "name": "nwq__square_root_45q",
+      "repository": "AutoQ / VeriQ",
+      "source_url": "https://github.com/pnnl/nwqbench",
+      "qubits": 45,
+      "input_gates": 138794,
+      "split": "unseen_131"
+    },
+    {
+      "name": "guoq__TFIM_step_100_32",
+      "repository": "FastTODD / GUOQ",
+      "source_url": "https://github.com/qqq-wisc/wisq",
+      "qubits": 32,
+      "input_gates": 25792,
+      "split": "unseen_131"
+    },
+    {
+      "name": "atq__basis_change_p6_o3",
+      "repository": "HamLib / ATQ / Chemistry",
+      "source_url": "https://github.com/google-deepmind/alphatensor_quantum",
+      "qubits": 31,
+      "input_gates": 692,
+      "split": "unseen_131"
+    },
+    {
+      "name": "atq__basis_change_p4_o5",
+      "repository": "HamLib / ATQ / Chemistry",
+      "source_url": "https://github.com/google-deepmind/alphatensor_quantum",
+      "qubits": 31,
+      "input_gates": 776,
+      "split": "unseen_131"
+    },
+    {
+      "name": "ftodd__adder_4096",
+      "repository": "FastTODD / GUOQ",
+      "source_url": "https://github.com/VivienVandaele/quantum-circuit-optimization",
+      "qubits": 8192,
+      "input_gates": 143324,
+      "split": "unseen_131"
+    },
+    {
+      "name": "voqc__QFT2048",
+      "repository": "VOQC / Nam",
+      "source_url": "https://github.com/inQWIRE/SQIR",
+      "qubits": 2048,
+      "input_gates": 124538,
+      "split": "unseen_131"
+    },
+    {
+      "name": "voqc__QFT1024",
+      "repository": "VOQC / Nam",
+      "source_url": "https://github.com/inQWIRE/SQIR",
+      "qubits": 1024,
+      "input_gates": 62074,
+      "split": "unseen_131"
+    },
+    {
+      "name": "atq__basis_change_p5_o4",
+      "repository": "HamLib / ATQ / Chemistry",
+      "source_url": "https://github.com/google-deepmind/alphatensor_quantum",
+      "qubits": 32,
+      "input_gates": 810,
+      "split": "unseen_131"
+    },
+    {
+      "name": "queso__qaoa_n30_p4",
+      "repository": "VOQC / Nam",
+      "source_url": "https://github.com/qqq-wisc/queso",
+      "qubits": 30,
+      "input_gates": 1650,
+      "split": "unseen_131"
+    },
+    {
+      "name": "atq__basis_change_p7_o3",
+      "repository": "HamLib / ATQ / Chemistry",
+      "source_url": "https://github.com/google-deepmind/alphatensor_quantum",
+      "qubits": 36,
+      "input_gates": 844,
+      "split": "unseen_131"
+    },
+    {
+      "name": "autoq__bvsym_1000q",
+      "repository": "AutoQ / VeriQ",
+      "source_url": "https://github.com/fmlab-iis/AutoQ",
+      "qubits": 1000,
+      "input_gates": 2501,
+      "split": "unseen_131"
+    },
+    {
+      "name": "hlopt__max3sat_uf100_70q",
+      "repository": "HamLib / ATQ / Chemistry",
+      "source_url": "https://portal.nersc.gov/cfs/m888/dcamps/hamlib/",
+      "qubits": 70,
+      "input_gates": 2246,
+      "split": "unseen_131"
+    },
+    {
+      "name": "bp__dtc_100_cz",
+      "repository": "FTCB / MQT / Benchpress",
+      "source_url": "https://github.com/Qiskit/benchpress",
+      "qubits": 100,
+      "input_gates": 118306,
+      "split": "unseen_131"
+    },
+    {
+      "name": "nam__gf2_163_mult",
+      "repository": "VOQC / Nam",
+      "source_url": "https://github.com/inQWIRE/SQIR",
+      "qubits": 489,
+      "input_gates": 399021,
+      "split": "unseen_131"
+    },
+    {
+      "name": "voqc__QFTAdd512",
+      "repository": "VOQC / Nam",
+      "source_url": "https://github.com/inQWIRE/SQIR",
+      "qubits": 1024,
+      "input_gates": 94574,
+      "split": "unseen_131"
+    },
+    {
+      "name": "voqc__QFTAdd1024",
+      "repository": "VOQC / Nam",
+      "source_url": "https://github.com/inQWIRE/SQIR",
+      "qubits": 2048,
+      "input_gates": 190318,
+      "split": "unseen_131"
+    },
+    {
+      "name": "voqc__QFTAdd2048",
+      "repository": "VOQC / Nam",
+      "source_url": "https://github.com/inQWIRE/SQIR",
+      "qubits": 4096,
+      "input_gates": 381806,
+      "split": "unseen_131"
+    },
+    {
+      "name": "guoq__qaoa_n30_p4_namrz",
+      "repository": "FastTODD / GUOQ",
+      "source_url": "https://github.com/qqq-wisc/wisq",
+      "qubits": 30,
+      "input_gates": 2730,
+      "split": "unseen_131"
+    },
+    {
+      "name": "qbl__swap_test_n41",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 41,
+      "input_gates": 382,
+      "split": "unseen_131"
+    },
+    {
+      "name": "qbl__swap_test_n83",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 83,
+      "input_gates": 781,
+      "split": "unseen_131"
+    },
+    {
+      "name": "qbl__swap_test_n115",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 115,
+      "input_gates": 1085,
+      "split": "unseen_131"
+    },
+    {
+      "name": "nam__gf2_131_mult",
+      "repository": "VOQC / Nam",
+      "source_url": "https://github.com/inQWIRE/SQIR",
+      "qubits": 393,
+      "input_gates": 258065,
+      "split": "unseen_131"
+    },
+    {
+      "name": "qbl__dnn_n51",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 51,
+      "input_gates": 1107,
+      "split": "unseen_131"
+    },
+    {
+      "name": "qbl__dnn_n33",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 33,
+      "input_gates": 702,
+      "split": "unseen_131"
+    },
+    {
+      "name": "hlopt__color3_bin_72q",
+      "repository": "HamLib / ATQ / Chemistry",
+      "source_url": "https://portal.nersc.gov/cfs/m888/dcamps/hamlib/",
+      "qubits": 72,
+      "input_gates": 2637,
+      "split": "unseen_131"
+    },
+    {
+      "name": "qbl__qugan_n71",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 71,
+      "input_gates": 1691,
+      "split": "unseen_131"
+    },
+    {
+      "name": "qbl__qugan_n111",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 111,
+      "input_gates": 2671,
+      "split": "unseen_131"
+    },
+    {
+      "name": "autoq__mobv_1999q",
+      "repository": "AutoQ / VeriQ",
+      "source_url": "https://github.com/fmlab-iis/AutoQ",
+      "qubits": 1999,
+      "input_gates": 16986,
+      "split": "unseen_131"
+    },
+    {
+      "name": "qbl__qugan_n39",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 39,
+      "input_gates": 907,
+      "split": "unseen_131"
+    },
+    {
+      "name": "qbl__qugan_n395",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 395,
+      "input_gates": 9629,
+      "split": "unseen_131"
+    },
+    {
+      "name": "qbl__qft_n29",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 29,
+      "input_gates": 2059,
+      "split": "unseen_131"
+    },
+    {
+      "name": "chem__uccsd_35q",
+      "repository": "HamLib / ATQ / Chemistry",
+      "source_url": "https://github.com/qiskit-community/qiskit-nature",
+      "qubits": 35,
+      "input_gates": 697952,
+      "split": "unseen_131"
+    },
+    {
+      "name": "qbl__knn_n67",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 67,
+      "input_gates": 761,
+      "split": "unseen_131"
+    },
+    {
+      "name": "qbl__ising_n98",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 98,
+      "input_gates": 1072,
+      "split": "unseen_131"
+    },
+    {
+      "name": "qbl__ising_n66",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 66,
+      "input_gates": 720,
+      "split": "unseen_131"
+    },
+    {
+      "name": "qbl__ising_n42",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 42,
+      "input_gates": 456,
+      "split": "unseen_131"
+    },
+    {
+      "name": "qbl__ising_n34",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 34,
+      "input_gates": 368,
+      "split": "unseen_131"
+    },
+    {
+      "name": "qbl__knn_n31",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 31,
+      "input_gates": 347,
+      "split": "unseen_131"
+    },
+    {
+      "name": "hlopt__max3sat_flat100_90q",
+      "repository": "HamLib / ATQ / Chemistry",
+      "source_url": "https://portal.nersc.gov/cfs/m888/dcamps/hamlib/",
+      "qubits": 90,
+      "input_gates": 505,
+      "split": "unseen_131"
+    },
+    {
+      "name": "mqt__qftentangled_42q",
+      "repository": "FTCB / MQT / Benchpress",
+      "source_url": "https://github.com/munich-quantum-toolkit/bench",
+      "qubits": 42,
+      "input_gates": 4452,
+      "split": "unseen_131"
+    },
+    {
+      "name": "qbl__qft_n63",
+      "repository": "QASMBench",
+      "source_url": "https://github.com/pnnl/QASMBench",
+      "qubits": 63,
+      "input_gates": 9828,
+      "split": "unseen_131"
+    },
+    {
+      "name": "mqt__qpeinexact_42q",
+      "repository": "FTCB / MQT / Benchpress",
+      "source_url": "https://github.com/munich-quantum-toolkit/bench",
+      "qubits": 42,
+      "input_gates": 4448,
+      "split": "unseen_131"
+    },
+    {
+      "name": "quartz__qpeexact_42q",
+      "repository": "FTCB / MQT / Benchpress",
+      "source_url": "https://github.com/quantum-compiler/quartz",
+      "qubits": 42,
+      "input_gates": 4448,
+      "split": "unseen_131"
+    },
+    {
+      "name": "hlopt__vib_cyclo_64q",
+      "repository": "HamLib / ATQ / Chemistry",
+      "source_url": "https://portal.nersc.gov/cfs/m888/dcamps/hamlib/",
+      "qubits": 64,
+      "input_gates": 2760,
+      "split": "unseen_131"
+    },
+    {
+      "name": "mqt54__qpeexact_54q",
+      "repository": "FTCB / MQT / Benchpress",
+      "source_url": "https://github.com/munich-quantum-toolkit/bench",
+      "qubits": 54,
+      "input_gates": 7340,
+      "split": "unseen_131"
+    },
+    {
+      "name": "bp__qft_100q",
+      "repository": "FTCB / MQT / Benchpress",
+      "source_url": "https://github.com/Qiskit/benchpress",
+      "qubits": 100,
+      "input_gates": 25300,
+      "split": "unseen_131"
+    },
+    {
+      "name": "mqt__ae_42q",
+      "repository": "FTCB / MQT / Benchpress",
+      "source_url": "https://github.com/munich-quantum-toolkit/bench",
+      "qubits": 42,
+      "input_gates": 4761,
+      "split": "unseen_131"
+    },
+    {
+      "name": "mqt__qwalk_33q",
+      "repository": "FTCB / MQT / Benchpress",
+      "source_url": "https://github.com/munich-quantum-toolkit/bench",
+      "qubits": 33,
+      "input_gates": 14517,
+      "split": "unseen_131"
+    }
+  ]
+}

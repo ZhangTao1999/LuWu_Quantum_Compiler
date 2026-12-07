@@ -1,0 +1,5576 @@
+{
+  "meta": {
+    "experiment": "Exp 20 Part D: Unseen-131 VOQC & Feynman -O2 with generalized multi-gate NAM post-folding at 12 workers",
+    "host": "Intel Xeon Platinum 8378HC",
+    "timeout_s": 240.0,
+    "workers": 12
+  },
+  "circuits": [
+    {
+      "name": "feynman_hwb8",
+      "source": "orig98",
+      "suite": "ultra_real",
+      "family": "feynman_oracle",
+      "qubits": 12,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 12,
+        "t_count": 5887,
+        "two_qubit_basic": 7129,
+        "two_qubit_native": 7129,
+        "total_basic": 14856,
+        "total_native": 14856,
+        "depth": 8359
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1198.4142139554024,
+          "qubits": 12,
+          "t_count": 3697,
+          "two_qubit_basic": 6553,
+          "two_qubit_native": 6553,
+          "total_basic": 11158,
+          "total_native": 11158,
+          "depth": 7339,
+          "basic_depth": 7339
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 10706.836946308613,
+          "qubits": 12,
+          "t_count": 4351,
+          "two_qubit_basic": 7129,
+          "two_qubit_native": 7129,
+          "total_basic": 12162,
+          "total_native": 12162,
+          "depth": 7585,
+          "basic_depth": 7585
+        }
+      }
+    },
+    {
+      "name": "feynman_gf2^32_mult",
+      "source": "orig98",
+      "suite": "ultra_real",
+      "family": "feynman_gf2",
+      "qubits": 97,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 97,
+        "t_count": 7168,
+        "two_qubit_basic": 6268,
+        "two_qubit_native": 6268,
+        "total_basic": 13562,
+        "total_native": 13562,
+        "depth": 1064
+      },
+      "results": {
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 8119.722351431847,
+          "qubits": 97,
+          "t_count": 4128,
+          "two_qubit_basic": 6268,
+          "two_qubit_native": 6268,
+          "total_basic": 10420,
+          "total_native": 10420,
+          "depth": 1054,
+          "basic_depth": 1054
+        },
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 20799.0110963583,
+          "qubits": 97,
+          "t_count": 4128,
+          "two_qubit_basic": 6268,
+          "two_qubit_native": 6268,
+          "total_basic": 10420,
+          "total_native": 10420,
+          "depth": 1012,
+          "basic_depth": 1012
+        }
+      }
+    },
+    {
+      "name": "feynman_mod_adder_1048576",
+      "source": "orig98",
+      "suite": "ultra_real",
+      "family": "feynman_arith",
+      "qubits": 58,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 58,
+        "t_count": 16660,
+        "two_qubit_basic": 14390,
+        "two_qubit_native": 14390,
+        "total_basic": 35990,
+        "total_native": 35990,
+        "depth": 20778
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 103766.57313480973,
+          "qubits": 58,
+          "t_count": 7338,
+          "two_qubit_basic": 11682,
+          "two_qubit_native": 11682,
+          "total_basic": 22075,
+          "total_native": 22075,
+          "depth": 15060,
+          "basic_depth": 15060
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 211888.14833015203,
+          "qubits": 58,
+          "t_count": 10166,
+          "two_qubit_basic": 14390,
+          "two_qubit_native": 14390,
+          "total_basic": 26260,
+          "total_native": 26260,
+          "depth": 17706,
+          "basic_depth": 17706
+        }
+      }
+    },
+    {
+      "name": "feynman_gf2^64_mult",
+      "source": "orig98",
+      "suite": "ultra_real",
+      "family": "feynman_gf2",
+      "qubits": 193,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 193,
+        "t_count": 28672,
+        "two_qubit_basic": 24765,
+        "two_qubit_native": 24765,
+        "total_basic": 53691,
+        "total_native": 53691,
+        "depth": 2152
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240202.3691125214,
+          "error": "TIMEOUT (240s)"
+        },
+        "Feynman_O2_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240241.8413683772,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "feynman_hwb10",
+      "source": "orig98",
+      "suite": "ultra_real",
+      "family": "feynman_oracle",
+      "qubits": 16,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 16,
+        "t_count": 29939,
+        "two_qubit_basic": 35170,
+        "two_qubit_native": 35170,
+        "total_basic": 74534,
+        "total_native": 74534,
+        "depth": 39352
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 35068.3250464499,
+          "qubits": 16,
+          "t_count": 16627,
+          "two_qubit_basic": 31660,
+          "two_qubit_native": 31660,
+          "total_basic": 53740,
+          "total_native": 53740,
+          "depth": 33694,
+          "basic_depth": 33694
+        },
+        "Feynman_O2_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240147.77990803123,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "feynman_gf2^128_mult",
+      "source": "orig98",
+      "suite": "ultra_real",
+      "family": "feynman_gf2",
+      "qubits": 385,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 385,
+        "t_count": 114688,
+        "two_qubit_basic": 98685,
+        "two_qubit_native": 98685,
+        "total_basic": 213883,
+        "total_native": 213883,
+        "depth": 4326
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240199.31719452143,
+          "error": "TIMEOUT (240s)"
+        },
+        "Feynman_O2_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240235.2146729827,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "qasmbench_ghz_n255",
+      "source": "orig98",
+      "suite": "ultra_real",
+      "family": "qasmbench_clifford",
+      "qubits": 255,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 255,
+        "t_count": 0,
+        "two_qubit_basic": 254,
+        "two_qubit_native": 254,
+        "total_basic": 255,
+        "total_native": 255,
+        "depth": 255
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 184.44813042879105,
+          "qubits": 255,
+          "t_count": 0,
+          "two_qubit_basic": 254,
+          "two_qubit_native": 254,
+          "total_basic": 255,
+          "total_native": 255,
+          "depth": 255,
+          "basic_depth": 255
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 237.82196640968323,
+          "qubits": 255,
+          "t_count": 0,
+          "two_qubit_basic": 254,
+          "two_qubit_native": 254,
+          "total_basic": 255,
+          "total_native": 255,
+          "depth": 255,
+          "basic_depth": 255
+        }
+      }
+    },
+    {
+      "name": "qasmbench_cat_n260",
+      "source": "orig98",
+      "suite": "ultra_real",
+      "family": "qasmbench_clifford",
+      "qubits": 260,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 260,
+        "t_count": 0,
+        "two_qubit_basic": 259,
+        "two_qubit_native": 259,
+        "total_basic": 260,
+        "total_native": 260,
+        "depth": 260
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 175.37106573581696,
+          "qubits": 260,
+          "t_count": 0,
+          "two_qubit_basic": 259,
+          "two_qubit_native": 259,
+          "total_basic": 260,
+          "total_native": 260,
+          "depth": 260,
+          "basic_depth": 260
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 189.4279308617115,
+          "qubits": 260,
+          "t_count": 0,
+          "two_qubit_basic": 259,
+          "two_qubit_native": 259,
+          "total_basic": 260,
+          "total_native": 260,
+          "depth": 260,
+          "basic_depth": 260
+        }
+      }
+    },
+    {
+      "name": "qasmbench_bv_n280",
+      "source": "orig98",
+      "suite": "ultra_real",
+      "family": "qasmbench_clifford",
+      "qubits": 280,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 280,
+        "t_count": 0,
+        "two_qubit_basic": 152,
+        "two_qubit_native": 152,
+        "total_basic": 712,
+        "total_native": 712,
+        "depth": 155
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 231.67431727051735,
+          "qubits": 280,
+          "t_count": 0,
+          "two_qubit_basic": 152,
+          "two_qubit_native": 152,
+          "total_basic": 458,
+          "total_native": 458,
+          "depth": 155,
+          "basic_depth": 155
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 180.0299473106861,
+          "qubits": 280,
+          "t_count": 0,
+          "two_qubit_basic": 152,
+          "two_qubit_native": 152,
+          "total_basic": 458,
+          "total_native": 458,
+          "depth": 155,
+          "basic_depth": 155
+        }
+      }
+    },
+    {
+      "name": "qasmbench_swap_test_n361",
+      "source": "orig98",
+      "suite": "ultra_real",
+      "family": "qasmbench_algo",
+      "qubits": 361,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 361,
+        "t_count": 1620,
+        "two_qubit_basic": 1440,
+        "two_qubit_native": 1440,
+        "total_basic": 3422,
+        "total_native": 3422,
+        "depth": 1446
+      },
+      "results": {
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1071.8919187784195,
+          "qubits": 361,
+          "t_count": 1440,
+          "two_qubit_basic": 1440,
+          "two_qubit_native": 1440,
+          "total_basic": 2883,
+          "total_native": 2883,
+          "depth": 1445,
+          "basic_depth": 1445
+        },
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 4452.160023152828,
+          "qubits": 361,
+          "t_count": 1440,
+          "two_qubit_basic": 1440,
+          "two_qubit_native": 1440,
+          "total_basic": 2883,
+          "total_native": 2883,
+          "depth": 1445,
+          "basic_depth": 1445
+        }
+      }
+    },
+    {
+      "name": "qasmbench_wstate_n380",
+      "source": "orig98",
+      "suite": "ultra_real",
+      "family": "qasmbench_state",
+      "qubits": 380,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 380,
+        "t_count": 758,
+        "two_qubit_basic": 758,
+        "two_qubit_native": 758,
+        "total_basic": 3033,
+        "total_native": 3033,
+        "depth": 1520
+      },
+      "results": {
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1118.101466447115,
+          "qubits": 380,
+          "t_count": 758,
+          "two_qubit_basic": 758,
+          "two_qubit_native": 758,
+          "total_basic": 2275,
+          "total_native": 2275,
+          "depth": 1140,
+          "basic_depth": 1140
+        },
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 2871.329218149185,
+          "qubits": 380,
+          "t_count": 758,
+          "two_qubit_basic": 758,
+          "two_qubit_native": 758,
+          "total_basic": 2277,
+          "total_native": 2277,
+          "depth": 1142,
+          "basic_depth": 1142
+        }
+      }
+    },
+    {
+      "name": "qasmbench_ising_n420",
+      "source": "orig98",
+      "suite": "ultra_real",
+      "family": "qasmbench_sim",
+      "qubits": 420,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 420,
+        "t_count": 1676,
+        "two_qubit_basic": 838,
+        "two_qubit_native": 838,
+        "total_basic": 4614,
+        "total_native": 4614,
+        "depth": 15
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 624.8783729970455,
+          "qubits": 420,
+          "t_count": 839,
+          "two_qubit_basic": 838,
+          "two_qubit_native": 838,
+          "total_basic": 2097,
+          "total_native": 2097,
+          "depth": 9,
+          "basic_depth": 9
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 922.4930591881275,
+          "qubits": 420,
+          "t_count": 839,
+          "two_qubit_basic": 838,
+          "two_qubit_native": 838,
+          "total_basic": 2097,
+          "total_native": 2097,
+          "depth": 8,
+          "basic_depth": 8
+        }
+      }
+    },
+    {
+      "name": "qasmbench_adder_n433",
+      "source": "orig98",
+      "suite": "ultra_real",
+      "family": "qasmbench_arith",
+      "qubits": 433,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 433,
+        "t_count": 2688,
+        "two_qubit_basic": 3120,
+        "two_qubit_native": 3120,
+        "total_basic": 6769,
+        "total_native": 6769,
+        "depth": 2214
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 810.7451051473618,
+          "qubits": 433,
+          "t_count": 1536,
+          "two_qubit_basic": 2736,
+          "two_qubit_native": 2736,
+          "total_basic": 4896,
+          "total_native": 4896,
+          "depth": 1823,
+          "basic_depth": 1823
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 2190.7103918492794,
+          "qubits": 433,
+          "t_count": 1536,
+          "two_qubit_basic": 3120,
+          "two_qubit_native": 3120,
+          "total_basic": 5425,
+          "total_native": 5425,
+          "depth": 1823,
+          "basic_depth": 1823
+        }
+      }
+    },
+    {
+      "name": "qasmbench_qft_n160",
+      "source": "orig98",
+      "suite": "ultra_real",
+      "family": "qasmbench_qft",
+      "qubits": 160,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 160,
+        "t_count": 8550,
+        "two_qubit_basic": 25440,
+        "two_qubit_native": 25440,
+        "total_basic": 63760,
+        "total_native": 63760,
+        "depth": 1269
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 35522.680547088385,
+          "qubits": 160,
+          "t_count": 3168,
+          "two_qubit_basic": 5700,
+          "two_qubit_native": 5700,
+          "total_basic": 9028,
+          "total_native": 9028,
+          "depth": 1111,
+          "basic_depth": 1111
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 179716.0158008337,
+          "qubits": 160,
+          "t_count": 3168,
+          "two_qubit_basic": 25440,
+          "two_qubit_native": 25440,
+          "total_basic": 28768,
+          "total_native": 28768,
+          "depth": 1111,
+          "basic_depth": 1111
+        }
+      }
+    },
+    {
+      "name": "qasmbench_QAOA_3SAT_N1000",
+      "source": "orig98",
+      "suite": "ultra_real",
+      "family": "qasmbench_qaoa",
+      "qubits": 1000,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 1000,
+        "t_count": 28997,
+        "two_qubit_basic": 23974,
+        "two_qubit_native": 23974,
+        "total_basic": 66137,
+        "total_native": 66137,
+        "depth": 314
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240194.13386285305,
+          "error": "TIMEOUT (240s)"
+        },
+        "Feynman_O2_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240209.55430343747,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "cuccaro_128 (258q)",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_adder",
+      "qubits": 258,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 258,
+        "t_count": 1792,
+        "two_qubit_basic": 2049,
+        "two_qubit_native": 2049,
+        "total_basic": 4353,
+        "total_native": 4353,
+        "depth": 3074
+      },
+      "results": {
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1075.010810047388,
+          "qubits": 258,
+          "t_count": 1024,
+          "two_qubit_basic": 2049,
+          "two_qubit_native": 2049,
+          "total_basic": 3457,
+          "total_native": 3457,
+          "depth": 2563,
+          "basic_depth": 2563
+        },
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1508.709728717804,
+          "qubits": 258,
+          "t_count": 1024,
+          "two_qubit_basic": 1793,
+          "two_qubit_native": 1793,
+          "total_basic": 3201,
+          "total_native": 3201,
+          "depth": 2435,
+          "basic_depth": 2435
+        }
+      }
+    },
+    {
+      "name": "cuccaro_256 (514q)",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_adder",
+      "qubits": 514,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 514,
+        "t_count": 3584,
+        "two_qubit_basic": 4097,
+        "two_qubit_native": 4097,
+        "total_basic": 8705,
+        "total_native": 8705,
+        "depth": 6146
+      },
+      "results": {
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 3410.4986749589443,
+          "qubits": 514,
+          "t_count": 2048,
+          "two_qubit_basic": 4097,
+          "two_qubit_native": 4097,
+          "total_basic": 6913,
+          "total_native": 6913,
+          "depth": 5123,
+          "basic_depth": 5123
+        },
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 9212.615117430687,
+          "qubits": 514,
+          "t_count": 2048,
+          "two_qubit_basic": 3585,
+          "two_qubit_native": 3585,
+          "total_basic": 6401,
+          "total_native": 6401,
+          "depth": 4867,
+          "basic_depth": 4867
+        }
+      }
+    },
+    {
+      "name": "cuccaro_512 (1026q)",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_adder",
+      "qubits": 1026,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 1026,
+        "t_count": 7168,
+        "two_qubit_basic": 8193,
+        "two_qubit_native": 8193,
+        "total_basic": 17409,
+        "total_native": 17409,
+        "depth": 12290
+      },
+      "results": {
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 15580.951411277056,
+          "qubits": 1026,
+          "t_count": 4096,
+          "two_qubit_basic": 8193,
+          "two_qubit_native": 8193,
+          "total_basic": 13825,
+          "total_native": 13825,
+          "depth": 10243,
+          "basic_depth": 10243
+        },
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 32697.024557739496,
+          "qubits": 1026,
+          "t_count": 4096,
+          "two_qubit_basic": 7169,
+          "two_qubit_native": 7169,
+          "total_basic": 12801,
+          "total_native": 12801,
+          "depth": 9731,
+          "basic_depth": 9731
+        }
+      }
+    },
+    {
+      "name": "cuccaro_1000 (2002q)",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_adder",
+      "qubits": 2002,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 2002,
+        "t_count": 14000,
+        "two_qubit_basic": 16001,
+        "two_qubit_native": 16001,
+        "total_basic": 34001,
+        "total_native": 34001,
+        "depth": 24002
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 170976.0373570025,
+          "qubits": 2002,
+          "t_count": 8000,
+          "two_qubit_basic": 14001,
+          "two_qubit_native": 14001,
+          "total_basic": 25001,
+          "total_native": 25001,
+          "depth": 19003,
+          "basic_depth": 19003
+        },
+        "Feynman_O2_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240230.53753748536,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "tof_128 (255q)",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_toffoli",
+      "qubits": 255,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 255,
+        "t_count": 1771,
+        "two_qubit_basic": 1518,
+        "two_qubit_native": 1518,
+        "total_basic": 3795,
+        "total_native": 3795,
+        "depth": 2531
+      },
+      "results": {
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 575.3957033157349,
+          "qubits": 255,
+          "t_count": 1015,
+          "two_qubit_basic": 1518,
+          "two_qubit_native": 1518,
+          "total_basic": 2911,
+          "total_native": 2911,
+          "depth": 2152,
+          "basic_depth": 2152
+        },
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 2281.4102210104465,
+          "qubits": 255,
+          "t_count": 1015,
+          "two_qubit_basic": 1266,
+          "two_qubit_native": 1266,
+          "total_basic": 2659,
+          "total_native": 2659,
+          "depth": 1776,
+          "basic_depth": 1776
+        }
+      }
+    },
+    {
+      "name": "tof_256 (511q)",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_toffoli",
+      "qubits": 511,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 511,
+        "t_count": 3563,
+        "two_qubit_basic": 3054,
+        "two_qubit_native": 3054,
+        "total_basic": 7635,
+        "total_native": 7635,
+        "depth": 5091
+      },
+      "results": {
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 2381.160594522953,
+          "qubits": 511,
+          "t_count": 2039,
+          "two_qubit_basic": 3054,
+          "two_qubit_native": 3054,
+          "total_basic": 5855,
+          "total_native": 5855,
+          "depth": 4328,
+          "basic_depth": 4328
+        },
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 11478.113684803247,
+          "qubits": 511,
+          "t_count": 2039,
+          "two_qubit_basic": 2546,
+          "two_qubit_native": 2546,
+          "total_basic": 5347,
+          "total_native": 5347,
+          "depth": 3568,
+          "basic_depth": 3568
+        }
+      }
+    },
+    {
+      "name": "tof_512 (1023q)",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_toffoli",
+      "qubits": 1023,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 1023,
+        "t_count": 7147,
+        "two_qubit_basic": 6126,
+        "two_qubit_native": 6126,
+        "total_basic": 15315,
+        "total_native": 15315,
+        "depth": 10211
+      },
+      "results": {
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 11339.771680533886,
+          "qubits": 1023,
+          "t_count": 4087,
+          "two_qubit_basic": 6126,
+          "two_qubit_native": 6126,
+          "total_basic": 11743,
+          "total_native": 11743,
+          "depth": 8680,
+          "basic_depth": 8680
+        },
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 55080.00897616148,
+          "qubits": 1023,
+          "t_count": 4087,
+          "two_qubit_basic": 5106,
+          "two_qubit_native": 5106,
+          "total_basic": 10723,
+          "total_native": 10723,
+          "depth": 7152,
+          "basic_depth": 7152
+        }
+      }
+    },
+    {
+      "name": "tof_1000 (1999q)",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_toffoli",
+      "qubits": 1999,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 1999,
+        "t_count": 13979,
+        "two_qubit_basic": 11982,
+        "two_qubit_native": 11982,
+        "total_basic": 29955,
+        "total_native": 29955,
+        "depth": 19971
+      },
+      "results": {
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 122613.27398195863,
+          "qubits": 1999,
+          "t_count": 7991,
+          "two_qubit_basic": 11982,
+          "two_qubit_native": 11982,
+          "total_basic": 22967,
+          "total_native": 22967,
+          "depth": 16976,
+          "basic_depth": 16976
+        },
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 198278.69879081845,
+          "qubits": 1999,
+          "t_count": 7991,
+          "two_qubit_basic": 9986,
+          "two_qubit_native": 9986,
+          "total_basic": 20971,
+          "total_native": 20971,
+          "depth": 13984,
+          "basic_depth": 13984
+        }
+      }
+    },
+    {
+      "name": "trotter_250q_s2",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_trotter",
+      "qubits": 250,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 250,
+        "t_count": 1492,
+        "two_qubit_basic": 3976,
+        "two_qubit_native": 3976,
+        "total_basic": 8452,
+        "total_native": 8452,
+        "depth": 2039
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 2646.189235150814,
+          "qubits": 250,
+          "t_count": 1492,
+          "two_qubit_basic": 3976,
+          "two_qubit_native": 3976,
+          "total_basic": 5966,
+          "total_native": 5966,
+          "depth": 1661,
+          "basic_depth": 1661
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 3407.934285700321,
+          "qubits": 250,
+          "t_count": 1492,
+          "two_qubit_basic": 3976,
+          "two_qubit_native": 3976,
+          "total_basic": 5966,
+          "total_native": 5966,
+          "depth": 1661,
+          "basic_depth": 1661
+        }
+      }
+    },
+    {
+      "name": "trotter_500q_s2",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_trotter",
+      "qubits": 500,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 500,
+        "t_count": 2992,
+        "two_qubit_basic": 7976,
+        "two_qubit_native": 7976,
+        "total_basic": 16952,
+        "total_native": 16952,
+        "depth": 4039
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 15941.036194562912,
+          "qubits": 500,
+          "t_count": 2992,
+          "two_qubit_basic": 7976,
+          "two_qubit_native": 7976,
+          "total_basic": 11966,
+          "total_native": 11966,
+          "depth": 3286,
+          "basic_depth": 3286
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 17081.597335636616,
+          "qubits": 500,
+          "t_count": 2992,
+          "two_qubit_basic": 7976,
+          "two_qubit_native": 7976,
+          "total_basic": 11966,
+          "total_native": 11966,
+          "depth": 3286,
+          "basic_depth": 3286
+        }
+      }
+    },
+    {
+      "name": "trotter_1000q_s2",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_trotter",
+      "qubits": 1000,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 1000,
+        "t_count": 5992,
+        "two_qubit_basic": 15976,
+        "two_qubit_native": 15976,
+        "total_basic": 33952,
+        "total_native": 33952,
+        "depth": 8039
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 109271.01746574044,
+          "qubits": 1000,
+          "t_count": 5992,
+          "two_qubit_basic": 15976,
+          "two_qubit_native": 15976,
+          "total_basic": 23966,
+          "total_native": 23966,
+          "depth": 6536,
+          "basic_depth": 6536
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 188018.9012363553,
+          "qubits": 1000,
+          "t_count": 5992,
+          "two_qubit_basic": 15976,
+          "two_qubit_native": 15976,
+          "total_basic": 23966,
+          "total_native": 23966,
+          "depth": 6536,
+          "basic_depth": 6536
+        }
+      }
+    },
+    {
+      "name": "trotter_2000q_s2",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_trotter",
+      "qubits": 2000,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 2000,
+        "t_count": 11992,
+        "two_qubit_basic": 31976,
+        "two_qubit_native": 31976,
+        "total_basic": 67952,
+        "total_native": 67952,
+        "depth": 16039
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240184.06112864614,
+          "error": "TIMEOUT (240s)"
+        },
+        "Feynman_O2_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240153.079200536,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "aqft_256",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_aqft",
+      "qubits": 256,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 256,
+        "t_count": 5292,
+        "two_qubit_basic": 3912,
+        "two_qubit_native": 3912,
+        "total_basic": 9460,
+        "total_native": 9460,
+        "depth": 2041
+      },
+      "results": {
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 3794.6143560111523,
+          "qubits": 256,
+          "t_count": 1776,
+          "two_qubit_basic": 3912,
+          "two_qubit_native": 3912,
+          "total_basic": 6442,
+          "total_native": 6442,
+          "depth": 1533,
+          "basic_depth": 1533
+        },
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 9637.807495892048,
+          "qubits": 256,
+          "t_count": 1776,
+          "two_qubit_basic": 3912,
+          "two_qubit_native": 3912,
+          "total_basic": 6442,
+          "total_native": 6442,
+          "depth": 1787,
+          "basic_depth": 1787
+        }
+      }
+    },
+    {
+      "name": "aqft_512",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_aqft",
+      "qubits": 512,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 512,
+        "t_count": 12180,
+        "two_qubit_basic": 8888,
+        "two_qubit_native": 8888,
+        "total_basic": 21580,
+        "total_native": 21580,
+        "depth": 4089
+      },
+      "results": {
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 33235.884327441454,
+          "qubits": 512,
+          "t_count": 5080,
+          "two_qubit_basic": 8888,
+          "two_qubit_native": 8888,
+          "total_basic": 14482,
+          "total_native": 14482,
+          "depth": 3069,
+          "basic_depth": 3069
+        },
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 67851.9782088697,
+          "qubits": 512,
+          "t_count": 5080,
+          "two_qubit_basic": 8888,
+          "two_qubit_native": 8888,
+          "total_basic": 14482,
+          "total_native": 14482,
+          "depth": 3579,
+          "basic_depth": 3579
+        }
+      }
+    },
+    {
+      "name": "aqft_1024",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_aqft",
+      "qubits": 1024,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 1024,
+        "t_count": 27513,
+        "two_qubit_basic": 19878,
+        "two_qubit_native": 19878,
+        "total_basic": 48415,
+        "total_native": 48415,
+        "depth": 8185
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240131.8772137165,
+          "error": "TIMEOUT (240s)"
+        },
+        "Feynman_O2_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240202.21975073218,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "aqft_2048",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_aqft",
+      "qubits": 2048,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 2048,
+        "t_count": 61275,
+        "two_qubit_basic": 43922,
+        "two_qubit_native": 43922,
+        "total_basic": 107245,
+        "total_native": 107245,
+        "depth": 16377
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240192.69770383835,
+          "error": "TIMEOUT (240s)"
+        },
+        "Feynman_O2_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240171.7437505722,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "qaoa_256q_p2",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_qaoa",
+      "qubits": 256,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 256,
+        "t_count": 1280,
+        "two_qubit_basic": 1536,
+        "two_qubit_native": 1536,
+        "total_basic": 3072,
+        "total_native": 3072,
+        "depth": 1545
+      },
+      "results": {
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 926.1476323008537,
+          "qubits": 256,
+          "t_count": 1280,
+          "two_qubit_basic": 1536,
+          "two_qubit_native": 1536,
+          "total_basic": 3072,
+          "total_native": 3072,
+          "depth": 1545,
+          "basic_depth": 1545
+        },
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1550.8219934999943,
+          "qubits": 256,
+          "t_count": 1280,
+          "two_qubit_basic": 1536,
+          "two_qubit_native": 1536,
+          "total_basic": 3072,
+          "total_native": 3072,
+          "depth": 1545,
+          "basic_depth": 1545
+        }
+      }
+    },
+    {
+      "name": "qaoa_512q_p2",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_qaoa",
+      "qubits": 512,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 512,
+        "t_count": 2560,
+        "two_qubit_basic": 3072,
+        "two_qubit_native": 3072,
+        "total_basic": 6144,
+        "total_native": 6144,
+        "depth": 3081
+      },
+      "results": {
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 3600.031804293394,
+          "qubits": 512,
+          "t_count": 2560,
+          "two_qubit_basic": 3072,
+          "two_qubit_native": 3072,
+          "total_basic": 6144,
+          "total_native": 6144,
+          "depth": 3081,
+          "basic_depth": 3081
+        },
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 8330.784317106009,
+          "qubits": 512,
+          "t_count": 2560,
+          "two_qubit_basic": 3072,
+          "two_qubit_native": 3072,
+          "total_basic": 6144,
+          "total_native": 6144,
+          "depth": 3081,
+          "basic_depth": 3081
+        }
+      }
+    },
+    {
+      "name": "qaoa_1000q_p2",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_qaoa",
+      "qubits": 1000,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 1000,
+        "t_count": 5000,
+        "two_qubit_basic": 6000,
+        "two_qubit_native": 6000,
+        "total_basic": 12000,
+        "total_native": 12000,
+        "depth": 6009
+      },
+      "results": {
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 16270.270220935345,
+          "qubits": 1000,
+          "t_count": 5000,
+          "two_qubit_basic": 6000,
+          "two_qubit_native": 6000,
+          "total_basic": 12000,
+          "total_native": 12000,
+          "depth": 6009,
+          "basic_depth": 6009
+        },
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 49658.31635147333,
+          "qubits": 1000,
+          "t_count": 5000,
+          "two_qubit_basic": 6000,
+          "two_qubit_native": 6000,
+          "total_basic": 12000,
+          "total_native": 12000,
+          "depth": 6009,
+          "basic_depth": 6009
+        }
+      }
+    },
+    {
+      "name": "qaoa_2000q_p2",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_qaoa",
+      "qubits": 2000,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 2000,
+        "t_count": 10000,
+        "two_qubit_basic": 12000,
+        "two_qubit_native": 12000,
+        "total_basic": 24000,
+        "total_native": 24000,
+        "depth": 12009
+      },
+      "results": {
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 159248.16000834107,
+          "qubits": 2000,
+          "t_count": 10000,
+          "two_qubit_basic": 12000,
+          "two_qubit_native": 12000,
+          "total_basic": 24000,
+          "total_native": 24000,
+          "depth": 12009,
+          "basic_depth": 12009
+        },
+        "VOQC_Nam_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240173.0306148529,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "bv_512",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_clifford",
+      "qubits": 512,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 512,
+        "t_count": 0,
+        "two_qubit_basic": 766,
+        "two_qubit_native": 766,
+        "total_basic": 1790,
+        "total_native": 1790,
+        "depth": 769
+      },
+      "results": {
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 390.41370153427124,
+          "qubits": 512,
+          "t_count": 0,
+          "two_qubit_basic": 766,
+          "two_qubit_native": 766,
+          "total_basic": 1790,
+          "total_native": 1790,
+          "depth": 769,
+          "basic_depth": 769
+        },
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1192.1051628887653,
+          "qubits": 512,
+          "t_count": 0,
+          "two_qubit_basic": 256,
+          "two_qubit_native": 256,
+          "total_basic": 770,
+          "total_native": 770,
+          "depth": 259,
+          "basic_depth": 259
+        }
+      }
+    },
+    {
+      "name": "bv_1024",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_clifford",
+      "qubits": 1024,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 1024,
+        "t_count": 0,
+        "two_qubit_basic": 1534,
+        "two_qubit_native": 1534,
+        "total_basic": 3582,
+        "total_native": 3582,
+        "depth": 1537
+      },
+      "results": {
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 684.5700703561306,
+          "qubits": 1024,
+          "t_count": 0,
+          "two_qubit_basic": 1534,
+          "two_qubit_native": 1534,
+          "total_basic": 3582,
+          "total_native": 3582,
+          "depth": 1537,
+          "basic_depth": 1537
+        },
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 6706.497937440872,
+          "qubits": 1024,
+          "t_count": 0,
+          "two_qubit_basic": 512,
+          "two_qubit_native": 512,
+          "total_basic": 1538,
+          "total_native": 1538,
+          "depth": 515,
+          "basic_depth": 515
+        }
+      }
+    },
+    {
+      "name": "graphstate_1000",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_clifford",
+      "qubits": 1000,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 1000,
+        "t_count": 0,
+        "two_qubit_basic": 1250,
+        "two_qubit_native": 1250,
+        "total_basic": 4750,
+        "total_native": 4750,
+        "depth": 2004
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 615.7771833240986,
+          "qubits": 1000,
+          "t_count": 0,
+          "two_qubit_basic": 1250,
+          "two_qubit_native": 1250,
+          "total_basic": 2250,
+          "total_native": 2250,
+          "depth": 2001,
+          "basic_depth": 2001
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1309.8678588867188,
+          "qubits": 1000,
+          "t_count": 0,
+          "two_qubit_basic": 1250,
+          "two_qubit_native": 1250,
+          "total_basic": 2250,
+          "total_native": 2250,
+          "depth": 2001,
+          "basic_depth": 2001
+        }
+      }
+    },
+    {
+      "name": "ghz_2000",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_clifford",
+      "qubits": 2000,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 2000,
+        "t_count": 0,
+        "two_qubit_basic": 1999,
+        "two_qubit_native": 1999,
+        "total_basic": 5998,
+        "total_native": 5998,
+        "depth": 3999
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 733.9327335357666,
+          "qubits": 2000,
+          "t_count": 0,
+          "two_qubit_basic": 1999,
+          "two_qubit_native": 1999,
+          "total_basic": 2000,
+          "total_native": 2000,
+          "depth": 2000,
+          "basic_depth": 2000
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1720.9831662476063,
+          "qubits": 2000,
+          "t_count": 0,
+          "two_qubit_basic": 1999,
+          "two_qubit_native": 1999,
+          "total_basic": 2000,
+          "total_native": 2000,
+          "depth": 2000,
+          "basic_depth": 2000
+        }
+      }
+    },
+    {
+      "name": "csum_mux_9_corrected",
+      "source": "orig98",
+      "suite": "ind_nam",
+      "family": "adder_alu",
+      "qubits": 30,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 30,
+        "t_count": 196,
+        "two_qubit_basic": 168,
+        "two_qubit_native": 168,
+        "total_basic": 448,
+        "total_native": 448,
+        "depth": 60
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 172.89705574512482,
+          "qubits": 30,
+          "t_count": 84,
+          "two_qubit_basic": 168,
+          "two_qubit_native": 168,
+          "total_basic": 280,
+          "total_native": 280,
+          "depth": 48,
+          "basic_depth": 48
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 239.7242859005928,
+          "qubits": 30,
+          "t_count": 140,
+          "two_qubit_basic": 168,
+          "two_qubit_native": 168,
+          "total_basic": 351,
+          "total_native": 351,
+          "depth": 57,
+          "basic_depth": 57
+        }
+      }
+    },
+    {
+      "name": "qcla_adder_10",
+      "source": "orig98",
+      "suite": "ind_nam",
+      "family": "adder_alu",
+      "qubits": 36,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 36,
+        "t_count": 238,
+        "two_qubit_basic": 233,
+        "two_qubit_native": 233,
+        "total_basic": 521,
+        "total_native": 521,
+        "depth": 78
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 170.04429548978806,
+          "qubits": 36,
+          "t_count": 164,
+          "two_qubit_basic": 207,
+          "two_qubit_native": 207,
+          "total_basic": 388,
+          "total_native": 388,
+          "depth": 66,
+          "basic_depth": 66
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 214.79760855436325,
+          "qubits": 36,
+          "t_count": 162,
+          "two_qubit_basic": 233,
+          "two_qubit_native": 233,
+          "total_basic": 413,
+          "total_native": 413,
+          "depth": 71,
+          "basic_depth": 71
+        }
+      }
+    },
+    {
+      "name": "gf2^10_mult",
+      "source": "orig98",
+      "suite": "ind_nam",
+      "family": "gf2_mult",
+      "qubits": 30,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 30,
+        "t_count": 700,
+        "two_qubit_basic": 609,
+        "two_qubit_native": 609,
+        "total_basic": 1509,
+        "total_native": 1509,
+        "depth": 341
+      },
+      "results": {
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 316.163320094347,
+          "qubits": 30,
+          "t_count": 500,
+          "two_qubit_basic": 609,
+          "two_qubit_native": 609,
+          "total_basic": 1129,
+          "total_native": 1129,
+          "depth": 306,
+          "basic_depth": 306
+        },
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 438.7522414326668,
+          "qubits": 30,
+          "t_count": 410,
+          "two_qubit_basic": 609,
+          "two_qubit_native": 609,
+          "total_basic": 1046,
+          "total_native": 1046,
+          "depth": 301,
+          "basic_depth": 301
+        }
+      }
+    },
+    {
+      "name": "gf2^16_mult",
+      "source": "orig98",
+      "suite": "ind_nam",
+      "family": "gf2_mult",
+      "qubits": 48,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 48,
+        "t_count": 1792,
+        "two_qubit_basic": 1581,
+        "two_qubit_native": 1581,
+        "total_basic": 3885,
+        "total_native": 3885,
+        "depth": 578
+      },
+      "results": {
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 787.1442809700966,
+          "qubits": 48,
+          "t_count": 1280,
+          "two_qubit_basic": 1581,
+          "two_qubit_native": 1581,
+          "total_basic": 2861,
+          "total_native": 2861,
+          "depth": 517,
+          "basic_depth": 517
+        },
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1462.4539837241173,
+          "qubits": 48,
+          "t_count": 1040,
+          "two_qubit_basic": 1581,
+          "two_qubit_native": 1581,
+          "total_basic": 2633,
+          "total_native": 2633,
+          "depth": 500,
+          "basic_depth": 500
+        }
+      }
+    },
+    {
+      "name": "QFT32",
+      "source": "orig98",
+      "suite": "ind_nam",
+      "family": "oracle_arith",
+      "qubits": 32,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 32,
+        "t_count": 918,
+        "two_qubit_basic": 612,
+        "two_qubit_native": 612,
+        "total_basic": 1562,
+        "total_native": 1562,
+        "depth": 246
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 418.47898066043854,
+          "qubits": 32,
+          "t_count": 368,
+          "two_qubit_basic": 612,
+          "two_qubit_native": 612,
+          "total_basic": 1012,
+          "total_native": 1012,
+          "depth": 186,
+          "basic_depth": 186
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 437.1332414448261,
+          "qubits": 32,
+          "t_count": 368,
+          "two_qubit_basic": 612,
+          "two_qubit_native": 612,
+          "total_basic": 1012,
+          "total_native": 1012,
+          "depth": 216,
+          "basic_depth": 216
+        }
+      }
+    },
+    {
+      "name": "Adder16",
+      "source": "orig98",
+      "suite": "ind_nam",
+      "family": "oracle_arith",
+      "qubits": 47,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 47,
+        "t_count": 602,
+        "two_qubit_basic": 547,
+        "two_qubit_native": 547,
+        "total_basic": 1437,
+        "total_native": 1437,
+        "depth": 752
+      },
+      "results": {
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 316.4547085762024,
+          "qubits": 47,
+          "t_count": 344,
+          "two_qubit_basic": 547,
+          "two_qubit_native": 547,
+          "total_basic": 1008,
+          "total_native": 1008,
+          "depth": 666,
+          "basic_depth": 666
+        },
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 329.7122195363045,
+          "qubits": 47,
+          "t_count": 120,
+          "two_qubit_basic": 433,
+          "two_qubit_native": 433,
+          "total_basic": 724,
+          "total_native": 724,
+          "depth": 524,
+          "basic_depth": 524
+        }
+      }
+    },
+    {
+      "name": "Adder32",
+      "source": "orig98",
+      "suite": "ind_nam",
+      "family": "oracle_arith",
+      "qubits": 95,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 95,
+        "t_count": 1274,
+        "two_qubit_basic": 1155,
+        "two_qubit_native": 1155,
+        "total_basic": 3037,
+        "total_native": 3037,
+        "depth": 1584
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 855.5506840348244,
+          "qubits": 95,
+          "t_count": 248,
+          "two_qubit_basic": 913,
+          "two_qubit_native": 913,
+          "total_basic": 1524,
+          "total_native": 1524,
+          "depth": 1100,
+          "basic_depth": 1100
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 541.1806292831898,
+          "qubits": 95,
+          "t_count": 728,
+          "two_qubit_basic": 1155,
+          "two_qubit_native": 1155,
+          "total_basic": 2128,
+          "total_native": 2128,
+          "depth": 1402,
+          "basic_depth": 1402
+        }
+      }
+    },
+    {
+      "name": "Adder64",
+      "source": "orig98",
+      "suite": "ind_nam",
+      "family": "oracle_arith",
+      "qubits": 191,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 191,
+        "t_count": 2618,
+        "two_qubit_basic": 2371,
+        "two_qubit_native": 2371,
+        "total_basic": 6237,
+        "total_native": 6237,
+        "depth": 3248
+      },
+      "results": {
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1879.9348287284374,
+          "qubits": 191,
+          "t_count": 1496,
+          "two_qubit_basic": 2371,
+          "two_qubit_native": 2371,
+          "total_basic": 4368,
+          "total_native": 4368,
+          "depth": 2874,
+          "basic_depth": 2874
+        },
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 3292.2742925584316,
+          "qubits": 191,
+          "t_count": 504,
+          "two_qubit_basic": 1873,
+          "two_qubit_native": 1873,
+          "total_basic": 3124,
+          "total_native": 3124,
+          "depth": 2252,
+          "basic_depth": 2252
+        }
+      }
+    },
+    {
+      "name": "QFTAdd16",
+      "source": "orig98",
+      "suite": "ind_nam",
+      "family": "oracle_arith",
+      "qubits": 32,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 32,
+        "t_count": 1026,
+        "two_qubit_basic": 716,
+        "two_qubit_native": 716,
+        "total_basic": 1822,
+        "total_native": 1822,
+        "depth": 291
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 503.87702137231827,
+          "qubits": 32,
+          "t_count": 402,
+          "two_qubit_basic": 716,
+          "two_qubit_native": 716,
+          "total_basic": 1136,
+          "total_native": 1136,
+          "depth": 218,
+          "basic_depth": 218
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 373.8920949399471,
+          "qubits": 32,
+          "t_count": 402,
+          "two_qubit_basic": 716,
+          "two_qubit_native": 716,
+          "total_basic": 1136,
+          "total_native": 1136,
+          "depth": 238,
+          "basic_depth": 238
+        }
+      }
+    },
+    {
+      "name": "QFTAdd32",
+      "source": "orig98",
+      "suite": "ind_nam",
+      "family": "oracle_arith",
+      "qubits": 64,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 64,
+        "t_count": 2754,
+        "two_qubit_basic": 1900,
+        "two_qubit_native": 1900,
+        "total_basic": 4814,
+        "total_native": 4814,
+        "depth": 547
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1277.6338160037994,
+          "qubits": 64,
+          "t_count": 1042,
+          "two_qubit_basic": 1900,
+          "two_qubit_native": 1900,
+          "total_basic": 2976,
+          "total_native": 2976,
+          "depth": 410,
+          "basic_depth": 410
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1092.4731940031052,
+          "qubits": 64,
+          "t_count": 1042,
+          "two_qubit_basic": 1900,
+          "two_qubit_native": 1900,
+          "total_basic": 2976,
+          "total_native": 2976,
+          "depth": 462,
+          "basic_depth": 462
+        }
+      }
+    },
+    {
+      "name": "qft_32",
+      "source": "orig98",
+      "suite": "ind_mqt",
+      "family": "qft",
+      "qubits": 32,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 32,
+        "t_count": 1488,
+        "two_qubit_basic": 1040,
+        "two_qubit_native": 1040,
+        "total_basic": 2560,
+        "total_native": 2560,
+        "depth": 249
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 586.0009379684925,
+          "qubits": 32,
+          "t_count": 554,
+          "two_qubit_basic": 1040,
+          "two_qubit_native": 1040,
+          "total_basic": 1630,
+          "total_native": 1630,
+          "depth": 219,
+          "basic_depth": 219
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 373.222291469574,
+          "qubits": 32,
+          "t_count": 554,
+          "two_qubit_basic": 1040,
+          "two_qubit_native": 1040,
+          "total_basic": 1630,
+          "total_native": 1630,
+          "depth": 189,
+          "basic_depth": 189
+        }
+      }
+    },
+    {
+      "name": "qaoa_48q_p2",
+      "source": "orig98",
+      "suite": "ind_mqt",
+      "family": "qaoa",
+      "qubits": 48,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 48,
+        "t_count": 240,
+        "two_qubit_basic": 288,
+        "two_qubit_native": 288,
+        "total_basic": 576,
+        "total_native": 576,
+        "depth": 297
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 168.47451031208038,
+          "qubits": 48,
+          "t_count": 240,
+          "two_qubit_basic": 288,
+          "two_qubit_native": 288,
+          "total_basic": 576,
+          "total_native": 576,
+          "depth": 297,
+          "basic_depth": 297
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 288.6000759899616,
+          "qubits": 48,
+          "t_count": 240,
+          "two_qubit_basic": 288,
+          "two_qubit_native": 288,
+          "total_basic": 576,
+          "total_native": 576,
+          "depth": 297,
+          "basic_depth": 297
+        }
+      }
+    },
+    {
+      "name": "qaoa_80q_p2",
+      "source": "orig98",
+      "suite": "ind_mqt",
+      "family": "qaoa",
+      "qubits": 80,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 80,
+        "t_count": 400,
+        "two_qubit_basic": 480,
+        "two_qubit_native": 480,
+        "total_basic": 960,
+        "total_native": 960,
+        "depth": 489
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 369.92067843675613,
+          "qubits": 80,
+          "t_count": 400,
+          "two_qubit_basic": 480,
+          "two_qubit_native": 480,
+          "total_basic": 960,
+          "total_native": 960,
+          "depth": 489,
+          "basic_depth": 489
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 355.73165118694305,
+          "qubits": 80,
+          "t_count": 400,
+          "two_qubit_basic": 480,
+          "two_qubit_native": 480,
+          "total_basic": 960,
+          "total_native": 960,
+          "depth": 489,
+          "basic_depth": 489
+        }
+      }
+    },
+    {
+      "name": "qaoa_100q_p2",
+      "source": "orig98",
+      "suite": "ind_mqt",
+      "family": "qaoa",
+      "qubits": 100,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 100,
+        "t_count": 500,
+        "two_qubit_basic": 600,
+        "two_qubit_native": 600,
+        "total_basic": 1200,
+        "total_native": 1200,
+        "depth": 609
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 352.1092012524605,
+          "qubits": 100,
+          "t_count": 500,
+          "two_qubit_basic": 600,
+          "two_qubit_native": 600,
+          "total_basic": 1200,
+          "total_native": 1200,
+          "depth": 609,
+          "basic_depth": 609
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 313.91532719135284,
+          "qubits": 100,
+          "t_count": 500,
+          "two_qubit_basic": 600,
+          "two_qubit_native": 600,
+          "total_basic": 1200,
+          "total_native": 1200,
+          "depth": 609,
+          "basic_depth": 609
+        }
+      }
+    },
+    {
+      "name": "trotter_48q_s2",
+      "source": "orig98",
+      "suite": "ind_mqt",
+      "family": "trotter",
+      "qubits": 48,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 48,
+        "t_count": 280,
+        "two_qubit_basic": 744,
+        "two_qubit_native": 744,
+        "total_basic": 1584,
+        "total_native": 1584,
+        "depth": 423
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 327.48212292790413,
+          "qubits": 48,
+          "t_count": 280,
+          "two_qubit_basic": 744,
+          "two_qubit_native": 744,
+          "total_basic": 1118,
+          "total_native": 1118,
+          "depth": 348,
+          "basic_depth": 348
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 373.99908155202866,
+          "qubits": 48,
+          "t_count": 280,
+          "two_qubit_basic": 744,
+          "two_qubit_native": 744,
+          "total_basic": 1118,
+          "total_native": 1118,
+          "depth": 348,
+          "basic_depth": 348
+        }
+      }
+    },
+    {
+      "name": "trotter_80q_s2",
+      "source": "orig98",
+      "suite": "ind_mqt",
+      "family": "trotter",
+      "qubits": 80,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 80,
+        "t_count": 472,
+        "two_qubit_basic": 1256,
+        "two_qubit_native": 1256,
+        "total_basic": 2672,
+        "total_native": 2672,
+        "depth": 679
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 366.5485866367817,
+          "qubits": 80,
+          "t_count": 472,
+          "two_qubit_basic": 1256,
+          "two_qubit_native": 1256,
+          "total_basic": 1886,
+          "total_native": 1886,
+          "depth": 556,
+          "basic_depth": 556
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 488.3161783218384,
+          "qubits": 80,
+          "t_count": 472,
+          "two_qubit_basic": 1256,
+          "two_qubit_native": 1256,
+          "total_basic": 1886,
+          "total_native": 1886,
+          "depth": 556,
+          "basic_depth": 556
+        }
+      }
+    },
+    {
+      "name": "trotter_100q_s2",
+      "source": "orig98",
+      "suite": "ind_mqt",
+      "family": "trotter",
+      "qubits": 100,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 100,
+        "t_count": 592,
+        "two_qubit_basic": 1576,
+        "two_qubit_native": 1576,
+        "total_basic": 3352,
+        "total_native": 3352,
+        "depth": 839
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 397.1976265311241,
+          "qubits": 100,
+          "t_count": 592,
+          "two_qubit_basic": 1576,
+          "two_qubit_native": 1576,
+          "total_basic": 2366,
+          "total_native": 2366,
+          "depth": 686,
+          "basic_depth": 686
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 538.5691821575165,
+          "qubits": 100,
+          "t_count": 592,
+          "two_qubit_basic": 1576,
+          "two_qubit_native": 1576,
+          "total_basic": 2366,
+          "total_native": 2366,
+          "depth": 686,
+          "basic_depth": 686
+        }
+      }
+    },
+    {
+      "name": "cuccaro_adder_16 (34q)",
+      "source": "orig98",
+      "suite": "ind_mqt",
+      "family": "adder",
+      "qubits": 34,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 34,
+        "t_count": 224,
+        "two_qubit_basic": 257,
+        "two_qubit_native": 257,
+        "total_basic": 545,
+        "total_native": 545,
+        "depth": 386
+      },
+      "results": {
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 170.88064178824425,
+          "qubits": 34,
+          "t_count": 128,
+          "two_qubit_basic": 257,
+          "two_qubit_native": 257,
+          "total_basic": 433,
+          "total_native": 433,
+          "depth": 323,
+          "basic_depth": 323
+        },
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 142.44922623038292,
+          "qubits": 34,
+          "t_count": 128,
+          "two_qubit_basic": 225,
+          "two_qubit_native": 225,
+          "total_basic": 401,
+          "total_native": 401,
+          "depth": 307,
+          "basic_depth": 307
+        }
+      }
+    },
+    {
+      "name": "cuccaro_adder_32 (66q)",
+      "source": "orig98",
+      "suite": "ind_mqt",
+      "family": "adder",
+      "qubits": 66,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 66,
+        "t_count": 448,
+        "two_qubit_basic": 513,
+        "two_qubit_native": 513,
+        "total_basic": 1089,
+        "total_native": 1089,
+        "depth": 770
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 257.2057768702507,
+          "qubits": 66,
+          "t_count": 256,
+          "two_qubit_basic": 449,
+          "two_qubit_native": 449,
+          "total_basic": 801,
+          "total_native": 801,
+          "depth": 611,
+          "basic_depth": 611
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 342.2688953578472,
+          "qubits": 66,
+          "t_count": 256,
+          "two_qubit_basic": 513,
+          "two_qubit_native": 513,
+          "total_basic": 865,
+          "total_native": 865,
+          "depth": 643,
+          "basic_depth": 643
+        }
+      }
+    },
+    {
+      "name": "cuccaro_adder_50 (102q)",
+      "source": "orig98",
+      "suite": "ind_mqt",
+      "family": "adder",
+      "qubits": 102,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 102,
+        "t_count": 700,
+        "two_qubit_basic": 801,
+        "two_qubit_native": 801,
+        "total_basic": 1701,
+        "total_native": 1701,
+        "depth": 1202
+      },
+      "results": {
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 219.8658362030983,
+          "qubits": 102,
+          "t_count": 400,
+          "two_qubit_basic": 801,
+          "two_qubit_native": 801,
+          "total_basic": 1351,
+          "total_native": 1351,
+          "depth": 1003,
+          "basic_depth": 1003
+        },
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 410.95078736543655,
+          "qubits": 102,
+          "t_count": 400,
+          "two_qubit_basic": 701,
+          "two_qubit_native": 701,
+          "total_basic": 1251,
+          "total_native": 1251,
+          "depth": 953,
+          "basic_depth": 953
+        }
+      }
+    },
+    {
+      "name": "tof_20 (39q)",
+      "source": "orig98",
+      "suite": "ind_mqt",
+      "family": "toffoli",
+      "qubits": 39,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 39,
+        "t_count": 259,
+        "two_qubit_basic": 222,
+        "two_qubit_native": 222,
+        "total_basic": 555,
+        "total_native": 555,
+        "depth": 371
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 276.4703780412674,
+          "qubits": 39,
+          "t_count": 151,
+          "two_qubit_basic": 186,
+          "two_qubit_native": 186,
+          "total_basic": 391,
+          "total_native": 391,
+          "depth": 264,
+          "basic_depth": 264
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 205.09887114167213,
+          "qubits": 39,
+          "t_count": 151,
+          "two_qubit_basic": 222,
+          "two_qubit_native": 222,
+          "total_basic": 427,
+          "total_native": 427,
+          "depth": 316,
+          "basic_depth": 316
+        }
+      }
+    },
+    {
+      "name": "tof_35 (69q)",
+      "source": "orig98",
+      "suite": "ind_mqt",
+      "family": "toffoli",
+      "qubits": 69,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 69,
+        "t_count": 469,
+        "two_qubit_basic": 402,
+        "two_qubit_native": 402,
+        "total_basic": 1005,
+        "total_native": 1005,
+        "depth": 671
+      },
+      "results": {
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 338.7332409620285,
+          "qubits": 69,
+          "t_count": 271,
+          "two_qubit_basic": 402,
+          "two_qubit_native": 402,
+          "total_basic": 772,
+          "total_native": 772,
+          "depth": 571,
+          "basic_depth": 571
+        },
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 364.69515413045883,
+          "qubits": 69,
+          "t_count": 271,
+          "two_qubit_basic": 336,
+          "two_qubit_native": 336,
+          "total_basic": 706,
+          "total_native": 706,
+          "depth": 474,
+          "basic_depth": 474
+        }
+      }
+    },
+    {
+      "name": "tof_50 (99q)",
+      "source": "orig98",
+      "suite": "ind_mqt",
+      "family": "toffoli",
+      "qubits": 99,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 99,
+        "t_count": 679,
+        "two_qubit_basic": 582,
+        "two_qubit_native": 582,
+        "total_basic": 1455,
+        "total_native": 1455,
+        "depth": 971
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 467.3352539539337,
+          "qubits": 99,
+          "t_count": 391,
+          "two_qubit_basic": 486,
+          "two_qubit_native": 486,
+          "total_basic": 1021,
+          "total_native": 1021,
+          "depth": 684,
+          "basic_depth": 684
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 412.4029651284218,
+          "qubits": 99,
+          "t_count": 391,
+          "two_qubit_basic": 582,
+          "two_qubit_native": 582,
+          "total_basic": 1117,
+          "total_native": 1117,
+          "depth": 826,
+          "basic_depth": 826
+        }
+      }
+    },
+    {
+      "name": "bv_64",
+      "source": "orig98",
+      "suite": "ind_mqt",
+      "family": "oracle",
+      "qubits": 64,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 64,
+        "t_count": 0,
+        "two_qubit_basic": 94,
+        "two_qubit_native": 94,
+        "total_basic": 222,
+        "total_native": 222,
+        "depth": 97
+      },
+      "results": {
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 218.80639344453812,
+          "qubits": 64,
+          "t_count": 0,
+          "two_qubit_basic": 94,
+          "two_qubit_native": 94,
+          "total_basic": 222,
+          "total_native": 222,
+          "depth": 97,
+          "basic_depth": 97
+        },
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 244.26614493131638,
+          "qubits": 64,
+          "t_count": 0,
+          "two_qubit_basic": 32,
+          "two_qubit_native": 32,
+          "total_basic": 98,
+          "total_native": 98,
+          "depth": 35,
+          "basic_depth": 35
+        }
+      }
+    },
+    {
+      "name": "dj_64",
+      "source": "orig98",
+      "suite": "ind_mqt",
+      "family": "oracle",
+      "qubits": 64,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 64,
+        "t_count": 0,
+        "two_qubit_basic": 63,
+        "two_qubit_native": 63,
+        "total_basic": 255,
+        "total_native": 255,
+        "depth": 67
+      },
+      "results": {
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 225.7579006254673,
+          "qubits": 64,
+          "t_count": 0,
+          "two_qubit_basic": 63,
+          "two_qubit_native": 63,
+          "total_basic": 255,
+          "total_native": 255,
+          "depth": 67,
+          "basic_depth": 67
+        },
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 151.09437331557274,
+          "qubits": 64,
+          "t_count": 0,
+          "two_qubit_basic": 63,
+          "two_qubit_native": 63,
+          "total_basic": 191,
+          "total_native": 191,
+          "depth": 66,
+          "basic_depth": 66
+        }
+      }
+    },
+    {
+      "name": "graphstate_64",
+      "source": "orig98",
+      "suite": "ind_mqt",
+      "family": "state_prep",
+      "qubits": 64,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 64,
+        "t_count": 0,
+        "two_qubit_basic": 80,
+        "two_qubit_native": 80,
+        "total_basic": 304,
+        "total_native": 304,
+        "depth": 132
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 137.65669986605644,
+          "qubits": 64,
+          "t_count": 0,
+          "two_qubit_basic": 80,
+          "two_qubit_native": 80,
+          "total_basic": 144,
+          "total_native": 144,
+          "depth": 129,
+          "basic_depth": 129
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 191.42265990376472,
+          "qubits": 64,
+          "t_count": 0,
+          "two_qubit_basic": 80,
+          "two_qubit_native": 80,
+          "total_basic": 144,
+          "total_native": 144,
+          "depth": 129,
+          "basic_depth": 129
+        }
+      }
+    },
+    {
+      "name": "ghz_100",
+      "source": "orig98",
+      "suite": "ind_mqt",
+      "family": "state_prep",
+      "qubits": 100,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 100,
+        "t_count": 0,
+        "two_qubit_basic": 99,
+        "two_qubit_native": 99,
+        "total_basic": 298,
+        "total_native": 298,
+        "depth": 199
+      },
+      "results": {
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 118.29441413283348,
+          "qubits": 100,
+          "t_count": 0,
+          "two_qubit_basic": 99,
+          "two_qubit_native": 99,
+          "total_basic": 100,
+          "total_native": 100,
+          "depth": 100,
+          "basic_depth": 100
+        },
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 141.0902701318264,
+          "qubits": 100,
+          "t_count": 0,
+          "two_qubit_basic": 99,
+          "two_qubit_native": 99,
+          "total_basic": 100,
+          "total_native": 100,
+          "depth": 100,
+          "basic_depth": 100
+        }
+      }
+    },
+    {
+      "name": "qbl__multiplier_n400",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 400,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 400,
+        "t_count": 222320,
+        "two_qubit_basic": 216000,
+        "two_qubit_native": 216000,
+        "total_basic": 501877,
+        "total_native": 501877,
+        "depth": 197315
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 241388.6683061719,
+          "error": "TIMEOUT (240s)"
+        },
+        "Feynman_O2_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240745.22994086146,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "mqt__graphstate_42q",
+      "source": "114new",
+      "suite": "pub_scout5",
+      "family": "mqt",
+      "qubits": 42,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 42,
+        "t_count": 0,
+        "two_qubit_basic": 42,
+        "two_qubit_native": 42,
+        "total_basic": 84,
+        "total_native": 84,
+        "depth": 7
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 129.33145090937614,
+          "qubits": 42,
+          "t_count": 0,
+          "two_qubit_basic": 42,
+          "two_qubit_native": 42,
+          "total_basic": 84,
+          "total_native": 84,
+          "depth": 11,
+          "basic_depth": 11
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 94.95248645544052,
+          "qubits": 42,
+          "t_count": 0,
+          "two_qubit_basic": 42,
+          "two_qubit_native": 42,
+          "total_basic": 84,
+          "total_native": 84,
+          "depth": 7,
+          "basic_depth": 7
+        }
+      }
+    },
+    {
+      "name": "voqc__Adder2048",
+      "source": "114new",
+      "suite": "pub_scout2",
+      "family": "voqc",
+      "qubits": 6143,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 6143,
+        "t_count": 85946,
+        "two_qubit_basic": 77763,
+        "two_qubit_native": 77763,
+        "total_basic": 204637,
+        "total_native": 204637,
+        "depth": 106416
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240173.31840842962,
+          "error": "TIMEOUT (240s)"
+        },
+        "Feynman_O2_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240336.47854998708,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "voqc__Adder1024",
+      "source": "114new",
+      "suite": "pub_scout2",
+      "family": "voqc",
+      "qubits": 3071,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 3071,
+        "t_count": 42938,
+        "two_qubit_basic": 38851,
+        "two_qubit_native": 38851,
+        "total_basic": 102237,
+        "total_native": 102237,
+        "depth": 53168
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240154.8004336655,
+          "error": "TIMEOUT (240s)"
+        },
+        "Feynman_O2_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240806.1472401023,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "qbl__multiplier_n45",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 45,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 45,
+        "t_count": 2646,
+        "two_qubit_basic": 2574,
+        "two_qubit_native": 2574,
+        "total_basic": 5981,
+        "total_native": 5981,
+        "depth": 2397
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1729.1926443576813,
+          "qubits": 45,
+          "t_count": 808,
+          "two_qubit_basic": 1666,
+          "two_qubit_native": 1666,
+          "total_basic": 2825,
+          "total_native": 2825,
+          "depth": 1282,
+          "basic_depth": 1282
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1547.8201024234295,
+          "qubits": 45,
+          "t_count": 1512,
+          "two_qubit_basic": 2574,
+          "two_qubit_native": 2574,
+          "total_basic": 4272,
+          "total_native": 4272,
+          "depth": 2118,
+          "basic_depth": 2118
+        }
+      }
+    },
+    {
+      "name": "nwq__qec_9qubit_34q",
+      "source": "114new",
+      "suite": "pub_scout8",
+      "family": "nwq",
+      "qubits": 34,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 34,
+        "t_count": 0,
+        "two_qubit_basic": 64,
+        "two_qubit_native": 64,
+        "total_basic": 106,
+        "total_native": 106,
+        "depth": 16
+      },
+      "results": {
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 159.21585261821747,
+          "qubits": 34,
+          "t_count": 0,
+          "two_qubit_basic": 64,
+          "two_qubit_native": 64,
+          "total_basic": 106,
+          "total_native": 106,
+          "depth": 16,
+          "basic_depth": 16
+        },
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 180.41834607720375,
+          "qubits": 34,
+          "t_count": 0,
+          "two_qubit_basic": 64,
+          "two_qubit_native": 64,
+          "total_basic": 106,
+          "total_native": 106,
+          "depth": 16,
+          "basic_depth": 16
+        }
+      }
+    },
+    {
+      "name": "qbl__multiplier_n350",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 350,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 350,
+        "t_count": 170030,
+        "two_qubit_basic": 165200,
+        "two_qubit_native": 165200,
+        "total_basic": 383844,
+        "total_native": 383844,
+        "depth": 150945
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 241241.49438738823,
+          "error": "TIMEOUT (240s)"
+        },
+        "Feynman_O2_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240689.8380368948,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "qbl__multiplier_n75",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 75,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 75,
+        "t_count": 7560,
+        "two_qubit_basic": 7350,
+        "two_qubit_native": 7350,
+        "total_basic": 17077,
+        "total_native": 17077,
+        "depth": 6771
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 16462.866347283125,
+          "qubits": 75,
+          "t_count": 2326,
+          "two_qubit_basic": 4750,
+          "two_qubit_native": 4750,
+          "total_basic": 8026,
+          "total_native": 8026,
+          "depth": 3658,
+          "basic_depth": 3658
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 14426.589384675026,
+          "qubits": 75,
+          "t_count": 4320,
+          "two_qubit_basic": 7350,
+          "two_qubit_native": 7350,
+          "total_basic": 12161,
+          "total_native": 12161,
+          "depth": 5962,
+          "basic_depth": 5962
+        }
+      }
+    },
+    {
+      "name": "atq__unary_iteration_n5",
+      "source": "114new",
+      "suite": "pub_scout2",
+      "family": "atq",
+      "qubits": 42,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 42,
+        "t_count": 434,
+        "two_qubit_basic": 387,
+        "two_qubit_native": 387,
+        "total_basic": 943,
+        "total_native": 943,
+        "depth": 636
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 231.2272973358631,
+          "qubits": 42,
+          "t_count": 204,
+          "two_qubit_basic": 263,
+          "two_qubit_native": 263,
+          "total_basic": 509,
+          "total_native": 509,
+          "depth": 381,
+          "basic_depth": 381
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 221.80865705013275,
+          "qubits": 42,
+          "t_count": 248,
+          "two_qubit_basic": 387,
+          "two_qubit_native": 387,
+          "total_basic": 718,
+          "total_native": 718,
+          "depth": 558,
+          "basic_depth": 558
+        }
+      }
+    },
+    {
+      "name": "pyzx__cycle17_3-corrected",
+      "source": "114new",
+      "suite": "pub_scout2",
+      "family": "pyzx",
+      "qubits": 35,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 35,
+        "t_count": 4739,
+        "two_qubit_basic": 4065,
+        "two_qubit_native": 4065,
+        "total_basic": 10158,
+        "total_native": 10158,
+        "depth": 6145
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 5719.529576599598,
+          "qubits": 35,
+          "t_count": 1491,
+          "two_qubit_basic": 3199,
+          "two_qubit_native": 3199,
+          "total_basic": 5948,
+          "total_native": 5948,
+          "depth": 4295,
+          "basic_depth": 4295
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 4493.29374730587,
+          "qubits": 35,
+          "t_count": 2799,
+          "two_qubit_basic": 4065,
+          "two_qubit_native": 4065,
+          "total_basic": 7447,
+          "total_native": 7447,
+          "depth": 5193,
+          "basic_depth": 5193
+        }
+      }
+    },
+    {
+      "name": "autoq__grover_40q",
+      "source": "114new",
+      "suite": "pub_scout8",
+      "family": "autoq",
+      "qubits": 40,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 40,
+        "t_count": 416472,
+        "two_qubit_basic": 358584,
+        "two_qubit_native": 358584,
+        "total_basic": 974471,
+        "total_native": 974471,
+        "depth": 599785
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240426.2041002512,
+          "error": "TIMEOUT (240s)"
+        },
+        "Feynman_O2_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240311.04175373912,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "veriq__grover_99q",
+      "source": "114new",
+      "suite": "pub_scout8",
+      "family": "veriq",
+      "qubits": 99,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 99,
+        "t_count": 1344,
+        "two_qubit_basic": 1152,
+        "two_qubit_native": 1152,
+        "total_basic": 3134,
+        "total_native": 3134,
+        "depth": 1925
+      },
+      "results": {
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 565.76843932271,
+          "qubits": 99,
+          "t_count": 774,
+          "two_qubit_basic": 1152,
+          "two_qubit_native": 1152,
+          "total_basic": 2455,
+          "total_native": 2455,
+          "depth": 1638,
+          "basic_depth": 1638
+        },
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1177.758451551199,
+          "qubits": 99,
+          "t_count": 680,
+          "two_qubit_basic": 962,
+          "two_qubit_native": 962,
+          "total_basic": 2119,
+          "total_native": 2119,
+          "depth": 1308,
+          "basic_depth": 1308
+        }
+      }
+    },
+    {
+      "name": "qbl__square_root_n60",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 60,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 60,
+        "t_count": 427994,
+        "two_qubit_basic": 415123,
+        "two_qubit_native": 415123,
+        "total_basic": 1061939,
+        "total_native": 1061939,
+        "depth": 562346
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240378.40998917818,
+          "error": "TIMEOUT (240s)"
+        },
+        "Feynman_O2_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240381.04121387005,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "autoq__oegrover_199q",
+      "source": "114new",
+      "suite": "pub_scout8",
+      "family": "autoq",
+      "qubits": 199,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 199,
+        "t_count": 2744,
+        "two_qubit_basic": 2354,
+        "two_qubit_native": 2354,
+        "total_basic": 6383,
+        "total_native": 6383,
+        "depth": 3539
+      },
+      "results": {
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1905.7063683867455,
+          "qubits": 199,
+          "t_count": 1568,
+          "two_qubit_basic": 2354,
+          "two_qubit_native": 2354,
+          "total_basic": 4811,
+          "total_native": 4811,
+          "depth": 2950,
+          "basic_depth": 2950
+        },
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 4206.322766840458,
+          "qubits": 199,
+          "t_count": 1372,
+          "two_qubit_basic": 1962,
+          "two_qubit_native": 1962,
+          "total_basic": 4023,
+          "total_native": 4023,
+          "depth": 2655,
+          "basic_depth": 2655
+        }
+      }
+    },
+    {
+      "name": "autoq__mctoffoli_2000q",
+      "source": "114new",
+      "suite": "pub_scout8",
+      "family": "autoq",
+      "qubits": 2000,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 2000,
+        "t_count": 13986,
+        "two_qubit_basic": 11989,
+        "two_qubit_native": 11989,
+        "total_basic": 29971,
+        "total_native": 29971,
+        "depth": 17986
+      },
+      "results": {
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 121406.19010478258,
+          "qubits": 2000,
+          "t_count": 7992,
+          "two_qubit_basic": 11989,
+          "two_qubit_native": 11989,
+          "total_basic": 22978,
+          "total_native": 22978,
+          "depth": 14989,
+          "basic_depth": 14989
+        },
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 197972.49571606517,
+          "qubits": 2000,
+          "t_count": 7992,
+          "two_qubit_basic": 9991,
+          "two_qubit_native": 9991,
+          "total_basic": 20980,
+          "total_native": 20980,
+          "depth": 13990,
+          "basic_depth": 13990
+        }
+      }
+    },
+    {
+      "name": "qbl__adder_n118",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 118,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 118,
+        "t_count": 728,
+        "two_qubit_basic": 845,
+        "two_qubit_native": 845,
+        "total_basic": 1834,
+        "total_native": 1834,
+        "depth": 639
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 234.86071079969406,
+          "qubits": 118,
+          "t_count": 416,
+          "two_qubit_basic": 741,
+          "two_qubit_native": 741,
+          "total_basic": 1326,
+          "total_native": 1326,
+          "depth": 528,
+          "basic_depth": 528
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 313.3445344865322,
+          "qubits": 118,
+          "t_count": 416,
+          "two_qubit_basic": 845,
+          "two_qubit_native": 845,
+          "total_basic": 1470,
+          "total_native": 1470,
+          "depth": 528,
+          "basic_depth": 528
+        }
+      }
+    },
+    {
+      "name": "qbl__adder_n64",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 64,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 64,
+        "t_count": 392,
+        "two_qubit_basic": 455,
+        "two_qubit_native": 455,
+        "total_basic": 988,
+        "total_native": 988,
+        "depth": 369
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 135.7143372297287,
+          "qubits": 64,
+          "t_count": 224,
+          "two_qubit_basic": 399,
+          "two_qubit_native": 399,
+          "total_basic": 714,
+          "total_native": 714,
+          "depth": 306,
+          "basic_depth": 306
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 191.49144738912582,
+          "qubits": 64,
+          "t_count": 224,
+          "two_qubit_basic": 455,
+          "two_qubit_native": 455,
+          "total_basic": 792,
+          "total_native": 792,
+          "depth": 306,
+          "basic_depth": 306
+        }
+      }
+    },
+    {
+      "name": "nwq__square_root_45q",
+      "source": "114new",
+      "suite": "pub_scout8",
+      "family": "nwq",
+      "qubits": 45,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 45,
+        "t_count": 55860,
+        "two_qubit_basic": 54151,
+        "two_qubit_native": 54151,
+        "total_basic": 138794,
+        "total_native": 138794,
+        "depth": 73815
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 120350.60364380479,
+          "qubits": 45,
+          "t_count": 23968,
+          "two_qubit_basic": 46171,
+          "two_qubit_native": 46171,
+          "total_basic": 86384,
+          "total_native": 86384,
+          "depth": 53310,
+          "basic_depth": 53310
+        },
+        "Feynman_O2_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240173.1427386403,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "guoq__TFIM_step_100_32",
+      "source": "114new",
+      "suite": "pub_scout6",
+      "family": "guoq",
+      "qubits": 32,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 32,
+        "t_count": 2466,
+        "two_qubit_basic": 992,
+        "two_qubit_native": 992,
+        "total_basic": 25792,
+        "total_native": 25792,
+        "depth": 992
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 860.2317273616791,
+          "qubits": 32,
+          "t_count": 1506,
+          "two_qubit_basic": 992,
+          "two_qubit_native": 992,
+          "total_basic": 4496,
+          "total_native": 4496,
+          "depth": 193,
+          "basic_depth": 193
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 58888.04145902395,
+          "qubits": 32,
+          "t_count": 1506,
+          "two_qubit_basic": 992,
+          "two_qubit_native": 992,
+          "total_basic": 4489,
+          "total_native": 4489,
+          "depth": 193,
+          "basic_depth": 193
+        }
+      }
+    },
+    {
+      "name": "atq__basis_change_p6_o3",
+      "source": "114new",
+      "suite": "pub_scout6",
+      "family": "atq",
+      "qubits": 31,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 31,
+        "t_count": 224,
+        "two_qubit_basic": 344,
+        "two_qubit_native": 344,
+        "total_basic": 692,
+        "total_native": 692,
+        "depth": 442
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 215.99679812788963,
+          "qubits": 31,
+          "t_count": 100,
+          "two_qubit_basic": 304,
+          "two_qubit_native": 304,
+          "total_basic": 482,
+          "total_native": 482,
+          "depth": 340,
+          "basic_depth": 340
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 153.59511971473694,
+          "qubits": 31,
+          "t_count": 128,
+          "two_qubit_basic": 344,
+          "two_qubit_native": 344,
+          "total_basic": 540,
+          "total_native": 540,
+          "depth": 376,
+          "basic_depth": 376
+        }
+      }
+    },
+    {
+      "name": "atq__basis_change_p4_o5",
+      "source": "114new",
+      "suite": "pub_scout6",
+      "family": "atq",
+      "qubits": 31,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 31,
+        "t_count": 224,
+        "two_qubit_basic": 368,
+        "two_qubit_native": 368,
+        "total_basic": 776,
+        "total_native": 776,
+        "depth": 492
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 283.684391528368,
+          "qubits": 31,
+          "t_count": 92,
+          "two_qubit_basic": 320,
+          "two_qubit_native": 320,
+          "total_basic": 508,
+          "total_native": 508,
+          "depth": 360,
+          "basic_depth": 360
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 287.6236252486706,
+          "qubits": 31,
+          "t_count": 128,
+          "two_qubit_basic": 368,
+          "two_qubit_native": 368,
+          "total_basic": 582,
+          "total_native": 582,
+          "depth": 406,
+          "basic_depth": 406
+        }
+      }
+    },
+    {
+      "name": "ftodd__adder_4096",
+      "source": "114new",
+      "suite": "pub_scout6",
+      "family": "ftodd",
+      "qubits": 8192,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 8192,
+        "t_count": 57330,
+        "two_qubit_basic": 69614,
+        "two_qubit_native": 69614,
+        "total_basic": 143324,
+        "total_native": 143324,
+        "depth": 94185
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240228.4008488059,
+          "error": "TIMEOUT (240s)"
+        },
+        "Feynman_O2_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240254.22831624746,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "voqc__QFT2048",
+      "source": "114new",
+      "suite": "pub_scout5",
+      "family": "voqc",
+      "qubits": 2048,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 2048,
+        "t_count": 73494,
+        "two_qubit_basic": 48996,
+        "two_qubit_native": 48996,
+        "total_basic": 124538,
+        "total_native": 124538,
+        "depth": 16374
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240213.07773515582,
+          "error": "TIMEOUT (240s)"
+        },
+        "Feynman_O2_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240252.10386514664,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "voqc__QFT1024",
+      "source": "114new",
+      "suite": "pub_scout5",
+      "family": "voqc",
+      "qubits": 1024,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 1024,
+        "t_count": 36630,
+        "two_qubit_basic": 24420,
+        "two_qubit_native": 24420,
+        "total_basic": 62074,
+        "total_native": 62074,
+        "depth": 8182
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240153.1686745584,
+          "error": "TIMEOUT (240s)"
+        },
+        "Feynman_O2_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240218.2329148054,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "atq__basis_change_p5_o4",
+      "source": "114new",
+      "suite": "pub_scout6",
+      "family": "atq",
+      "qubits": 32,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 32,
+        "t_count": 252,
+        "two_qubit_basic": 396,
+        "two_qubit_native": 396,
+        "total_basic": 810,
+        "total_native": 810,
+        "depth": 516
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 218.95477175712585,
+          "qubits": 32,
+          "t_count": 108,
+          "two_qubit_basic": 348,
+          "two_qubit_native": 348,
+          "total_basic": 551,
+          "total_native": 551,
+          "depth": 389,
+          "basic_depth": 389
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 243.25542524456978,
+          "qubits": 32,
+          "t_count": 144,
+          "two_qubit_basic": 396,
+          "two_qubit_native": 396,
+          "total_basic": 623,
+          "total_native": 623,
+          "depth": 434,
+          "basic_depth": 434
+        }
+      }
+    },
+    {
+      "name": "queso__qaoa_n30_p4",
+      "source": "114new",
+      "suite": "pub_scout6",
+      "family": "queso",
+      "qubits": 30,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 30,
+        "t_count": 300,
+        "two_qubit_basic": 360,
+        "two_qubit_native": 360,
+        "total_basic": 1650,
+        "total_native": 1650,
+        "depth": 115
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 239.14878070354462,
+          "qubits": 30,
+          "t_count": 300,
+          "two_qubit_basic": 360,
+          "two_qubit_native": 360,
+          "total_basic": 690,
+          "total_native": 690,
+          "depth": 84,
+          "basic_depth": 84
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 276.03722363710403,
+          "qubits": 30,
+          "t_count": 300,
+          "two_qubit_basic": 360,
+          "two_qubit_native": 360,
+          "total_basic": 690,
+          "total_native": 690,
+          "depth": 84,
+          "basic_depth": 84
+        }
+      }
+    },
+    {
+      "name": "atq__basis_change_p7_o3",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "atq",
+      "qubits": 36,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 36,
+        "t_count": 280,
+        "two_qubit_basic": 424,
+        "two_qubit_native": 424,
+        "total_basic": 844,
+        "total_native": 844,
+        "depth": 540
+      },
+      "results": {
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 228.9099581539631,
+          "qubits": 36,
+          "t_count": 160,
+          "two_qubit_basic": 424,
+          "two_qubit_native": 424,
+          "total_basic": 664,
+          "total_native": 664,
+          "depth": 462,
+          "basic_depth": 462
+        },
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 341.07742086052895,
+          "qubits": 36,
+          "t_count": 126,
+          "two_qubit_basic": 376,
+          "two_qubit_native": 376,
+          "total_basic": 595,
+          "total_native": 595,
+          "depth": 419,
+          "basic_depth": 419
+        }
+      }
+    },
+    {
+      "name": "autoq__bvsym_1000q",
+      "source": "114new",
+      "suite": "pub_scout8",
+      "family": "autoq",
+      "qubits": 1000,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 1000,
+        "t_count": 0,
+        "two_qubit_basic": 500,
+        "two_qubit_native": 500,
+        "total_basic": 2501,
+        "total_native": 2501,
+        "depth": 503
+      },
+      "results": {
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 492.6941879093647,
+          "qubits": 1000,
+          "t_count": 0,
+          "two_qubit_basic": 500,
+          "two_qubit_native": 500,
+          "total_basic": 501,
+          "total_native": 501,
+          "depth": 501,
+          "basic_depth": 501
+        },
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 2589.8979902267456,
+          "qubits": 1000,
+          "t_count": 0,
+          "two_qubit_basic": 500,
+          "two_qubit_native": 500,
+          "total_basic": 501,
+          "total_native": 501,
+          "depth": 501,
+          "basic_depth": 501
+        }
+      }
+    },
+    {
+      "name": "hlopt__max3sat_uf100_70q",
+      "source": "114new",
+      "suite": "pub_hamlib_opt",
+      "family": "hlopt",
+      "qubits": 70,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 70,
+        "t_count": 688,
+        "two_qubit_basic": 1558,
+        "two_qubit_native": 1558,
+        "total_basic": 2246,
+        "total_native": 2246,
+        "depth": 900
+      },
+      "results": {
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 368.12396720051765,
+          "qubits": 70,
+          "t_count": 688,
+          "two_qubit_basic": 1558,
+          "two_qubit_native": 1558,
+          "total_basic": 2246,
+          "total_native": 2246,
+          "depth": 900,
+          "basic_depth": 900
+        },
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1026.2464471161366,
+          "qubits": 70,
+          "t_count": 688,
+          "two_qubit_basic": 1558,
+          "two_qubit_native": 1558,
+          "total_basic": 2246,
+          "total_native": 2246,
+          "depth": 900,
+          "basic_depth": 900
+        }
+      }
+    },
+    {
+      "name": "bp__dtc_100_cz",
+      "source": "114new",
+      "suite": "pub_scout5",
+      "family": "bp",
+      "qubits": 100,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 100,
+        "t_count": 34751,
+        "two_qubit_basic": 19800,
+        "two_qubit_native": 19800,
+        "total_basic": 118306,
+        "total_native": 118306,
+        "depth": 1503
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 105875.31599029899,
+          "qubits": 100,
+          "t_count": 34751,
+          "two_qubit_basic": 19800,
+          "two_qubit_native": 19800,
+          "total_basic": 74200,
+          "total_native": 74200,
+          "depth": 1149,
+          "basic_depth": 1149
+        },
+        "Feynman_O2_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240253.31626832485,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "nam__gf2_163_mult",
+      "source": "114new",
+      "suite": "pub_scout2",
+      "family": "nam",
+      "qubits": 489,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 489,
+        "t_count": 185983,
+        "two_qubit_basic": 159900,
+        "two_qubit_native": 159900,
+        "total_basic": 399021,
+        "total_native": 399021,
+        "depth": 6170
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 241263.9558017254,
+          "error": "TIMEOUT (240s)"
+        },
+        "Feynman_O2_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240444.05765086412,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "voqc__QFTAdd512",
+      "source": "114new",
+      "suite": "pub_scout5",
+      "family": "voqc",
+      "qubits": 1024,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 1024,
+        "t_count": 54594,
+        "two_qubit_basic": 37420,
+        "two_qubit_native": 37420,
+        "total_basic": 94574,
+        "total_native": 94574,
+        "depth": 8227
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240174.50684681535,
+          "error": "TIMEOUT (240s)"
+        },
+        "Feynman_O2_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240207.63470232487,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "voqc__QFTAdd1024",
+      "source": "114new",
+      "suite": "pub_scout5",
+      "family": "voqc",
+      "qubits": 2048,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 2048,
+        "t_count": 109890,
+        "two_qubit_basic": 75308,
+        "two_qubit_native": 75308,
+        "total_basic": 190318,
+        "total_native": 190318,
+        "depth": 16419
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240189.70297276974,
+          "error": "TIMEOUT (240s)"
+        },
+        "Feynman_O2_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240293.1986413896,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "voqc__QFTAdd2048",
+      "source": "114new",
+      "suite": "pub_scout5",
+      "family": "voqc",
+      "qubits": 4096,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 4096,
+        "t_count": 220482,
+        "two_qubit_basic": 151084,
+        "two_qubit_native": 151084,
+        "total_basic": 381806,
+        "total_native": 381806,
+        "depth": 32803
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240209.18088406324,
+          "error": "TIMEOUT (240s)"
+        },
+        "Feynman_O2_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240401.80549025536,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "guoq__qaoa_n30_p4_namrz",
+      "source": "114new",
+      "suite": "pub_scout8",
+      "family": "guoq",
+      "qubits": 30,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 30,
+        "t_count": 300,
+        "two_qubit_basic": 360,
+        "two_qubit_native": 360,
+        "total_basic": 2730,
+        "total_native": 2730,
+        "depth": 151
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 179.6540543437004,
+          "qubits": 30,
+          "t_count": 300,
+          "two_qubit_basic": 360,
+          "two_qubit_native": 360,
+          "total_basic": 690,
+          "total_native": 690,
+          "depth": 84,
+          "basic_depth": 84
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 376.85467302799225,
+          "qubits": 30,
+          "t_count": 300,
+          "two_qubit_basic": 360,
+          "two_qubit_native": 360,
+          "total_basic": 690,
+          "total_native": 690,
+          "depth": 84,
+          "basic_depth": 84
+        }
+      }
+    },
+    {
+      "name": "qbl__swap_test_n41",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 41,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 41,
+        "t_count": 180,
+        "two_qubit_basic": 160,
+        "two_qubit_native": 160,
+        "total_basic": 382,
+        "total_native": 382,
+        "depth": 166
+      },
+      "results": {
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 152.6559665799141,
+          "qubits": 41,
+          "t_count": 160,
+          "two_qubit_basic": 160,
+          "two_qubit_native": 160,
+          "total_basic": 323,
+          "total_native": 323,
+          "depth": 165,
+          "basic_depth": 165
+        },
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 238.32114785909653,
+          "qubits": 41,
+          "t_count": 160,
+          "two_qubit_basic": 160,
+          "two_qubit_native": 160,
+          "total_basic": 323,
+          "total_native": 323,
+          "depth": 165,
+          "basic_depth": 165
+        }
+      }
+    },
+    {
+      "name": "qbl__swap_test_n83",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 83,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 83,
+        "t_count": 369,
+        "two_qubit_basic": 328,
+        "two_qubit_native": 328,
+        "total_basic": 781,
+        "total_native": 781,
+        "depth": 334
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 238.96357044577599,
+          "qubits": 83,
+          "t_count": 329,
+          "two_qubit_basic": 328,
+          "two_qubit_native": 328,
+          "total_basic": 659,
+          "total_native": 659,
+          "depth": 333,
+          "basic_depth": 333
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 394.0601609647274,
+          "qubits": 83,
+          "t_count": 329,
+          "two_qubit_basic": 328,
+          "two_qubit_native": 328,
+          "total_basic": 659,
+          "total_native": 659,
+          "depth": 333,
+          "basic_depth": 333
+        }
+      }
+    },
+    {
+      "name": "qbl__swap_test_n115",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 115,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 115,
+        "t_count": 513,
+        "two_qubit_basic": 456,
+        "two_qubit_native": 456,
+        "total_basic": 1085,
+        "total_native": 1085,
+        "depth": 462
+      },
+      "results": {
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 235.58104038238525,
+          "qubits": 115,
+          "t_count": 457,
+          "two_qubit_basic": 456,
+          "two_qubit_native": 456,
+          "total_basic": 915,
+          "total_native": 915,
+          "depth": 461,
+          "basic_depth": 461
+        },
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 533.0242030322552,
+          "qubits": 115,
+          "t_count": 457,
+          "two_qubit_basic": 456,
+          "two_qubit_native": 456,
+          "total_basic": 915,
+          "total_native": 915,
+          "depth": 461,
+          "basic_depth": 461
+        }
+      }
+    },
+    {
+      "name": "nam__gf2_131_mult",
+      "source": "114new",
+      "suite": "pub_scout2",
+      "family": "nam",
+      "qubits": 393,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 393,
+        "t_count": 120127,
+        "two_qubit_basic": 103616,
+        "two_qubit_native": 103616,
+        "total_basic": 258065,
+        "total_native": 258065,
+        "depth": 4954
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240204.2153738439,
+          "error": "TIMEOUT (240s)"
+        },
+        "Feynman_O2_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240198.54540005326,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "qbl__dnn_n51",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 51,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 51,
+        "t_count": 419,
+        "two_qubit_basic": 392,
+        "two_qubit_native": 392,
+        "total_basic": 1107,
+        "total_native": 1107,
+        "depth": 235
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 258.3887316286564,
+          "qubits": 51,
+          "t_count": 395,
+          "two_qubit_basic": 392,
+          "two_qubit_native": 392,
+          "total_basic": 840,
+          "total_native": 840,
+          "depth": 228,
+          "basic_depth": 228
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 403.79465743899345,
+          "qubits": 51,
+          "t_count": 395,
+          "two_qubit_basic": 392,
+          "two_qubit_native": 392,
+          "total_basic": 983,
+          "total_native": 983,
+          "depth": 233,
+          "basic_depth": 233
+        }
+      }
+    },
+    {
+      "name": "qbl__dnn_n33",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 33,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 33,
+        "t_count": 266,
+        "two_qubit_basic": 248,
+        "two_qubit_native": 248,
+        "total_basic": 702,
+        "total_native": 702,
+        "depth": 163
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 221.57659754157066,
+          "qubits": 33,
+          "t_count": 250,
+          "two_qubit_basic": 248,
+          "two_qubit_native": 248,
+          "total_basic": 533,
+          "total_native": 533,
+          "depth": 156,
+          "basic_depth": 156
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 373.43423813581467,
+          "qubits": 33,
+          "t_count": 250,
+          "two_qubit_basic": 248,
+          "two_qubit_native": 248,
+          "total_basic": 622,
+          "total_native": 622,
+          "depth": 161,
+          "basic_depth": 161
+        }
+      }
+    },
+    {
+      "name": "hlopt__color3_bin_72q",
+      "source": "114new",
+      "suite": "pub_hamlib_opt",
+      "family": "hlopt",
+      "qubits": 72,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 72,
+        "t_count": 675,
+        "two_qubit_basic": 1962,
+        "two_qubit_native": 1962,
+        "total_basic": 2637,
+        "total_native": 2637,
+        "depth": 1094
+      },
+      "results": {
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 414.64460641145706,
+          "qubits": 72,
+          "t_count": 675,
+          "two_qubit_basic": 1962,
+          "two_qubit_native": 1962,
+          "total_basic": 2637,
+          "total_native": 2637,
+          "depth": 1094,
+          "basic_depth": 1094
+        },
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 788.7788265943527,
+          "qubits": 72,
+          "t_count": 675,
+          "two_qubit_basic": 1962,
+          "two_qubit_native": 1962,
+          "total_basic": 2637,
+          "total_native": 2637,
+          "depth": 1094,
+          "basic_depth": 1094
+        }
+      }
+    },
+    {
+      "name": "qbl__qugan_n71",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 71,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 71,
+        "t_count": 519,
+        "two_qubit_basic": 552,
+        "two_qubit_native": 552,
+        "total_basic": 1691,
+        "total_native": 1691,
+        "depth": 397
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 504.0741488337517,
+          "qubits": 71,
+          "t_count": 417,
+          "two_qubit_basic": 552,
+          "two_qubit_native": 552,
+          "total_basic": 1111,
+          "total_native": 1111,
+          "depth": 293,
+          "basic_depth": 293
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 536.1262150108814,
+          "qubits": 71,
+          "t_count": 485,
+          "two_qubit_basic": 552,
+          "two_qubit_native": 552,
+          "total_basic": 1319,
+          "total_native": 1319,
+          "depth": 295,
+          "basic_depth": 295
+        }
+      }
+    },
+    {
+      "name": "qbl__qugan_n111",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 111,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 111,
+        "t_count": 819,
+        "two_qubit_basic": 872,
+        "two_qubit_native": 872,
+        "total_basic": 2671,
+        "total_native": 2671,
+        "depth": 617
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 674.8868227005005,
+          "qubits": 111,
+          "t_count": 657,
+          "two_qubit_basic": 872,
+          "two_qubit_native": 872,
+          "total_basic": 1751,
+          "total_native": 1751,
+          "depth": 453,
+          "basic_depth": 453
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 979.140393435955,
+          "qubits": 111,
+          "t_count": 765,
+          "two_qubit_basic": 872,
+          "two_qubit_native": 872,
+          "total_basic": 2079,
+          "total_native": 2079,
+          "depth": 455,
+          "basic_depth": 455
+        }
+      }
+    },
+    {
+      "name": "autoq__mobv_1999q",
+      "source": "114new",
+      "suite": "pub_scout8",
+      "family": "autoq",
+      "qubits": 1999,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 1999,
+        "t_count": 6993,
+        "two_qubit_basic": 5994,
+        "two_qubit_native": 5994,
+        "total_basic": 16986,
+        "total_native": 16986,
+        "depth": 9994
+      },
+      "results": {
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 17558.76624211669,
+          "qubits": 1999,
+          "t_count": 6993,
+          "two_qubit_basic": 5994,
+          "two_qubit_native": 5994,
+          "total_basic": 14986,
+          "total_native": 14986,
+          "depth": 7996,
+          "basic_depth": 7996
+        },
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 43203.93443852663,
+          "qubits": 1999,
+          "t_count": 5995,
+          "two_qubit_basic": 5994,
+          "two_qubit_native": 5994,
+          "total_basic": 13988,
+          "total_native": 13988,
+          "depth": 6999,
+          "basic_depth": 6999
+        }
+      }
+    },
+    {
+      "name": "qbl__qugan_n39",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 39,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 39,
+        "t_count": 279,
+        "two_qubit_basic": 296,
+        "two_qubit_native": 296,
+        "total_basic": 907,
+        "total_native": 907,
+        "depth": 221
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 194.79366019368172,
+          "qubits": 39,
+          "t_count": 225,
+          "two_qubit_basic": 296,
+          "two_qubit_native": 296,
+          "total_basic": 599,
+          "total_native": 599,
+          "depth": 165,
+          "basic_depth": 165
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 301.1905141174793,
+          "qubits": 39,
+          "t_count": 261,
+          "two_qubit_basic": 296,
+          "two_qubit_native": 296,
+          "total_basic": 711,
+          "total_native": 711,
+          "depth": 167,
+          "basic_depth": 167
+        }
+      }
+    },
+    {
+      "name": "qbl__qugan_n395",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 395,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 395,
+        "t_count": 2949,
+        "two_qubit_basic": 3144,
+        "two_qubit_native": 3144,
+        "total_basic": 9629,
+        "total_native": 9629,
+        "depth": 2179
+      },
+      "results": {
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 12256.014287471771,
+          "qubits": 395,
+          "t_count": 2753,
+          "two_qubit_basic": 3144,
+          "two_qubit_native": 3144,
+          "total_basic": 7475,
+          "total_native": 7475,
+          "depth": 1591,
+          "basic_depth": 1591
+        },
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 11389.599468559027,
+          "qubits": 395,
+          "t_count": 2361,
+          "two_qubit_basic": 3144,
+          "two_qubit_native": 3144,
+          "total_basic": 6295,
+          "total_native": 6295,
+          "depth": 1589,
+          "basic_depth": 1589
+        }
+      }
+    },
+    {
+      "name": "qbl__qft_n29",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 29,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 29,
+        "t_count": 1083,
+        "two_qubit_basic": 812,
+        "two_qubit_native": 812,
+        "total_basic": 2059,
+        "total_native": 2059,
+        "depth": 221
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 500.84544718265533,
+          "qubits": 29,
+          "t_count": 417,
+          "two_qubit_basic": 722,
+          "two_qubit_native": 722,
+          "total_basic": 1168,
+          "total_native": 1168,
+          "depth": 194,
+          "basic_depth": 194
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 434.07225608825684,
+          "qubits": 29,
+          "t_count": 417,
+          "two_qubit_basic": 812,
+          "two_qubit_native": 812,
+          "total_basic": 1258,
+          "total_native": 1258,
+          "depth": 194,
+          "basic_depth": 194
+        }
+      }
+    },
+    {
+      "name": "chem__uccsd_35q",
+      "source": "114new",
+      "suite": "pub_chem_physics",
+      "family": "chem",
+      "qubits": 35,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 35,
+        "t_count": 9680,
+        "two_qubit_basic": 301072,
+        "two_qubit_native": 301072,
+        "total_basic": 697952,
+        "total_native": 697952,
+        "depth": 387642
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240585.22732555866,
+          "error": "TIMEOUT (240s)"
+        },
+        "Feynman_O2_Folded": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240474.23469275236,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "qbl__knn_n67",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 67,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 67,
+        "t_count": 297,
+        "two_qubit_basic": 264,
+        "two_qubit_native": 264,
+        "total_basic": 761,
+        "total_native": 761,
+        "depth": 272
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 339.0413224697113,
+          "qubits": 67,
+          "t_count": 265,
+          "two_qubit_basic": 264,
+          "two_qubit_native": 264,
+          "total_basic": 663,
+          "total_native": 663,
+          "depth": 271,
+          "basic_depth": 271
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 317.64810159802437,
+          "qubits": 67,
+          "t_count": 265,
+          "two_qubit_basic": 264,
+          "two_qubit_native": 264,
+          "total_basic": 663,
+          "total_native": 663,
+          "depth": 271,
+          "basic_depth": 271
+        }
+      }
+    },
+    {
+      "name": "qbl__ising_n98",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 98,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 98,
+        "t_count": 388,
+        "two_qubit_basic": 194,
+        "two_qubit_native": 194,
+        "total_basic": 1072,
+        "total_native": 1072,
+        "depth": 15
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 274.09224957227707,
+          "qubits": 98,
+          "t_count": 195,
+          "two_qubit_basic": 194,
+          "two_qubit_native": 194,
+          "total_basic": 487,
+          "total_native": 487,
+          "depth": 9,
+          "basic_depth": 9
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 278.4966491162777,
+          "qubits": 98,
+          "t_count": 195,
+          "two_qubit_basic": 194,
+          "two_qubit_native": 194,
+          "total_basic": 487,
+          "total_native": 487,
+          "depth": 8,
+          "basic_depth": 8
+        }
+      }
+    },
+    {
+      "name": "qbl__ising_n66",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 66,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 66,
+        "t_count": 260,
+        "two_qubit_basic": 130,
+        "two_qubit_native": 130,
+        "total_basic": 720,
+        "total_native": 720,
+        "depth": 15
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 163.37090730667114,
+          "qubits": 66,
+          "t_count": 131,
+          "two_qubit_basic": 130,
+          "two_qubit_native": 130,
+          "total_basic": 327,
+          "total_native": 327,
+          "depth": 9,
+          "basic_depth": 9
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 229.2671538889408,
+          "qubits": 66,
+          "t_count": 131,
+          "two_qubit_basic": 130,
+          "two_qubit_native": 130,
+          "total_basic": 327,
+          "total_native": 327,
+          "depth": 8,
+          "basic_depth": 8
+        }
+      }
+    },
+    {
+      "name": "qbl__ising_n42",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 42,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 42,
+        "t_count": 164,
+        "two_qubit_basic": 82,
+        "two_qubit_native": 82,
+        "total_basic": 456,
+        "total_native": 456,
+        "depth": 15
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 152.4372436106205,
+          "qubits": 42,
+          "t_count": 83,
+          "two_qubit_basic": 82,
+          "two_qubit_native": 82,
+          "total_basic": 207,
+          "total_native": 207,
+          "depth": 9,
+          "basic_depth": 9
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 204.84070479869843,
+          "qubits": 42,
+          "t_count": 83,
+          "two_qubit_basic": 82,
+          "two_qubit_native": 82,
+          "total_basic": 207,
+          "total_native": 207,
+          "depth": 8,
+          "basic_depth": 8
+        }
+      }
+    },
+    {
+      "name": "qbl__ising_n34",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 34,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 34,
+        "t_count": 132,
+        "two_qubit_basic": 66,
+        "two_qubit_native": 66,
+        "total_basic": 368,
+        "total_native": 368,
+        "depth": 15
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 167.18164086341858,
+          "qubits": 34,
+          "t_count": 67,
+          "two_qubit_basic": 66,
+          "two_qubit_native": 66,
+          "total_basic": 167,
+          "total_native": 167,
+          "depth": 9,
+          "basic_depth": 9
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 188.28607350587845,
+          "qubits": 34,
+          "t_count": 67,
+          "two_qubit_basic": 66,
+          "two_qubit_native": 66,
+          "total_basic": 167,
+          "total_native": 167,
+          "depth": 8,
+          "basic_depth": 8
+        }
+      }
+    },
+    {
+      "name": "qbl__knn_n31",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 31,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 31,
+        "t_count": 135,
+        "two_qubit_basic": 120,
+        "two_qubit_native": 120,
+        "total_basic": 347,
+        "total_native": 347,
+        "depth": 128
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 147.5840061903,
+          "qubits": 31,
+          "t_count": 121,
+          "two_qubit_basic": 120,
+          "two_qubit_native": 120,
+          "total_basic": 303,
+          "total_native": 303,
+          "depth": 127,
+          "basic_depth": 127
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 174.73222687840462,
+          "qubits": 31,
+          "t_count": 121,
+          "two_qubit_basic": 120,
+          "two_qubit_native": 120,
+          "total_basic": 303,
+          "total_native": 303,
+          "depth": 127,
+          "basic_depth": 127
+        }
+      }
+    },
+    {
+      "name": "hlopt__max3sat_flat100_90q",
+      "source": "114new",
+      "suite": "pub_hamlib_opt",
+      "family": "hlopt",
+      "qubits": 90,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 90,
+        "t_count": 223,
+        "two_qubit_basic": 282,
+        "two_qubit_native": 282,
+        "total_basic": 505,
+        "total_native": 505,
+        "depth": 46
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 159.72372889518738,
+          "qubits": 90,
+          "t_count": 223,
+          "two_qubit_basic": 282,
+          "two_qubit_native": 282,
+          "total_basic": 505,
+          "total_native": 505,
+          "depth": 46,
+          "basic_depth": 46
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 183.2456775009632,
+          "qubits": 90,
+          "t_count": 223,
+          "two_qubit_basic": 282,
+          "two_qubit_native": 282,
+          "total_basic": 505,
+          "total_native": 505,
+          "depth": 46,
+          "basic_depth": 46
+        }
+      }
+    },
+    {
+      "name": "mqt__qftentangled_42q",
+      "source": "114new",
+      "suite": "pub_scout5",
+      "family": "mqt",
+      "qubits": 42,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 42,
+        "t_count": 1890,
+        "two_qubit_basic": 1826,
+        "two_qubit_native": 1826,
+        "total_basic": 4452,
+        "total_native": 4452,
+        "depth": 332
+      },
+      "results": {
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 666.3722135126591,
+          "qubits": 42,
+          "t_count": 712,
+          "two_qubit_basic": 1826,
+          "two_qubit_native": 1826,
+          "total_basic": 2581,
+          "total_native": 2581,
+          "depth": 273,
+          "basic_depth": 273
+        },
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 969.1609293222427,
+          "qubits": 42,
+          "t_count": 712,
+          "two_qubit_basic": 1364,
+          "two_qubit_native": 1364,
+          "total_basic": 2119,
+          "total_native": 2119,
+          "depth": 273,
+          "basic_depth": 273
+        }
+      }
+    },
+    {
+      "name": "qbl__qft_n63",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 63,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 63,
+        "t_count": 3021,
+        "two_qubit_basic": 3906,
+        "two_qubit_native": 3906,
+        "total_basic": 9828,
+        "total_native": 9828,
+        "depth": 493
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 2075.699120759964,
+          "qubits": 63,
+          "t_count": 1131,
+          "two_qubit_basic": 2014,
+          "two_qubit_native": 2014,
+          "total_basic": 3208,
+          "total_native": 3208,
+          "depth": 432,
+          "basic_depth": 432
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1964.6721072494984,
+          "qubits": 63,
+          "t_count": 1131,
+          "two_qubit_basic": 3906,
+          "two_qubit_native": 3906,
+          "total_basic": 5100,
+          "total_native": 5100,
+          "depth": 432,
+          "basic_depth": 432
+        }
+      }
+    },
+    {
+      "name": "mqt__qpeinexact_42q",
+      "source": "114new",
+      "suite": "pub_scout5",
+      "family": "mqt",
+      "qubits": 42,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 42,
+        "t_count": 1953,
+        "two_qubit_basic": 1782,
+        "two_qubit_native": 1782,
+        "total_basic": 4448,
+        "total_native": 4448,
+        "depth": 486
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1028.5514257848263,
+          "qubits": 42,
+          "t_count": 733,
+          "two_qubit_basic": 1362,
+          "two_qubit_native": 1362,
+          "total_basic": 2178,
+          "total_native": 2178,
+          "depth": 369,
+          "basic_depth": 369
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 770.102184265852,
+          "qubits": 42,
+          "t_count": 733,
+          "two_qubit_basic": 1782,
+          "two_qubit_native": 1782,
+          "total_basic": 2598,
+          "total_native": 2598,
+          "depth": 407,
+          "basic_depth": 407
+        }
+      }
+    },
+    {
+      "name": "quartz__qpeexact_42q",
+      "source": "114new",
+      "suite": "pub_chem_physics",
+      "family": "quartz",
+      "qubits": 42,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 42,
+        "t_count": 1950,
+        "two_qubit_basic": 1782,
+        "two_qubit_native": 1782,
+        "total_basic": 4448,
+        "total_native": 4448,
+        "depth": 486
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1105.599533766508,
+          "qubits": 42,
+          "t_count": 729,
+          "two_qubit_basic": 1362,
+          "two_qubit_native": 1362,
+          "total_basic": 2177,
+          "total_native": 2177,
+          "depth": 369,
+          "basic_depth": 369
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 778.5165533423424,
+          "qubits": 42,
+          "t_count": 729,
+          "two_qubit_basic": 1782,
+          "two_qubit_native": 1782,
+          "total_basic": 2597,
+          "total_native": 2597,
+          "depth": 407,
+          "basic_depth": 407
+        }
+      }
+    },
+    {
+      "name": "hlopt__vib_cyclo_64q",
+      "source": "114new",
+      "suite": "pub_hamlib_opt",
+      "family": "hlopt",
+      "qubits": 64,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 64,
+        "t_count": 120,
+        "two_qubit_basic": 240,
+        "two_qubit_native": 240,
+        "total_basic": 2760,
+        "total_native": 2760,
+        "depth": 390
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 141.27754420042038,
+          "qubits": 64,
+          "t_count": 120,
+          "two_qubit_basic": 240,
+          "two_qubit_native": 240,
+          "total_basic": 600,
+          "total_native": 600,
+          "depth": 120,
+          "basic_depth": 120
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1163.6948361992836,
+          "qubits": 64,
+          "t_count": 120,
+          "two_qubit_basic": 240,
+          "two_qubit_native": 240,
+          "total_basic": 2224,
+          "total_native": 2224,
+          "depth": 316,
+          "basic_depth": 316
+        }
+      }
+    },
+    {
+      "name": "mqt54__qpeexact_54q",
+      "source": "114new",
+      "suite": "pub_scout8",
+      "family": "mqt54",
+      "qubits": 54,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 54,
+        "t_count": 2706,
+        "two_qubit_basic": 2940,
+        "two_qubit_native": 2940,
+        "total_basic": 7340,
+        "total_native": 7340,
+        "depth": 630
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 2003.8736462593079,
+          "qubits": 54,
+          "t_count": 1005,
+          "two_qubit_basic": 1884,
+          "two_qubit_native": 1884,
+          "total_basic": 2999,
+          "total_native": 2999,
+          "depth": 477,
+          "basic_depth": 477
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1609.1711856424809,
+          "qubits": 54,
+          "t_count": 1005,
+          "two_qubit_basic": 2940,
+          "two_qubit_native": 2940,
+          "total_basic": 4055,
+          "total_native": 4055,
+          "depth": 527,
+          "basic_depth": 527
+        }
+      }
+    },
+    {
+      "name": "bp__qft_100q",
+      "source": "114new",
+      "suite": "pub_scout5",
+      "family": "bp",
+      "qubits": 100,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 100,
+        "t_count": 5130,
+        "two_qubit_basic": 10050,
+        "two_qubit_native": 10050,
+        "total_basic": 25300,
+        "total_native": 25300,
+        "depth": 898
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 6872.436411678791,
+          "qubits": 100,
+          "t_count": 1908,
+          "two_qubit_basic": 3570,
+          "two_qubit_native": 3570,
+          "total_basic": 5679,
+          "total_native": 5679,
+          "depth": 680,
+          "basic_depth": 680
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 11948.168009519577,
+          "qubits": 100,
+          "t_count": 1910,
+          "two_qubit_basic": 10050,
+          "two_qubit_native": 10050,
+          "total_basic": 12164,
+          "total_native": 12164,
+          "depth": 686,
+          "basic_depth": 686
+        }
+      }
+    },
+    {
+      "name": "mqt__ae_42q",
+      "source": "114new",
+      "suite": "pub_scout5",
+      "family": "mqt",
+      "qubits": 42,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 42,
+        "t_count": 1913,
+        "two_qubit_basic": 1722,
+        "two_qubit_native": 1722,
+        "total_basic": 4761,
+        "total_native": 4761,
+        "depth": 809
+      },
+      "results": {
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 659.3388058245182,
+          "qubits": 42,
+          "t_count": 760,
+          "two_qubit_basic": 1302,
+          "two_qubit_native": 1302,
+          "total_basic": 2218,
+          "total_native": 2218,
+          "depth": 502,
+          "basic_depth": 502
+        },
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1099.4895957410336,
+          "qubits": 42,
+          "t_count": 773,
+          "two_qubit_basic": 1722,
+          "two_qubit_native": 1722,
+          "total_basic": 2868,
+          "total_native": 2868,
+          "depth": 688,
+          "basic_depth": 688
+        }
+      }
+    },
+    {
+      "name": "mqt__qwalk_33q",
+      "source": "114new",
+      "suite": "pub_scout5",
+      "family": "mqt",
+      "qubits": 33,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 33,
+        "t_count": 6432,
+        "two_qubit_basic": 4902,
+        "two_qubit_native": 4902,
+        "total_basic": 14517,
+        "total_native": 14517,
+        "depth": 11394
+      },
+      "results": {
+        "Feynman_O2_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 10400.362975895405,
+          "qubits": 33,
+          "t_count": 4918,
+          "two_qubit_basic": 4902,
+          "two_qubit_native": 4902,
+          "total_basic": 9843,
+          "total_native": 9843,
+          "depth": 9605,
+          "basic_depth": 9605
+        },
+        "VOQC_Nam_Folded": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 16028.891764581203,
+          "qubits": 33,
+          "t_count": 5932,
+          "two_qubit_basic": 4890,
+          "two_qubit_native": 4890,
+          "total_basic": 11916,
+          "total_native": 11916,
+          "depth": 10125,
+          "basic_depth": 10125
+        }
+      }
+    }
+  ]
+}

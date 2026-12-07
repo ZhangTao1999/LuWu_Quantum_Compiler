@@ -1,0 +1,4445 @@
+{
+  "circuit": "mod5_4",
+  "qubits": 5,
+  "generation": "G33 (LuWu C++11)",
+  "init": {
+    "qubits": 5,
+    "t_count": 28,
+    "two_qubit_basic": 28,
+    "two_qubit_native": 28,
+    "total_basic": 63,
+    "total_native": 63,
+    "depth": 48,
+    "basic_depth": 48
+  },
+  "final_g33": {
+    "qubits": 5,
+    "t_count": 8,
+    "two_qubit_basic": 22,
+    "two_qubit_native": 22,
+    "total_basic": 38,
+    "total_native": 38,
+    "depth": 27,
+    "basic_depth": 27
+  },
+  "trace_length": 474,
+  "op_counts": {
+    "remove_node": 30,
+    "add_node": 11,
+    "color_change": 24,
+    "pi_commute": 2,
+    "fuse_nodes": 236,
+    "bialgebra": 42,
+    "unfuse": 129
+  },
+  "steps": [
+    {
+      "step": 0,
+      "op": "INIT",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 101,
+      "n_edges": 124,
+      "t_count": 28,
+      "two_qubit": 28,
+      "total_gates": 63,
+      "depth": 48
+    },
+    {
+      "step": 1,
+      "op": "remove_node",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 100,
+      "n_edges": 123,
+      "t_count": 28,
+      "two_qubit": 28,
+      "total_gates": 63,
+      "depth": 48
+    },
+    {
+      "step": 2,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 99,
+      "n_edges": 122,
+      "t_count": 28,
+      "two_qubit": 28,
+      "total_gates": 63,
+      "depth": 48
+    },
+    {
+      "step": 3,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 98,
+      "n_edges": 121,
+      "t_count": 28,
+      "two_qubit": 28,
+      "total_gates": 63,
+      "depth": 49
+    },
+    {
+      "step": 4,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 97,
+      "n_edges": 120,
+      "t_count": 28,
+      "two_qubit": 28,
+      "total_gates": 63,
+      "depth": 49
+    },
+    {
+      "step": 5,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 96,
+      "n_edges": 119,
+      "t_count": 28,
+      "two_qubit": 28,
+      "total_gates": 63,
+      "depth": 50
+    },
+    {
+      "step": 6,
+      "op": "remove_node",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 95,
+      "n_edges": 118,
+      "t_count": 28,
+      "two_qubit": 28,
+      "total_gates": 63,
+      "depth": 50
+    },
+    {
+      "step": 7,
+      "op": "remove_node",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 94,
+      "n_edges": 117,
+      "t_count": 28,
+      "two_qubit": 28,
+      "total_gates": 63,
+      "depth": 50
+    },
+    {
+      "step": 8,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 93,
+      "n_edges": 116,
+      "t_count": 28,
+      "two_qubit": 28,
+      "total_gates": 63,
+      "depth": 50
+    },
+    {
+      "step": 9,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 92,
+      "n_edges": 115,
+      "t_count": 28,
+      "two_qubit": 28,
+      "total_gates": 63,
+      "depth": 51
+    },
+    {
+      "step": 10,
+      "op": "remove_node",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 91,
+      "n_edges": 114,
+      "t_count": 28,
+      "two_qubit": 28,
+      "total_gates": 63,
+      "depth": 51
+    },
+    {
+      "step": 11,
+      "op": "remove_node",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 90,
+      "n_edges": 113,
+      "t_count": 28,
+      "two_qubit": 28,
+      "total_gates": 63,
+      "depth": 51
+    },
+    {
+      "step": 12,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 89,
+      "n_edges": 112,
+      "t_count": 28,
+      "two_qubit": 28,
+      "total_gates": 63,
+      "depth": 51
+    },
+    {
+      "step": 13,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 88,
+      "n_edges": 111,
+      "t_count": 28,
+      "two_qubit": 28,
+      "total_gates": 63,
+      "depth": 52
+    },
+    {
+      "step": 14,
+      "op": "remove_node",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 87,
+      "n_edges": 110,
+      "t_count": 28,
+      "two_qubit": 28,
+      "total_gates": 63,
+      "depth": 52
+    },
+    {
+      "step": 15,
+      "op": "color_change",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 87,
+      "n_edges": 110,
+      "t_count": 28,
+      "two_qubit": 28,
+      "total_gates": 61,
+      "depth": 51
+    },
+    {
+      "step": 16,
+      "op": "color_change",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 87,
+      "n_edges": 110,
+      "t_count": 28,
+      "two_qubit": 28,
+      "total_gates": 59,
+      "depth": 50
+    },
+    {
+      "step": 17,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 86,
+      "n_edges": 109,
+      "t_count": 28,
+      "two_qubit": 28,
+      "total_gates": 59,
+      "depth": 50
+    },
+    {
+      "step": 18,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 85,
+      "n_edges": 108,
+      "t_count": 28,
+      "two_qubit": 28,
+      "total_gates": 59,
+      "depth": 50
+    },
+    {
+      "step": 19,
+      "op": "unfuse",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 86,
+      "n_edges": 109,
+      "t_count": 28,
+      "two_qubit": 28,
+      "total_gates": 59,
+      "depth": 49
+    },
+    {
+      "step": 20,
+      "op": "unfuse",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 87,
+      "n_edges": 110,
+      "t_count": 28,
+      "two_qubit": 28,
+      "total_gates": 59,
+      "depth": 48
+    },
+    {
+      "step": 21,
+      "op": "unfuse",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 88,
+      "n_edges": 111,
+      "t_count": 28,
+      "two_qubit": 28,
+      "total_gates": 59,
+      "depth": 47
+    },
+    {
+      "step": 22,
+      "op": "unfuse",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 89,
+      "n_edges": 112,
+      "t_count": 28,
+      "two_qubit": 28,
+      "total_gates": 59,
+      "depth": 47
+    },
+    {
+      "step": 23,
+      "op": "unfuse",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 90,
+      "n_edges": 113,
+      "t_count": 28,
+      "two_qubit": 28,
+      "total_gates": 59,
+      "depth": 46
+    },
+    {
+      "step": 24,
+      "op": "unfuse",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 91,
+      "n_edges": 114,
+      "t_count": 28,
+      "two_qubit": 28,
+      "total_gates": 59,
+      "depth": 46
+    },
+    {
+      "step": 25,
+      "op": "unfuse",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 92,
+      "n_edges": 115,
+      "t_count": 28,
+      "two_qubit": 28,
+      "total_gates": 59,
+      "depth": 46
+    },
+    {
+      "step": 26,
+      "op": "unfuse",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 93,
+      "n_edges": 116,
+      "t_count": 28,
+      "two_qubit": 28,
+      "total_gates": 59,
+      "depth": 46
+    },
+    {
+      "step": 27,
+      "op": "unfuse",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 94,
+      "n_edges": 117,
+      "t_count": 28,
+      "two_qubit": 28,
+      "total_gates": 59,
+      "depth": 47
+    },
+    {
+      "step": 28,
+      "op": "unfuse",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 95,
+      "n_edges": 118,
+      "t_count": 28,
+      "two_qubit": 28,
+      "total_gates": 59,
+      "depth": 48
+    },
+    {
+      "step": 29,
+      "op": "unfuse",
+      "D": 0.01796550622804216,
+      "is_d0": false,
+      "n_verts": 96,
+      "n_edges": 119
+    },
+    {
+      "step": 30,
+      "op": "add_node",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 97,
+      "n_edges": 120
+    },
+    {
+      "step": 31,
+      "op": "bialgebra",
+      "D": 0.08799105717023314,
+      "is_d0": false,
+      "n_verts": 99,
+      "n_edges": 123
+    },
+    {
+      "step": 32,
+      "op": "fuse_nodes",
+      "D": 0.07002555094219098,
+      "is_d0": false,
+      "n_verts": 98,
+      "n_edges": 122
+    },
+    {
+      "step": 33,
+      "op": "fuse_nodes",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 97,
+      "n_edges": 121
+    },
+    {
+      "step": 34,
+      "op": "unfuse",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 98,
+      "n_edges": 122
+    },
+    {
+      "step": 35,
+      "op": "fuse_nodes",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 97,
+      "n_edges": 121
+    },
+    {
+      "step": 36,
+      "op": "unfuse",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 98,
+      "n_edges": 122
+    },
+    {
+      "step": 37,
+      "op": "bialgebra",
+      "D": 0.09605557329926541,
+      "is_d0": false,
+      "n_verts": 100,
+      "n_edges": 125
+    },
+    {
+      "step": 38,
+      "op": "fuse_nodes",
+      "D": 0.07809006707122325,
+      "is_d0": false,
+      "n_verts": 99,
+      "n_edges": 124
+    },
+    {
+      "step": 39,
+      "op": "fuse_nodes",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 98,
+      "n_edges": 123
+    },
+    {
+      "step": 40,
+      "op": "unfuse",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 99,
+      "n_edges": 124
+    },
+    {
+      "step": 41,
+      "op": "fuse_nodes",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 98,
+      "n_edges": 123
+    },
+    {
+      "step": 42,
+      "op": "unfuse",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 99,
+      "n_edges": 124
+    },
+    {
+      "step": 43,
+      "op": "fuse_nodes",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 98,
+      "n_edges": 123
+    },
+    {
+      "step": 44,
+      "op": "unfuse",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 99,
+      "n_edges": 124
+    },
+    {
+      "step": 45,
+      "op": "bialgebra",
+      "D": 0.10412008942829767,
+      "is_d0": false,
+      "n_verts": 101,
+      "n_edges": 127
+    },
+    {
+      "step": 46,
+      "op": "fuse_nodes",
+      "D": 0.08615458320025551,
+      "is_d0": false,
+      "n_verts": 100,
+      "n_edges": 126
+    },
+    {
+      "step": 47,
+      "op": "fuse_nodes",
+      "D": 0.06012456084318109,
+      "is_d0": false,
+      "n_verts": 99,
+      "n_edges": 125
+    },
+    {
+      "step": 48,
+      "op": "fuse_nodes",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 98,
+      "n_edges": 122
+    },
+    {
+      "step": 49,
+      "op": "fuse_nodes",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 97,
+      "n_edges": 121
+    },
+    {
+      "step": 50,
+      "op": "unfuse",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 98,
+      "n_edges": 122
+    },
+    {
+      "step": 51,
+      "op": "bialgebra",
+      "D": 0.09605557329926541,
+      "is_d0": false,
+      "n_verts": 100,
+      "n_edges": 125
+    },
+    {
+      "step": 52,
+      "op": "fuse_nodes",
+      "D": 0.07809006707122325,
+      "is_d0": false,
+      "n_verts": 99,
+      "n_edges": 124
+    },
+    {
+      "step": 53,
+      "op": "fuse_nodes",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 98,
+      "n_edges": 123
+    },
+    {
+      "step": 54,
+      "op": "unfuse",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 99,
+      "n_edges": 124
+    },
+    {
+      "step": 55,
+      "op": "fuse_nodes",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 98,
+      "n_edges": 123
+    },
+    {
+      "step": 56,
+      "op": "unfuse",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 99,
+      "n_edges": 124
+    },
+    {
+      "step": 57,
+      "op": "fuse_nodes",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 98,
+      "n_edges": 123
+    },
+    {
+      "step": 58,
+      "op": "unfuse",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 99,
+      "n_edges": 124
+    },
+    {
+      "step": 59,
+      "op": "bialgebra",
+      "D": 0.10412008942829767,
+      "is_d0": false,
+      "n_verts": 101,
+      "n_edges": 127
+    },
+    {
+      "step": 60,
+      "op": "fuse_nodes",
+      "D": 0.08615458320025551,
+      "is_d0": false,
+      "n_verts": 100,
+      "n_edges": 126
+    },
+    {
+      "step": 61,
+      "op": "fuse_nodes",
+      "D": 0.06012456084318109,
+      "is_d0": false,
+      "n_verts": 99,
+      "n_edges": 125
+    },
+    {
+      "step": 62,
+      "op": "fuse_nodes",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 98,
+      "n_edges": 122
+    },
+    {
+      "step": 63,
+      "op": "bialgebra",
+      "D": 0.09605557329926541,
+      "is_d0": false,
+      "n_verts": 100,
+      "n_edges": 125
+    },
+    {
+      "step": 64,
+      "op": "fuse_nodes",
+      "D": 0.07809006707122325,
+      "is_d0": false,
+      "n_verts": 99,
+      "n_edges": 124
+    },
+    {
+      "step": 65,
+      "op": "fuse_nodes",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 98,
+      "n_edges": 123
+    },
+    {
+      "step": 66,
+      "op": "fuse_nodes",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 97,
+      "n_edges": 120
+    },
+    {
+      "step": 67,
+      "op": "remove_node",
+      "D": 0.01796550622804216,
+      "is_d0": false,
+      "n_verts": 96,
+      "n_edges": 119
+    },
+    {
+      "step": 68,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 95,
+      "n_edges": 118,
+      "t_count": 28,
+      "two_qubit": 28,
+      "total_gates": 59,
+      "depth": 48
+    },
+    {
+      "step": 69,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 94,
+      "n_edges": 117,
+      "t_count": 26,
+      "two_qubit": 28,
+      "total_gates": 58,
+      "depth": 47
+    },
+    {
+      "step": 70,
+      "op": "unfuse",
+      "D": 0.01796550622804216,
+      "is_d0": false,
+      "n_verts": 95,
+      "n_edges": 118
+    },
+    {
+      "step": 71,
+      "op": "add_node",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 96,
+      "n_edges": 119
+    },
+    {
+      "step": 72,
+      "op": "bialgebra",
+      "D": 0.08799105717023314,
+      "is_d0": false,
+      "n_verts": 98,
+      "n_edges": 122
+    },
+    {
+      "step": 73,
+      "op": "fuse_nodes",
+      "D": 0.07002555094219098,
+      "is_d0": false,
+      "n_verts": 97,
+      "n_edges": 121
+    },
+    {
+      "step": 74,
+      "op": "fuse_nodes",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 96,
+      "n_edges": 120
+    },
+    {
+      "step": 75,
+      "op": "unfuse",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 97,
+      "n_edges": 121
+    },
+    {
+      "step": 76,
+      "op": "fuse_nodes",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 96,
+      "n_edges": 120
+    },
+    {
+      "step": 77,
+      "op": "unfuse",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 97,
+      "n_edges": 121
+    },
+    {
+      "step": 78,
+      "op": "fuse_nodes",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 96,
+      "n_edges": 120
+    },
+    {
+      "step": 79,
+      "op": "unfuse",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 97,
+      "n_edges": 121
+    },
+    {
+      "step": 80,
+      "op": "bialgebra",
+      "D": 0.09605557329926541,
+      "is_d0": false,
+      "n_verts": 99,
+      "n_edges": 124
+    },
+    {
+      "step": 81,
+      "op": "fuse_nodes",
+      "D": 0.07809006707122325,
+      "is_d0": false,
+      "n_verts": 98,
+      "n_edges": 123
+    },
+    {
+      "step": 82,
+      "op": "fuse_nodes",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 97,
+      "n_edges": 122
+    },
+    {
+      "step": 83,
+      "op": "fuse_nodes",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 96,
+      "n_edges": 119
+    },
+    {
+      "step": 84,
+      "op": "fuse_nodes",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 95,
+      "n_edges": 118
+    },
+    {
+      "step": 85,
+      "op": "unfuse",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 96,
+      "n_edges": 119
+    },
+    {
+      "step": 86,
+      "op": "fuse_nodes",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 95,
+      "n_edges": 118
+    },
+    {
+      "step": 87,
+      "op": "unfuse",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 96,
+      "n_edges": 119
+    },
+    {
+      "step": 88,
+      "op": "remove_node",
+      "D": 0.01796550622804216,
+      "is_d0": false,
+      "n_verts": 95,
+      "n_edges": 118
+    },
+    {
+      "step": 89,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 94,
+      "n_edges": 117,
+      "t_count": 26,
+      "two_qubit": 28,
+      "total_gates": 58,
+      "depth": 47
+    },
+    {
+      "step": 90,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 93,
+      "n_edges": 116,
+      "t_count": 24,
+      "two_qubit": 28,
+      "total_gates": 57,
+      "depth": 47
+    },
+    {
+      "step": 91,
+      "op": "unfuse",
+      "D": 0.01796550622804216,
+      "is_d0": false,
+      "n_verts": 94,
+      "n_edges": 117
+    },
+    {
+      "step": 92,
+      "op": "add_node",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 95,
+      "n_edges": 118
+    },
+    {
+      "step": 93,
+      "op": "bialgebra",
+      "D": 0.08799105717023314,
+      "is_d0": false,
+      "n_verts": 97,
+      "n_edges": 121
+    },
+    {
+      "step": 94,
+      "op": "fuse_nodes",
+      "D": 0.07002555094219098,
+      "is_d0": false,
+      "n_verts": 96,
+      "n_edges": 120
+    },
+    {
+      "step": 95,
+      "op": "fuse_nodes",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 95,
+      "n_edges": 119
+    },
+    {
+      "step": 96,
+      "op": "unfuse",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 96,
+      "n_edges": 120
+    },
+    {
+      "step": 97,
+      "op": "fuse_nodes",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 95,
+      "n_edges": 119
+    },
+    {
+      "step": 98,
+      "op": "unfuse",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 96,
+      "n_edges": 120
+    },
+    {
+      "step": 99,
+      "op": "fuse_nodes",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 95,
+      "n_edges": 119
+    },
+    {
+      "step": 100,
+      "op": "unfuse",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 96,
+      "n_edges": 120
+    },
+    {
+      "step": 101,
+      "op": "fuse_nodes",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 95,
+      "n_edges": 119
+    },
+    {
+      "step": 102,
+      "op": "unfuse",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 96,
+      "n_edges": 120
+    },
+    {
+      "step": 103,
+      "op": "fuse_nodes",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 95,
+      "n_edges": 119
+    },
+    {
+      "step": 104,
+      "op": "unfuse",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 96,
+      "n_edges": 120
+    },
+    {
+      "step": 105,
+      "op": "bialgebra",
+      "D": 0.09605557329926541,
+      "is_d0": false,
+      "n_verts": 98,
+      "n_edges": 123
+    },
+    {
+      "step": 106,
+      "op": "fuse_nodes",
+      "D": 0.07809006707122325,
+      "is_d0": false,
+      "n_verts": 97,
+      "n_edges": 122
+    },
+    {
+      "step": 107,
+      "op": "fuse_nodes",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 96,
+      "n_edges": 121
+    },
+    {
+      "step": 108,
+      "op": "unfuse",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 97,
+      "n_edges": 122
+    },
+    {
+      "step": 109,
+      "op": "fuse_nodes",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 96,
+      "n_edges": 121
+    },
+    {
+      "step": 110,
+      "op": "unfuse",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 97,
+      "n_edges": 122
+    },
+    {
+      "step": 111,
+      "op": "bialgebra",
+      "D": 0.10412008942829767,
+      "is_d0": false,
+      "n_verts": 99,
+      "n_edges": 125
+    },
+    {
+      "step": 112,
+      "op": "fuse_nodes",
+      "D": 0.08615458320025551,
+      "is_d0": false,
+      "n_verts": 98,
+      "n_edges": 124
+    },
+    {
+      "step": 113,
+      "op": "fuse_nodes",
+      "D": 0.06012456084318109,
+      "is_d0": false,
+      "n_verts": 97,
+      "n_edges": 123
+    },
+    {
+      "step": 114,
+      "op": "unfuse",
+      "D": 0.06012456084318109,
+      "is_d0": false,
+      "n_verts": 98,
+      "n_edges": 124
+    },
+    {
+      "step": 115,
+      "op": "fuse_nodes",
+      "D": 0.06012456084318109,
+      "is_d0": false,
+      "n_verts": 97,
+      "n_edges": 123
+    },
+    {
+      "step": 116,
+      "op": "unfuse",
+      "D": 0.06012456084318109,
+      "is_d0": false,
+      "n_verts": 98,
+      "n_edges": 124
+    },
+    {
+      "step": 117,
+      "op": "bialgebra",
+      "D": 0.11218460555732993,
+      "is_d0": false,
+      "n_verts": 100,
+      "n_edges": 127
+    },
+    {
+      "step": 118,
+      "op": "fuse_nodes",
+      "D": 0.09421909932928776,
+      "is_d0": false,
+      "n_verts": 99,
+      "n_edges": 126
+    },
+    {
+      "step": 119,
+      "op": "fuse_nodes",
+      "D": 0.06818907697221335,
+      "is_d0": false,
+      "n_verts": 98,
+      "n_edges": 125
+    },
+    {
+      "step": 120,
+      "op": "fuse_nodes",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 97,
+      "n_edges": 122
+    },
+    {
+      "step": 121,
+      "op": "fuse_nodes",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 96,
+      "n_edges": 121
+    },
+    {
+      "step": 122,
+      "op": "unfuse",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 97,
+      "n_edges": 122
+    },
+    {
+      "step": 123,
+      "op": "bialgebra",
+      "D": 0.10412008942829767,
+      "is_d0": false,
+      "n_verts": 99,
+      "n_edges": 125
+    },
+    {
+      "step": 124,
+      "op": "fuse_nodes",
+      "D": 0.08615458320025551,
+      "is_d0": false,
+      "n_verts": 98,
+      "n_edges": 124
+    },
+    {
+      "step": 125,
+      "op": "fuse_nodes",
+      "D": 0.06012456084318109,
+      "is_d0": false,
+      "n_verts": 97,
+      "n_edges": 123
+    },
+    {
+      "step": 126,
+      "op": "fuse_nodes",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 96,
+      "n_edges": 120
+    },
+    {
+      "step": 127,
+      "op": "fuse_nodes",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 95,
+      "n_edges": 119
+    },
+    {
+      "step": 128,
+      "op": "unfuse",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 96,
+      "n_edges": 120
+    },
+    {
+      "step": 129,
+      "op": "fuse_nodes",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 95,
+      "n_edges": 119
+    },
+    {
+      "step": 130,
+      "op": "unfuse",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 96,
+      "n_edges": 120
+    },
+    {
+      "step": 131,
+      "op": "bialgebra",
+      "D": 0.09605557329926541,
+      "is_d0": false,
+      "n_verts": 98,
+      "n_edges": 123
+    },
+    {
+      "step": 132,
+      "op": "fuse_nodes",
+      "D": 0.07809006707122325,
+      "is_d0": false,
+      "n_verts": 97,
+      "n_edges": 122
+    },
+    {
+      "step": 133,
+      "op": "fuse_nodes",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 96,
+      "n_edges": 121
+    },
+    {
+      "step": 134,
+      "op": "unfuse",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 97,
+      "n_edges": 122
+    },
+    {
+      "step": 135,
+      "op": "fuse_nodes",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 96,
+      "n_edges": 121
+    },
+    {
+      "step": 136,
+      "op": "unfuse",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 97,
+      "n_edges": 122
+    },
+    {
+      "step": 137,
+      "op": "bialgebra",
+      "D": 0.10412008942829767,
+      "is_d0": false,
+      "n_verts": 99,
+      "n_edges": 125
+    },
+    {
+      "step": 138,
+      "op": "fuse_nodes",
+      "D": 0.08615458320025551,
+      "is_d0": false,
+      "n_verts": 98,
+      "n_edges": 124
+    },
+    {
+      "step": 139,
+      "op": "fuse_nodes",
+      "D": 0.06012456084318109,
+      "is_d0": false,
+      "n_verts": 97,
+      "n_edges": 123
+    },
+    {
+      "step": 140,
+      "op": "unfuse",
+      "D": 0.06012456084318109,
+      "is_d0": false,
+      "n_verts": 98,
+      "n_edges": 124
+    },
+    {
+      "step": 141,
+      "op": "fuse_nodes",
+      "D": 0.06012456084318109,
+      "is_d0": false,
+      "n_verts": 97,
+      "n_edges": 123
+    },
+    {
+      "step": 142,
+      "op": "unfuse",
+      "D": 0.06012456084318109,
+      "is_d0": false,
+      "n_verts": 98,
+      "n_edges": 124
+    },
+    {
+      "step": 143,
+      "op": "bialgebra",
+      "D": 0.11218460555732993,
+      "is_d0": false,
+      "n_verts": 100,
+      "n_edges": 127
+    },
+    {
+      "step": 144,
+      "op": "fuse_nodes",
+      "D": 0.09421909932928776,
+      "is_d0": false,
+      "n_verts": 99,
+      "n_edges": 126
+    },
+    {
+      "step": 145,
+      "op": "fuse_nodes",
+      "D": 0.06818907697221335,
+      "is_d0": false,
+      "n_verts": 98,
+      "n_edges": 125
+    },
+    {
+      "step": 146,
+      "op": "fuse_nodes",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 97,
+      "n_edges": 122
+    },
+    {
+      "step": 147,
+      "op": "fuse_nodes",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 96,
+      "n_edges": 121
+    },
+    {
+      "step": 148,
+      "op": "unfuse",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 97,
+      "n_edges": 122
+    },
+    {
+      "step": 149,
+      "op": "bialgebra",
+      "D": 0.10412008942829767,
+      "is_d0": false,
+      "n_verts": 99,
+      "n_edges": 125
+    },
+    {
+      "step": 150,
+      "op": "fuse_nodes",
+      "D": 0.08615458320025551,
+      "is_d0": false,
+      "n_verts": 98,
+      "n_edges": 124
+    },
+    {
+      "step": 151,
+      "op": "fuse_nodes",
+      "D": 0.06012456084318109,
+      "is_d0": false,
+      "n_verts": 97,
+      "n_edges": 123
+    },
+    {
+      "step": 152,
+      "op": "fuse_nodes",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 96,
+      "n_edges": 120
+    },
+    {
+      "step": 153,
+      "op": "fuse_nodes",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 95,
+      "n_edges": 119
+    },
+    {
+      "step": 154,
+      "op": "unfuse",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 96,
+      "n_edges": 120
+    },
+    {
+      "step": 155,
+      "op": "fuse_nodes",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 95,
+      "n_edges": 119
+    },
+    {
+      "step": 156,
+      "op": "unfuse",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 96,
+      "n_edges": 120
+    },
+    {
+      "step": 157,
+      "op": "bialgebra",
+      "D": 0.09605557329926541,
+      "is_d0": false,
+      "n_verts": 98,
+      "n_edges": 123
+    },
+    {
+      "step": 158,
+      "op": "fuse_nodes",
+      "D": 0.07809006707122325,
+      "is_d0": false,
+      "n_verts": 97,
+      "n_edges": 122
+    },
+    {
+      "step": 159,
+      "op": "fuse_nodes",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 96,
+      "n_edges": 121
+    },
+    {
+      "step": 160,
+      "op": "unfuse",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 97,
+      "n_edges": 122
+    },
+    {
+      "step": 161,
+      "op": "fuse_nodes",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 96,
+      "n_edges": 121
+    },
+    {
+      "step": 162,
+      "op": "unfuse",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 97,
+      "n_edges": 122
+    },
+    {
+      "step": 163,
+      "op": "bialgebra",
+      "D": 0.10412008942829767,
+      "is_d0": false,
+      "n_verts": 99,
+      "n_edges": 125
+    },
+    {
+      "step": 164,
+      "op": "fuse_nodes",
+      "D": 0.08615458320025551,
+      "is_d0": false,
+      "n_verts": 98,
+      "n_edges": 124
+    },
+    {
+      "step": 165,
+      "op": "fuse_nodes",
+      "D": 0.06012456084318109,
+      "is_d0": false,
+      "n_verts": 97,
+      "n_edges": 123
+    },
+    {
+      "step": 166,
+      "op": "fuse_nodes",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 96,
+      "n_edges": 120
+    },
+    {
+      "step": 167,
+      "op": "fuse_nodes",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 95,
+      "n_edges": 119
+    },
+    {
+      "step": 168,
+      "op": "unfuse",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 96,
+      "n_edges": 120
+    },
+    {
+      "step": 169,
+      "op": "bialgebra",
+      "D": 0.09605557329926541,
+      "is_d0": false,
+      "n_verts": 98,
+      "n_edges": 123
+    },
+    {
+      "step": 170,
+      "op": "fuse_nodes",
+      "D": 0.07809006707122325,
+      "is_d0": false,
+      "n_verts": 97,
+      "n_edges": 122
+    },
+    {
+      "step": 171,
+      "op": "fuse_nodes",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 96,
+      "n_edges": 121
+    },
+    {
+      "step": 172,
+      "op": "fuse_nodes",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 95,
+      "n_edges": 118
+    },
+    {
+      "step": 173,
+      "op": "remove_node",
+      "D": 0.01796550622804216,
+      "is_d0": false,
+      "n_verts": 94,
+      "n_edges": 117
+    },
+    {
+      "step": 174,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 93,
+      "n_edges": 116,
+      "t_count": 24,
+      "two_qubit": 28,
+      "total_gates": 57,
+      "depth": 47
+    },
+    {
+      "step": 175,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 92,
+      "n_edges": 115,
+      "t_count": 22,
+      "two_qubit": 28,
+      "total_gates": 56,
+      "depth": 46
+    },
+    {
+      "step": 176,
+      "op": "unfuse",
+      "D": 0.01796550622804216,
+      "is_d0": false,
+      "n_verts": 93,
+      "n_edges": 116
+    },
+    {
+      "step": 177,
+      "op": "add_node",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 94,
+      "n_edges": 117
+    },
+    {
+      "step": 178,
+      "op": "bialgebra",
+      "D": 0.08799105717023314,
+      "is_d0": false,
+      "n_verts": 96,
+      "n_edges": 120
+    },
+    {
+      "step": 179,
+      "op": "fuse_nodes",
+      "D": 0.07002555094219098,
+      "is_d0": false,
+      "n_verts": 95,
+      "n_edges": 119
+    },
+    {
+      "step": 180,
+      "op": "fuse_nodes",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 94,
+      "n_edges": 118
+    },
+    {
+      "step": 181,
+      "op": "unfuse",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 95,
+      "n_edges": 119
+    },
+    {
+      "step": 182,
+      "op": "fuse_nodes",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 94,
+      "n_edges": 118
+    },
+    {
+      "step": 183,
+      "op": "unfuse",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 95,
+      "n_edges": 119
+    },
+    {
+      "step": 184,
+      "op": "bialgebra",
+      "D": 0.09605557329926541,
+      "is_d0": false,
+      "n_verts": 97,
+      "n_edges": 122
+    },
+    {
+      "step": 185,
+      "op": "fuse_nodes",
+      "D": 0.07809006707122325,
+      "is_d0": false,
+      "n_verts": 96,
+      "n_edges": 121
+    },
+    {
+      "step": 186,
+      "op": "fuse_nodes",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 95,
+      "n_edges": 120
+    },
+    {
+      "step": 187,
+      "op": "unfuse",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 96,
+      "n_edges": 121
+    },
+    {
+      "step": 188,
+      "op": "fuse_nodes",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 95,
+      "n_edges": 120
+    },
+    {
+      "step": 189,
+      "op": "unfuse",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 96,
+      "n_edges": 121
+    },
+    {
+      "step": 190,
+      "op": "bialgebra",
+      "D": 0.10412008942829767,
+      "is_d0": false,
+      "n_verts": 98,
+      "n_edges": 124
+    },
+    {
+      "step": 191,
+      "op": "fuse_nodes",
+      "D": 0.08615458320025551,
+      "is_d0": false,
+      "n_verts": 97,
+      "n_edges": 123
+    },
+    {
+      "step": 192,
+      "op": "fuse_nodes",
+      "D": 0.06012456084318109,
+      "is_d0": false,
+      "n_verts": 96,
+      "n_edges": 122
+    },
+    {
+      "step": 193,
+      "op": "fuse_nodes",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 95,
+      "n_edges": 119
+    },
+    {
+      "step": 194,
+      "op": "fuse_nodes",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 94,
+      "n_edges": 118
+    },
+    {
+      "step": 195,
+      "op": "unfuse",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 95,
+      "n_edges": 119
+    },
+    {
+      "step": 196,
+      "op": "bialgebra",
+      "D": 0.09605557329926541,
+      "is_d0": false,
+      "n_verts": 97,
+      "n_edges": 122
+    },
+    {
+      "step": 197,
+      "op": "fuse_nodes",
+      "D": 0.07809006707122325,
+      "is_d0": false,
+      "n_verts": 96,
+      "n_edges": 121
+    },
+    {
+      "step": 198,
+      "op": "fuse_nodes",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 95,
+      "n_edges": 120
+    },
+    {
+      "step": 199,
+      "op": "fuse_nodes",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 94,
+      "n_edges": 117
+    },
+    {
+      "step": 200,
+      "op": "fuse_nodes",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 93,
+      "n_edges": 116
+    },
+    {
+      "step": 201,
+      "op": "unfuse",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 94,
+      "n_edges": 117
+    },
+    {
+      "step": 202,
+      "op": "remove_node",
+      "D": 0.01796550622804216,
+      "is_d0": false,
+      "n_verts": 93,
+      "n_edges": 116
+    },
+    {
+      "step": 203,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 92,
+      "n_edges": 115,
+      "t_count": 22,
+      "two_qubit": 28,
+      "total_gates": 56,
+      "depth": 47
+    },
+    {
+      "step": 204,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 91,
+      "n_edges": 114,
+      "t_count": 20,
+      "two_qubit": 28,
+      "total_gates": 55,
+      "depth": 46
+    },
+    {
+      "step": 205,
+      "op": "unfuse",
+      "D": 0.01796550622804216,
+      "is_d0": false,
+      "n_verts": 92,
+      "n_edges": 115
+    },
+    {
+      "step": 206,
+      "op": "add_node",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 93,
+      "n_edges": 116
+    },
+    {
+      "step": 207,
+      "op": "bialgebra",
+      "D": 0.08799105717023314,
+      "is_d0": false,
+      "n_verts": 95,
+      "n_edges": 119
+    },
+    {
+      "step": 208,
+      "op": "fuse_nodes",
+      "D": 0.07002555094219098,
+      "is_d0": false,
+      "n_verts": 94,
+      "n_edges": 118
+    },
+    {
+      "step": 209,
+      "op": "fuse_nodes",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 93,
+      "n_edges": 117
+    },
+    {
+      "step": 210,
+      "op": "unfuse",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 94,
+      "n_edges": 118
+    },
+    {
+      "step": 211,
+      "op": "fuse_nodes",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 93,
+      "n_edges": 117
+    },
+    {
+      "step": 212,
+      "op": "unfuse",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 94,
+      "n_edges": 118
+    },
+    {
+      "step": 213,
+      "op": "bialgebra",
+      "D": 0.09605557329926541,
+      "is_d0": false,
+      "n_verts": 96,
+      "n_edges": 121
+    },
+    {
+      "step": 214,
+      "op": "fuse_nodes",
+      "D": 0.07809006707122325,
+      "is_d0": false,
+      "n_verts": 95,
+      "n_edges": 120
+    },
+    {
+      "step": 215,
+      "op": "fuse_nodes",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 94,
+      "n_edges": 119
+    },
+    {
+      "step": 216,
+      "op": "unfuse",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 95,
+      "n_edges": 120
+    },
+    {
+      "step": 217,
+      "op": "fuse_nodes",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 94,
+      "n_edges": 119
+    },
+    {
+      "step": 218,
+      "op": "unfuse",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 95,
+      "n_edges": 120
+    },
+    {
+      "step": 219,
+      "op": "bialgebra",
+      "D": 0.10412008942829767,
+      "is_d0": false,
+      "n_verts": 97,
+      "n_edges": 123
+    },
+    {
+      "step": 220,
+      "op": "fuse_nodes",
+      "D": 0.08615458320025551,
+      "is_d0": false,
+      "n_verts": 96,
+      "n_edges": 122
+    },
+    {
+      "step": 221,
+      "op": "fuse_nodes",
+      "D": 0.06012456084318109,
+      "is_d0": false,
+      "n_verts": 95,
+      "n_edges": 121
+    },
+    {
+      "step": 222,
+      "op": "fuse_nodes",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 94,
+      "n_edges": 118
+    },
+    {
+      "step": 223,
+      "op": "fuse_nodes",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 93,
+      "n_edges": 117
+    },
+    {
+      "step": 224,
+      "op": "unfuse",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 94,
+      "n_edges": 118
+    },
+    {
+      "step": 225,
+      "op": "bialgebra",
+      "D": 0.09605557329926541,
+      "is_d0": false,
+      "n_verts": 96,
+      "n_edges": 121
+    },
+    {
+      "step": 226,
+      "op": "fuse_nodes",
+      "D": 0.07809006707122325,
+      "is_d0": false,
+      "n_verts": 95,
+      "n_edges": 120
+    },
+    {
+      "step": 227,
+      "op": "fuse_nodes",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 94,
+      "n_edges": 119
+    },
+    {
+      "step": 228,
+      "op": "fuse_nodes",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 93,
+      "n_edges": 116
+    },
+    {
+      "step": 229,
+      "op": "fuse_nodes",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 92,
+      "n_edges": 115
+    },
+    {
+      "step": 230,
+      "op": "unfuse",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 93,
+      "n_edges": 116
+    },
+    {
+      "step": 231,
+      "op": "remove_node",
+      "D": 0.01796550622804216,
+      "is_d0": false,
+      "n_verts": 92,
+      "n_edges": 115
+    },
+    {
+      "step": 232,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 91,
+      "n_edges": 114,
+      "t_count": 20,
+      "two_qubit": 28,
+      "total_gates": 55,
+      "depth": 46
+    },
+    {
+      "step": 233,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 90,
+      "n_edges": 113,
+      "t_count": 20,
+      "two_qubit": 28,
+      "total_gates": 54,
+      "depth": 45
+    },
+    {
+      "step": 234,
+      "op": "unfuse",
+      "D": 0.01796550622804216,
+      "is_d0": false,
+      "n_verts": 91,
+      "n_edges": 114
+    },
+    {
+      "step": 235,
+      "op": "add_node",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 92,
+      "n_edges": 115
+    },
+    {
+      "step": 236,
+      "op": "bialgebra",
+      "D": 0.08799105717023314,
+      "is_d0": false,
+      "n_verts": 94,
+      "n_edges": 118
+    },
+    {
+      "step": 237,
+      "op": "fuse_nodes",
+      "D": 0.07002555094219098,
+      "is_d0": false,
+      "n_verts": 93,
+      "n_edges": 117
+    },
+    {
+      "step": 238,
+      "op": "fuse_nodes",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 92,
+      "n_edges": 116
+    },
+    {
+      "step": 239,
+      "op": "unfuse",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 93,
+      "n_edges": 117
+    },
+    {
+      "step": 240,
+      "op": "fuse_nodes",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 92,
+      "n_edges": 116
+    },
+    {
+      "step": 241,
+      "op": "unfuse",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 93,
+      "n_edges": 117
+    },
+    {
+      "step": 242,
+      "op": "bialgebra",
+      "D": 0.09605557329926541,
+      "is_d0": false,
+      "n_verts": 95,
+      "n_edges": 120
+    },
+    {
+      "step": 243,
+      "op": "fuse_nodes",
+      "D": 0.07809006707122325,
+      "is_d0": false,
+      "n_verts": 94,
+      "n_edges": 119
+    },
+    {
+      "step": 244,
+      "op": "fuse_nodes",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 93,
+      "n_edges": 118
+    },
+    {
+      "step": 245,
+      "op": "unfuse",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 94,
+      "n_edges": 119
+    },
+    {
+      "step": 246,
+      "op": "fuse_nodes",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 93,
+      "n_edges": 118
+    },
+    {
+      "step": 247,
+      "op": "unfuse",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 94,
+      "n_edges": 119
+    },
+    {
+      "step": 248,
+      "op": "bialgebra",
+      "D": 0.10412008942829767,
+      "is_d0": false,
+      "n_verts": 96,
+      "n_edges": 122
+    },
+    {
+      "step": 249,
+      "op": "fuse_nodes",
+      "D": 0.08615458320025551,
+      "is_d0": false,
+      "n_verts": 95,
+      "n_edges": 121
+    },
+    {
+      "step": 250,
+      "op": "fuse_nodes",
+      "D": 0.06012456084318109,
+      "is_d0": false,
+      "n_verts": 94,
+      "n_edges": 120
+    },
+    {
+      "step": 251,
+      "op": "fuse_nodes",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 93,
+      "n_edges": 117
+    },
+    {
+      "step": 252,
+      "op": "fuse_nodes",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 92,
+      "n_edges": 116
+    },
+    {
+      "step": 253,
+      "op": "unfuse",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 93,
+      "n_edges": 117
+    },
+    {
+      "step": 254,
+      "op": "bialgebra",
+      "D": 0.09605557329926541,
+      "is_d0": false,
+      "n_verts": 95,
+      "n_edges": 120
+    },
+    {
+      "step": 255,
+      "op": "fuse_nodes",
+      "D": 0.07809006707122325,
+      "is_d0": false,
+      "n_verts": 94,
+      "n_edges": 119
+    },
+    {
+      "step": 256,
+      "op": "fuse_nodes",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 93,
+      "n_edges": 118
+    },
+    {
+      "step": 257,
+      "op": "fuse_nodes",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 92,
+      "n_edges": 115
+    },
+    {
+      "step": 258,
+      "op": "remove_node",
+      "D": 0.01796550622804216,
+      "is_d0": false,
+      "n_verts": 91,
+      "n_edges": 114
+    },
+    {
+      "step": 259,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 90,
+      "n_edges": 113,
+      "t_count": 20,
+      "two_qubit": 28,
+      "total_gates": 54,
+      "depth": 44
+    },
+    {
+      "step": 260,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 89,
+      "n_edges": 112,
+      "t_count": 18,
+      "two_qubit": 28,
+      "total_gates": 53,
+      "depth": 44
+    },
+    {
+      "step": 261,
+      "op": "unfuse",
+      "D": 0.01796550622804216,
+      "is_d0": false,
+      "n_verts": 90,
+      "n_edges": 113
+    },
+    {
+      "step": 262,
+      "op": "add_node",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 91,
+      "n_edges": 114
+    },
+    {
+      "step": 263,
+      "op": "fuse_nodes",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 90,
+      "n_edges": 113
+    },
+    {
+      "step": 264,
+      "op": "unfuse",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 91,
+      "n_edges": 114
+    },
+    {
+      "step": 265,
+      "op": "fuse_nodes",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 90,
+      "n_edges": 113
+    },
+    {
+      "step": 266,
+      "op": "unfuse",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 91,
+      "n_edges": 114
+    },
+    {
+      "step": 267,
+      "op": "fuse_nodes",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 90,
+      "n_edges": 113
+    },
+    {
+      "step": 268,
+      "op": "unfuse",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 91,
+      "n_edges": 114
+    },
+    {
+      "step": 269,
+      "op": "fuse_nodes",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 90,
+      "n_edges": 113
+    },
+    {
+      "step": 270,
+      "op": "unfuse",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 91,
+      "n_edges": 114
+    },
+    {
+      "step": 271,
+      "op": "remove_node",
+      "D": 0.01796550622804216,
+      "is_d0": false,
+      "n_verts": 90,
+      "n_edges": 113
+    },
+    {
+      "step": 272,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 89,
+      "n_edges": 112,
+      "t_count": 18,
+      "two_qubit": 28,
+      "total_gates": 53,
+      "depth": 45
+    },
+    {
+      "step": 273,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 88,
+      "n_edges": 111,
+      "t_count": 16,
+      "two_qubit": 28,
+      "total_gates": 52,
+      "depth": 44
+    },
+    {
+      "step": 274,
+      "op": "unfuse",
+      "D": 0.01796550622804216,
+      "is_d0": false,
+      "n_verts": 89,
+      "n_edges": 112
+    },
+    {
+      "step": 275,
+      "op": "add_node",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 90,
+      "n_edges": 113
+    },
+    {
+      "step": 276,
+      "op": "bialgebra",
+      "D": 0.08799105717023314,
+      "is_d0": false,
+      "n_verts": 92,
+      "n_edges": 116
+    },
+    {
+      "step": 277,
+      "op": "fuse_nodes",
+      "D": 0.07002555094219098,
+      "is_d0": false,
+      "n_verts": 91,
+      "n_edges": 115
+    },
+    {
+      "step": 278,
+      "op": "fuse_nodes",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 90,
+      "n_edges": 114
+    },
+    {
+      "step": 279,
+      "op": "unfuse",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 91,
+      "n_edges": 115
+    },
+    {
+      "step": 280,
+      "op": "fuse_nodes",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 90,
+      "n_edges": 114
+    },
+    {
+      "step": 281,
+      "op": "unfuse",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 91,
+      "n_edges": 115
+    },
+    {
+      "step": 282,
+      "op": "fuse_nodes",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 90,
+      "n_edges": 114
+    },
+    {
+      "step": 283,
+      "op": "unfuse",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 91,
+      "n_edges": 115
+    },
+    {
+      "step": 284,
+      "op": "fuse_nodes",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 90,
+      "n_edges": 114
+    },
+    {
+      "step": 285,
+      "op": "unfuse",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 91,
+      "n_edges": 115
+    },
+    {
+      "step": 286,
+      "op": "fuse_nodes",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 90,
+      "n_edges": 114
+    },
+    {
+      "step": 287,
+      "op": "unfuse",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 91,
+      "n_edges": 115
+    },
+    {
+      "step": 288,
+      "op": "bialgebra",
+      "D": 0.09605557329926541,
+      "is_d0": false,
+      "n_verts": 93,
+      "n_edges": 118
+    },
+    {
+      "step": 289,
+      "op": "fuse_nodes",
+      "D": 0.07809006707122325,
+      "is_d0": false,
+      "n_verts": 92,
+      "n_edges": 117
+    },
+    {
+      "step": 290,
+      "op": "fuse_nodes",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 91,
+      "n_edges": 116
+    },
+    {
+      "step": 291,
+      "op": "fuse_nodes",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 90,
+      "n_edges": 113
+    },
+    {
+      "step": 292,
+      "op": "remove_node",
+      "D": 0.01796550622804216,
+      "is_d0": false,
+      "n_verts": 89,
+      "n_edges": 112
+    },
+    {
+      "step": 293,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 88,
+      "n_edges": 111,
+      "t_count": 16,
+      "two_qubit": 28,
+      "total_gates": 52,
+      "depth": 44
+    },
+    {
+      "step": 294,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 87,
+      "n_edges": 110,
+      "t_count": 14,
+      "two_qubit": 28,
+      "total_gates": 51,
+      "depth": 43
+    },
+    {
+      "step": 295,
+      "op": "unfuse",
+      "D": 0.01796550622804216,
+      "is_d0": false,
+      "n_verts": 88,
+      "n_edges": 111
+    },
+    {
+      "step": 296,
+      "op": "add_node",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 89,
+      "n_edges": 112
+    },
+    {
+      "step": 297,
+      "op": "fuse_nodes",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 88,
+      "n_edges": 111
+    },
+    {
+      "step": 298,
+      "op": "unfuse",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 89,
+      "n_edges": 112
+    },
+    {
+      "step": 299,
+      "op": "fuse_nodes",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 88,
+      "n_edges": 111
+    },
+    {
+      "step": 300,
+      "op": "unfuse",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 89,
+      "n_edges": 112
+    },
+    {
+      "step": 301,
+      "op": "fuse_nodes",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 88,
+      "n_edges": 111
+    },
+    {
+      "step": 302,
+      "op": "unfuse",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 89,
+      "n_edges": 112
+    },
+    {
+      "step": 303,
+      "op": "remove_node",
+      "D": 0.01796550622804216,
+      "is_d0": false,
+      "n_verts": 88,
+      "n_edges": 111
+    },
+    {
+      "step": 304,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 87,
+      "n_edges": 110,
+      "t_count": 14,
+      "two_qubit": 28,
+      "total_gates": 51,
+      "depth": 43
+    },
+    {
+      "step": 305,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 86,
+      "n_edges": 109,
+      "t_count": 12,
+      "two_qubit": 28,
+      "total_gates": 50,
+      "depth": 43
+    },
+    {
+      "step": 306,
+      "op": "unfuse",
+      "D": 0.01796550622804216,
+      "is_d0": false,
+      "n_verts": 87,
+      "n_edges": 110
+    },
+    {
+      "step": 307,
+      "op": "add_node",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 88,
+      "n_edges": 111
+    },
+    {
+      "step": 308,
+      "op": "bialgebra",
+      "D": 0.08799105717023314,
+      "is_d0": false,
+      "n_verts": 90,
+      "n_edges": 114
+    },
+    {
+      "step": 309,
+      "op": "fuse_nodes",
+      "D": 0.07002555094219098,
+      "is_d0": false,
+      "n_verts": 89,
+      "n_edges": 113
+    },
+    {
+      "step": 310,
+      "op": "fuse_nodes",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 88,
+      "n_edges": 112
+    },
+    {
+      "step": 311,
+      "op": "unfuse",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 89,
+      "n_edges": 113
+    },
+    {
+      "step": 312,
+      "op": "fuse_nodes",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 88,
+      "n_edges": 112
+    },
+    {
+      "step": 313,
+      "op": "unfuse",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 89,
+      "n_edges": 113
+    },
+    {
+      "step": 314,
+      "op": "fuse_nodes",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 88,
+      "n_edges": 112
+    },
+    {
+      "step": 315,
+      "op": "unfuse",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 89,
+      "n_edges": 113
+    },
+    {
+      "step": 316,
+      "op": "fuse_nodes",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 88,
+      "n_edges": 112
+    },
+    {
+      "step": 317,
+      "op": "unfuse",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 89,
+      "n_edges": 113
+    },
+    {
+      "step": 318,
+      "op": "fuse_nodes",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 88,
+      "n_edges": 112
+    },
+    {
+      "step": 319,
+      "op": "unfuse",
+      "D": 0.04399552858511657,
+      "is_d0": false,
+      "n_verts": 89,
+      "n_edges": 113
+    },
+    {
+      "step": 320,
+      "op": "bialgebra",
+      "D": 0.09605557329926541,
+      "is_d0": false,
+      "n_verts": 91,
+      "n_edges": 116
+    },
+    {
+      "step": 321,
+      "op": "fuse_nodes",
+      "D": 0.07809006707122325,
+      "is_d0": false,
+      "n_verts": 90,
+      "n_edges": 115
+    },
+    {
+      "step": 322,
+      "op": "fuse_nodes",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 89,
+      "n_edges": 114
+    },
+    {
+      "step": 323,
+      "op": "fuse_nodes",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 88,
+      "n_edges": 111
+    },
+    {
+      "step": 324,
+      "op": "remove_node",
+      "D": 0.01796550622804216,
+      "is_d0": false,
+      "n_verts": 87,
+      "n_edges": 110
+    },
+    {
+      "step": 325,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 86,
+      "n_edges": 109,
+      "t_count": 12,
+      "two_qubit": 28,
+      "total_gates": 50,
+      "depth": 43
+    },
+    {
+      "step": 326,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 85,
+      "n_edges": 108,
+      "t_count": 10,
+      "two_qubit": 28,
+      "total_gates": 49,
+      "depth": 42
+    },
+    {
+      "step": 327,
+      "op": "unfuse",
+      "D": 0.01796550622804216,
+      "is_d0": false,
+      "n_verts": 86,
+      "n_edges": 109
+    },
+    {
+      "step": 328,
+      "op": "add_node",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 87,
+      "n_edges": 110
+    },
+    {
+      "step": 329,
+      "op": "fuse_nodes",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 86,
+      "n_edges": 109
+    },
+    {
+      "step": 330,
+      "op": "unfuse",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 87,
+      "n_edges": 110
+    },
+    {
+      "step": 331,
+      "op": "fuse_nodes",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 86,
+      "n_edges": 109
+    },
+    {
+      "step": 332,
+      "op": "unfuse",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 87,
+      "n_edges": 110
+    },
+    {
+      "step": 333,
+      "op": "fuse_nodes",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 86,
+      "n_edges": 109
+    },
+    {
+      "step": 334,
+      "op": "unfuse",
+      "D": 0.03593101245608432,
+      "is_d0": false,
+      "n_verts": 87,
+      "n_edges": 110
+    },
+    {
+      "step": 335,
+      "op": "remove_node",
+      "D": 0.01796550622804216,
+      "is_d0": false,
+      "n_verts": 86,
+      "n_edges": 109
+    },
+    {
+      "step": 336,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 85,
+      "n_edges": 108,
+      "t_count": 10,
+      "two_qubit": 28,
+      "total_gates": 49,
+      "depth": 42
+    },
+    {
+      "step": 337,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 84,
+      "n_edges": 107,
+      "t_count": 8,
+      "two_qubit": 28,
+      "total_gates": 48,
+      "depth": 42
+    },
+    {
+      "step": 338,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 83,
+      "n_edges": 106,
+      "t_count": 8,
+      "two_qubit": 28,
+      "total_gates": 48,
+      "depth": 42
+    },
+    {
+      "step": 339,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 82,
+      "n_edges": 105,
+      "t_count": 8,
+      "two_qubit": 28,
+      "total_gates": 48,
+      "depth": 42
+    },
+    {
+      "step": 340,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 81,
+      "n_edges": 104,
+      "t_count": 8,
+      "two_qubit": 28,
+      "total_gates": 48,
+      "depth": 42
+    },
+    {
+      "step": 341,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 80,
+      "n_edges": 103,
+      "t_count": 8,
+      "two_qubit": 28,
+      "total_gates": 48,
+      "depth": 42
+    },
+    {
+      "step": 342,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 79,
+      "n_edges": 102,
+      "t_count": 8,
+      "two_qubit": 28,
+      "total_gates": 48,
+      "depth": 41
+    },
+    {
+      "step": 343,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 78,
+      "n_edges": 101,
+      "t_count": 8,
+      "two_qubit": 28,
+      "total_gates": 48,
+      "depth": 40
+    },
+    {
+      "step": 344,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 77,
+      "n_edges": 100,
+      "t_count": 8,
+      "two_qubit": 28,
+      "total_gates": 48,
+      "depth": 39
+    },
+    {
+      "step": 345,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 76,
+      "n_edges": 99,
+      "t_count": 8,
+      "two_qubit": 28,
+      "total_gates": 48,
+      "depth": 38
+    },
+    {
+      "step": 346,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 75,
+      "n_edges": 98,
+      "t_count": 8,
+      "two_qubit": 28,
+      "total_gates": 48,
+      "depth": 38
+    },
+    {
+      "step": 347,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 74,
+      "n_edges": 97,
+      "t_count": 8,
+      "two_qubit": 28,
+      "total_gates": 48,
+      "depth": 39
+    },
+    {
+      "step": 348,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 73,
+      "n_edges": 96,
+      "t_count": 8,
+      "two_qubit": 28,
+      "total_gates": 48,
+      "depth": 40
+    },
+    {
+      "step": 349,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 72,
+      "n_edges": 95,
+      "t_count": 8,
+      "two_qubit": 28,
+      "total_gates": 48,
+      "depth": 41
+    },
+    {
+      "step": 350,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 71,
+      "n_edges": 94,
+      "t_count": 8,
+      "two_qubit": 28,
+      "total_gates": 48,
+      "depth": 41
+    },
+    {
+      "step": 351,
+      "op": "unfuse",
+      "D": 0.034094538486106676,
+      "is_d0": false,
+      "n_verts": 72,
+      "n_edges": 95
+    },
+    {
+      "step": 352,
+      "op": "unfuse",
+      "D": 0.06012456084318109,
+      "is_d0": false,
+      "n_verts": 73,
+      "n_edges": 96
+    },
+    {
+      "step": 353,
+      "op": "bialgebra",
+      "D": 0.06818907697221335,
+      "is_d0": false,
+      "n_verts": 75,
+      "n_edges": 99
+    },
+    {
+      "step": 354,
+      "op": "fuse_nodes",
+      "D": 0.06818907697221335,
+      "is_d0": false,
+      "n_verts": 74,
+      "n_edges": 98
+    },
+    {
+      "step": 355,
+      "op": "fuse_nodes",
+      "D": 0.02603002235707442,
+      "is_d0": false,
+      "n_verts": 73,
+      "n_edges": 95
+    },
+    {
+      "step": 356,
+      "op": "remove_node",
+      "D": 0.02603002235707442,
+      "is_d0": false,
+      "n_verts": 72,
+      "n_edges": 94
+    },
+    {
+      "step": 357,
+      "op": "remove_node",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 71,
+      "n_edges": 93,
+      "t_count": 8,
+      "two_qubit": 27,
+      "total_gates": 47,
+      "depth": 39
+    },
+    {
+      "step": 358,
+      "op": "unfuse",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 72,
+      "n_edges": 94,
+      "t_count": 8,
+      "two_qubit": 27,
+      "total_gates": 47,
+      "depth": 39
+    },
+    {
+      "step": 359,
+      "op": "unfuse",
+      "D": 0.034094538486106676,
+      "is_d0": false,
+      "n_verts": 73,
+      "n_edges": 95
+    },
+    {
+      "step": 360,
+      "op": "unfuse",
+      "D": 0.06012456084318109,
+      "is_d0": false,
+      "n_verts": 74,
+      "n_edges": 96
+    },
+    {
+      "step": 361,
+      "op": "bialgebra",
+      "D": 0.06818907697221335,
+      "is_d0": false,
+      "n_verts": 76,
+      "n_edges": 99
+    },
+    {
+      "step": 362,
+      "op": "fuse_nodes",
+      "D": 0.06818907697221335,
+      "is_d0": false,
+      "n_verts": 75,
+      "n_edges": 98
+    },
+    {
+      "step": 363,
+      "op": "fuse_nodes",
+      "D": 0.02603002235707442,
+      "is_d0": false,
+      "n_verts": 74,
+      "n_edges": 95
+    },
+    {
+      "step": 364,
+      "op": "remove_node",
+      "D": 0.02603002235707442,
+      "is_d0": false,
+      "n_verts": 73,
+      "n_edges": 94
+    },
+    {
+      "step": 365,
+      "op": "remove_node",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 72,
+      "n_edges": 93,
+      "t_count": 8,
+      "two_qubit": 26,
+      "total_gates": 46,
+      "depth": 37
+    },
+    {
+      "step": 366,
+      "op": "unfuse",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 73,
+      "n_edges": 94,
+      "t_count": 8,
+      "two_qubit": 26,
+      "total_gates": 46,
+      "depth": 37
+    },
+    {
+      "step": 367,
+      "op": "unfuse",
+      "D": 0.034094538486106676,
+      "is_d0": false,
+      "n_verts": 74,
+      "n_edges": 95
+    },
+    {
+      "step": 368,
+      "op": "unfuse",
+      "D": 0.06012456084318109,
+      "is_d0": false,
+      "n_verts": 75,
+      "n_edges": 96
+    },
+    {
+      "step": 369,
+      "op": "bialgebra",
+      "D": 0.06818907697221335,
+      "is_d0": false,
+      "n_verts": 77,
+      "n_edges": 99
+    },
+    {
+      "step": 370,
+      "op": "fuse_nodes",
+      "D": 0.06818907697221335,
+      "is_d0": false,
+      "n_verts": 76,
+      "n_edges": 98
+    },
+    {
+      "step": 371,
+      "op": "fuse_nodes",
+      "D": 0.02603002235707442,
+      "is_d0": false,
+      "n_verts": 75,
+      "n_edges": 95
+    },
+    {
+      "step": 372,
+      "op": "remove_node",
+      "D": 0.02603002235707442,
+      "is_d0": false,
+      "n_verts": 74,
+      "n_edges": 94
+    },
+    {
+      "step": 373,
+      "op": "remove_node",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 73,
+      "n_edges": 93,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 35
+    },
+    {
+      "step": 374,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 72,
+      "n_edges": 92,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 35
+    },
+    {
+      "step": 375,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 71,
+      "n_edges": 91,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 35
+    },
+    {
+      "step": 376,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 70,
+      "n_edges": 90,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 35
+    },
+    {
+      "step": 377,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 69,
+      "n_edges": 89,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 36
+    },
+    {
+      "step": 378,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 68,
+      "n_edges": 88,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 36
+    },
+    {
+      "step": 379,
+      "op": "unfuse",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 69,
+      "n_edges": 89,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 36
+    },
+    {
+      "step": 380,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 68,
+      "n_edges": 88,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 36
+    },
+    {
+      "step": 381,
+      "op": "unfuse",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 69,
+      "n_edges": 89,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 36
+    },
+    {
+      "step": 382,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 68,
+      "n_edges": 88,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 36
+    },
+    {
+      "step": 383,
+      "op": "unfuse",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 69,
+      "n_edges": 89,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 36
+    },
+    {
+      "step": 384,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 68,
+      "n_edges": 88,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 36
+    },
+    {
+      "step": 385,
+      "op": "unfuse",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 69,
+      "n_edges": 89,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 36
+    },
+    {
+      "step": 386,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 68,
+      "n_edges": 88,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 37
+    },
+    {
+      "step": 387,
+      "op": "unfuse",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 69,
+      "n_edges": 89,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 37
+    },
+    {
+      "step": 388,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 68,
+      "n_edges": 88,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 36
+    },
+    {
+      "step": 389,
+      "op": "unfuse",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 69,
+      "n_edges": 89,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 36
+    },
+    {
+      "step": 390,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 68,
+      "n_edges": 88,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 36
+    },
+    {
+      "step": 391,
+      "op": "unfuse",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 69,
+      "n_edges": 89,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 36
+    },
+    {
+      "step": 392,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 68,
+      "n_edges": 88,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 37
+    },
+    {
+      "step": 393,
+      "op": "unfuse",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 69,
+      "n_edges": 89,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 37
+    },
+    {
+      "step": 394,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 68,
+      "n_edges": 88,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 36
+    },
+    {
+      "step": 395,
+      "op": "unfuse",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 69,
+      "n_edges": 89,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 36
+    },
+    {
+      "step": 396,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 68,
+      "n_edges": 88,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 36
+    },
+    {
+      "step": 397,
+      "op": "unfuse",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 69,
+      "n_edges": 89,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 36
+    },
+    {
+      "step": 398,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 68,
+      "n_edges": 88,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 36
+    },
+    {
+      "step": 399,
+      "op": "unfuse",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 69,
+      "n_edges": 89,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 36
+    },
+    {
+      "step": 400,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 68,
+      "n_edges": 88,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 37
+    },
+    {
+      "step": 401,
+      "op": "unfuse",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 69,
+      "n_edges": 89,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 37
+    },
+    {
+      "step": 402,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 68,
+      "n_edges": 88,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 36
+    },
+    {
+      "step": 403,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 67,
+      "n_edges": 87,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 35
+    },
+    {
+      "step": 404,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 66,
+      "n_edges": 86,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 35
+    },
+    {
+      "step": 405,
+      "op": "unfuse",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 67,
+      "n_edges": 87,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 35
+    },
+    {
+      "step": 406,
+      "op": "unfuse",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 68,
+      "n_edges": 88,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 35
+    },
+    {
+      "step": 407,
+      "op": "unfuse",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 69,
+      "n_edges": 89,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 35
+    },
+    {
+      "step": 408,
+      "op": "unfuse",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 70,
+      "n_edges": 90,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 35
+    },
+    {
+      "step": 409,
+      "op": "unfuse",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 71,
+      "n_edges": 91,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 35
+    },
+    {
+      "step": 410,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 70,
+      "n_edges": 90,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 35
+    },
+    {
+      "step": 411,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 69,
+      "n_edges": 89,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 35
+    },
+    {
+      "step": 412,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 68,
+      "n_edges": 88,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 35
+    },
+    {
+      "step": 413,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 67,
+      "n_edges": 87,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 35
+    },
+    {
+      "step": 414,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 66,
+      "n_edges": 86,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 35
+    },
+    {
+      "step": 415,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 65,
+      "n_edges": 85,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 35
+    },
+    {
+      "step": 416,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 64,
+      "n_edges": 84,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 34
+    },
+    {
+      "step": 417,
+      "op": "unfuse",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 65,
+      "n_edges": 85,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 34
+    },
+    {
+      "step": 418,
+      "op": "unfuse",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 66,
+      "n_edges": 86,
+      "t_count": 8,
+      "two_qubit": 25,
+      "total_gates": 45,
+      "depth": 34
+    },
+    {
+      "step": 419,
+      "op": "unfuse",
+      "D": 0.034094538486106676,
+      "is_d0": false,
+      "n_verts": 67,
+      "n_edges": 87
+    },
+    {
+      "step": 420,
+      "op": "bialgebra",
+      "D": 0.08615458320025551,
+      "is_d0": false,
+      "n_verts": 69,
+      "n_edges": 90
+    },
+    {
+      "step": 421,
+      "op": "fuse_nodes",
+      "D": 0.06818907697221335,
+      "is_d0": false,
+      "n_verts": 68,
+      "n_edges": 89
+    },
+    {
+      "step": 422,
+      "op": "fuse_nodes",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 67,
+      "n_edges": 86
+    },
+    {
+      "step": 423,
+      "op": "remove_node",
+      "D": 0.034094538486106676,
+      "is_d0": false,
+      "n_verts": 66,
+      "n_edges": 85
+    },
+    {
+      "step": 424,
+      "op": "remove_node",
+      "D": 0.034094538486106676,
+      "is_d0": false,
+      "n_verts": 65,
+      "n_edges": 84
+    },
+    {
+      "step": 425,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 64,
+      "n_edges": 83,
+      "t_count": 8,
+      "two_qubit": 24,
+      "total_gates": 44,
+      "depth": 31
+    },
+    {
+      "step": 426,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 63,
+      "n_edges": 82,
+      "t_count": 8,
+      "two_qubit": 24,
+      "total_gates": 44,
+      "depth": 31
+    },
+    {
+      "step": 427,
+      "op": "unfuse",
+      "D": 0.034094538486106676,
+      "is_d0": false,
+      "n_verts": 64,
+      "n_edges": 83
+    },
+    {
+      "step": 428,
+      "op": "unfuse",
+      "D": 0.06012456084318109,
+      "is_d0": false,
+      "n_verts": 65,
+      "n_edges": 84
+    },
+    {
+      "step": 429,
+      "op": "bialgebra",
+      "D": 0.10412008942829767,
+      "is_d0": false,
+      "n_verts": 67,
+      "n_edges": 87
+    },
+    {
+      "step": 430,
+      "op": "fuse_nodes",
+      "D": 0.08615458320025551,
+      "is_d0": false,
+      "n_verts": 66,
+      "n_edges": 86
+    },
+    {
+      "step": 431,
+      "op": "fuse_nodes",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 65,
+      "n_edges": 83
+    },
+    {
+      "step": 432,
+      "op": "remove_node",
+      "D": 0.02603002235707442,
+      "is_d0": false,
+      "n_verts": 64,
+      "n_edges": 82
+    },
+    {
+      "step": 433,
+      "op": "remove_node",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 63,
+      "n_edges": 81,
+      "t_count": 8,
+      "two_qubit": 23,
+      "total_gates": 43,
+      "depth": 31
+    },
+    {
+      "step": 434,
+      "op": "unfuse",
+      "D": 0.034094538486106676,
+      "is_d0": false,
+      "n_verts": 64,
+      "n_edges": 82
+    },
+    {
+      "step": 435,
+      "op": "unfuse",
+      "D": 0.06012456084318109,
+      "is_d0": false,
+      "n_verts": 65,
+      "n_edges": 83
+    },
+    {
+      "step": 436,
+      "op": "bialgebra",
+      "D": 0.10412008942829767,
+      "is_d0": false,
+      "n_verts": 67,
+      "n_edges": 86
+    },
+    {
+      "step": 437,
+      "op": "fuse_nodes",
+      "D": 0.08615458320025551,
+      "is_d0": false,
+      "n_verts": 66,
+      "n_edges": 85
+    },
+    {
+      "step": 438,
+      "op": "fuse_nodes",
+      "D": 0.05206004471414884,
+      "is_d0": false,
+      "n_verts": 65,
+      "n_edges": 82
+    },
+    {
+      "step": 439,
+      "op": "remove_node",
+      "D": 0.02603002235707442,
+      "is_d0": false,
+      "n_verts": 64,
+      "n_edges": 81
+    },
+    {
+      "step": 440,
+      "op": "remove_node",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 63,
+      "n_edges": 80,
+      "t_count": 8,
+      "two_qubit": 22,
+      "total_gates": 42,
+      "depth": 30
+    },
+    {
+      "step": 441,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 62,
+      "n_edges": 79,
+      "t_count": 8,
+      "two_qubit": 22,
+      "total_gates": 42,
+      "depth": 30
+    },
+    {
+      "step": 442,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 61,
+      "n_edges": 78,
+      "t_count": 8,
+      "two_qubit": 22,
+      "total_gates": 42,
+      "depth": 31
+    },
+    {
+      "step": 443,
+      "op": "color_change",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 61,
+      "n_edges": 78,
+      "t_count": 8,
+      "two_qubit": 22,
+      "total_gates": 42,
+      "depth": 32
+    },
+    {
+      "step": 444,
+      "op": "color_change",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 61,
+      "n_edges": 78,
+      "t_count": 8,
+      "two_qubit": 22,
+      "total_gates": 42,
+      "depth": 32
+    },
+    {
+      "step": 445,
+      "op": "color_change",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 61,
+      "n_edges": 78,
+      "t_count": 8,
+      "two_qubit": 22,
+      "total_gates": 42,
+      "depth": 32
+    },
+    {
+      "step": 446,
+      "op": "color_change",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 61,
+      "n_edges": 78,
+      "t_count": 8,
+      "two_qubit": 22,
+      "total_gates": 42,
+      "depth": 32
+    },
+    {
+      "step": 447,
+      "op": "color_change",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 61,
+      "n_edges": 78,
+      "t_count": 8,
+      "two_qubit": 22,
+      "total_gates": 42,
+      "depth": 31
+    },
+    {
+      "step": 448,
+      "op": "color_change",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 61,
+      "n_edges": 78,
+      "t_count": 8,
+      "two_qubit": 22,
+      "total_gates": 42,
+      "depth": 31
+    },
+    {
+      "step": 449,
+      "op": "color_change",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 61,
+      "n_edges": 78,
+      "t_count": 8,
+      "two_qubit": 22,
+      "total_gates": 42,
+      "depth": 31
+    },
+    {
+      "step": 450,
+      "op": "color_change",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 61,
+      "n_edges": 78,
+      "t_count": 8,
+      "two_qubit": 22,
+      "total_gates": 42,
+      "depth": 32
+    },
+    {
+      "step": 451,
+      "op": "color_change",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 61,
+      "n_edges": 78,
+      "t_count": 8,
+      "two_qubit": 22,
+      "total_gates": 42,
+      "depth": 32
+    },
+    {
+      "step": 452,
+      "op": "color_change",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 61,
+      "n_edges": 78,
+      "t_count": 8,
+      "two_qubit": 22,
+      "total_gates": 42,
+      "depth": 32
+    },
+    {
+      "step": 453,
+      "op": "color_change",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 61,
+      "n_edges": 78,
+      "t_count": 8,
+      "two_qubit": 22,
+      "total_gates": 42,
+      "depth": 32
+    },
+    {
+      "step": 454,
+      "op": "color_change",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 61,
+      "n_edges": 78,
+      "t_count": 8,
+      "two_qubit": 22,
+      "total_gates": 42,
+      "depth": 32
+    },
+    {
+      "step": 455,
+      "op": "color_change",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 61,
+      "n_edges": 78,
+      "t_count": 8,
+      "two_qubit": 22,
+      "total_gates": 42,
+      "depth": 31
+    },
+    {
+      "step": 456,
+      "op": "color_change",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 61,
+      "n_edges": 78,
+      "t_count": 8,
+      "two_qubit": 22,
+      "total_gates": 42,
+      "depth": 32
+    },
+    {
+      "step": 457,
+      "op": "color_change",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 61,
+      "n_edges": 78,
+      "t_count": 8,
+      "two_qubit": 22,
+      "total_gates": 42,
+      "depth": 32
+    },
+    {
+      "step": 458,
+      "op": "color_change",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 61,
+      "n_edges": 78,
+      "t_count": 8,
+      "two_qubit": 22,
+      "total_gates": 42,
+      "depth": 32
+    },
+    {
+      "step": 459,
+      "op": "color_change",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 61,
+      "n_edges": 78,
+      "t_count": 8,
+      "two_qubit": 22,
+      "total_gates": 42,
+      "depth": 32
+    },
+    {
+      "step": 460,
+      "op": "color_change",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 61,
+      "n_edges": 78,
+      "t_count": 8,
+      "two_qubit": 22,
+      "total_gates": 42,
+      "depth": 32
+    },
+    {
+      "step": 461,
+      "op": "color_change",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 61,
+      "n_edges": 78,
+      "t_count": 8,
+      "two_qubit": 22,
+      "total_gates": 42,
+      "depth": 32
+    },
+    {
+      "step": 462,
+      "op": "color_change",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 61,
+      "n_edges": 78,
+      "t_count": 8,
+      "two_qubit": 22,
+      "total_gates": 42,
+      "depth": 32
+    },
+    {
+      "step": 463,
+      "op": "color_change",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 61,
+      "n_edges": 78,
+      "t_count": 8,
+      "two_qubit": 22,
+      "total_gates": 42,
+      "depth": 32
+    },
+    {
+      "step": 464,
+      "op": "color_change",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 61,
+      "n_edges": 78,
+      "t_count": 8,
+      "two_qubit": 22,
+      "total_gates": 40,
+      "depth": 30
+    },
+    {
+      "step": 465,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 60,
+      "n_edges": 77,
+      "t_count": 8,
+      "two_qubit": 22,
+      "total_gates": 40,
+      "depth": 30
+    },
+    {
+      "step": 466,
+      "op": "pi_commute",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 60,
+      "n_edges": 77,
+      "t_count": 8,
+      "two_qubit": 22,
+      "total_gates": 39,
+      "depth": 30
+    },
+    {
+      "step": 467,
+      "op": "remove_node",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 59,
+      "n_edges": 76,
+      "t_count": 8,
+      "two_qubit": 22,
+      "total_gates": 39,
+      "depth": 30
+    },
+    {
+      "step": 468,
+      "op": "pi_commute",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 59,
+      "n_edges": 76,
+      "t_count": 8,
+      "two_qubit": 22,
+      "total_gates": 39,
+      "depth": 29
+    },
+    {
+      "step": 469,
+      "op": "unfuse",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 60,
+      "n_edges": 77,
+      "t_count": 8,
+      "two_qubit": 22,
+      "total_gates": 39,
+      "depth": 29
+    },
+    {
+      "step": 470,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 59,
+      "n_edges": 76,
+      "t_count": 8,
+      "two_qubit": 22,
+      "total_gates": 39,
+      "depth": 29
+    },
+    {
+      "step": 471,
+      "op": "unfuse",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 60,
+      "n_edges": 77,
+      "t_count": 8,
+      "two_qubit": 22,
+      "total_gates": 39,
+      "depth": 29
+    },
+    {
+      "step": 472,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 59,
+      "n_edges": 76,
+      "t_count": 8,
+      "two_qubit": 22,
+      "total_gates": 39,
+      "depth": 29
+    },
+    {
+      "step": 473,
+      "op": "unfuse",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 60,
+      "n_edges": 77,
+      "t_count": 8,
+      "two_qubit": 22,
+      "total_gates": 39,
+      "depth": 29
+    },
+    {
+      "step": 474,
+      "op": "fuse_nodes",
+      "D": 0.0,
+      "is_d0": true,
+      "n_verts": 59,
+      "n_edges": 76,
+      "t_count": 8,
+      "two_qubit": 22,
+      "total_gates": 38,
+      "depth": 29
+    }
+  ]
+}

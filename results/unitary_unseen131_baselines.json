@@ -1,0 +1,6491 @@
+{
+  "description": "External unitary baseline results on the 131 unseen large circuits (single-core Intel Xeon Platinum 8378HC, 240 s timeout per circuit), reproducing Table S1 and matched timeout-free subsets.",
+  "hardware": "Intel Xeon Platinum 8378HC (single core, single-threaded)",
+  "timeout_s": 240,
+  "compilers": [
+    "PyZX_FullReduce",
+    "PyZX_Teleport",
+    "QuiZX_BasicOpt",
+    "TKET_FullPeephole"
+  ],
+  "circuits": [
+    {
+      "name": "feynman_hwb8",
+      "qubits": 12,
+      "init": {
+        "qubits": 12,
+        "t_count": 5887,
+        "two_qubit_basic": 7129,
+        "two_qubit_native": 7129,
+        "total_basic": 14856,
+        "total_native": 14856,
+        "depth": 8359
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240675.348
+        },
+        "PyZX_Teleport": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240620.358
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 16239.847,
+          "t_count": 3517,
+          "two_qubit_basic": 9929,
+          "total_basic": 15021,
+          "depth": 10046
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 160452.6377171278,
+          "qubits": 12,
+          "t_count": 5139,
+          "two_qubit_basic": 6716,
+          "two_qubit_native": 6716,
+          "total_basic": 14915,
+          "total_native": 14915,
+          "depth": 9300,
+          "basic_depth": 9300
+        }
+      }
+    },
+    {
+      "name": "feynman_gf2^32_mult",
+      "qubits": 97,
+      "init": {
+        "qubits": 97,
+        "t_count": 7168,
+        "two_qubit_basic": 6268,
+        "two_qubit_native": 6268,
+        "total_basic": 13562,
+        "total_native": 13562,
+        "depth": 1064
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240665.205
+        },
+        "PyZX_Teleport": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240646.683
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 91346.96,
+          "t_count": 4128,
+          "two_qubit_basic": 127234,
+          "total_basic": 132295,
+          "depth": 61864
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 124458.88091623783,
+          "qubits": 97,
+          "t_count": 6144,
+          "two_qubit_basic": 6268,
+          "two_qubit_native": 6268,
+          "total_basic": 12540,
+          "total_native": 12540,
+          "depth": 1094,
+          "basic_depth": 1094
+        }
+      }
+    },
+    {
+      "name": "feynman_mod_adder_1048576",
+      "qubits": 58,
+      "init": {
+        "qubits": 58,
+        "t_count": 16660,
+        "two_qubit_basic": 14390,
+        "two_qubit_native": 14390,
+        "total_basic": 35990,
+        "total_native": 35990,
+        "depth": 20778
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240672.795
+        },
+        "PyZX_Teleport": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240543.719
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 116702.921,
+          "t_count": 6874,
+          "two_qubit_basic": 26188,
+          "total_basic": 36620,
+          "depth": 28188
+        },
+        "TKET_FullPeephole": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240084.1382741928,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "feynman_gf2^64_mult",
+      "qubits": 193,
+      "init": {
+        "qubits": 193,
+        "t_count": 28672,
+        "two_qubit_basic": 24765,
+        "two_qubit_native": 24765,
+        "total_basic": 53691,
+        "total_native": 53691,
+        "depth": 2152
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240661.471
+        },
+        "PyZX_Teleport": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240641.189
+        },
+        "QuiZX_BasicOpt": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 242231.648
+        },
+        "TKET_FullPeephole": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240135.10139286518,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "feynman_hwb10",
+      "qubits": 16,
+      "init": {
+        "qubits": 16,
+        "t_count": 29939,
+        "two_qubit_basic": 35170,
+        "two_qubit_native": 35170,
+        "total_basic": 74534,
+        "total_native": 74534,
+        "depth": 39352
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240668.623
+        },
+        "PyZX_Teleport": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240654.216
+        },
+        "QuiZX_BasicOpt": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 242326.702
+        },
+        "TKET_FullPeephole": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240131.91363587976,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "feynman_gf2^128_mult",
+      "qubits": 385,
+      "init": {
+        "qubits": 385,
+        "t_count": 114688,
+        "two_qubit_basic": 98685,
+        "two_qubit_native": 98685,
+        "total_basic": 213883,
+        "total_native": 213883,
+        "depth": 4326
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240644.285
+        },
+        "PyZX_Teleport": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240632.35
+        },
+        "QuiZX_BasicOpt": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 242365.289
+        },
+        "TKET_FullPeephole": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240163.99102285504,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "qasmbench_ghz_n255",
+      "qubits": 255,
+      "init": {
+        "qubits": 255,
+        "t_count": 0,
+        "two_qubit_basic": 254,
+        "two_qubit_native": 254,
+        "total_basic": 255,
+        "total_native": 255,
+        "depth": 255
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 158890.952,
+          "t_count": 0,
+          "two_qubit_basic": 254,
+          "total_basic": 255,
+          "depth": 255
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 167.615,
+          "t_count": 0,
+          "two_qubit_basic": 254,
+          "total_basic": 255,
+          "depth": 255
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 69.546,
+          "t_count": 0,
+          "two_qubit_basic": 254,
+          "total_basic": 255,
+          "depth": 255
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 4910.374142229557,
+          "qubits": 255,
+          "t_count": 0,
+          "two_qubit_basic": 254,
+          "two_qubit_native": 254,
+          "total_basic": 255,
+          "total_native": 255,
+          "depth": 255,
+          "basic_depth": 255
+        }
+      }
+    },
+    {
+      "name": "qasmbench_cat_n260",
+      "qubits": 260,
+      "init": {
+        "qubits": 260,
+        "t_count": 0,
+        "two_qubit_basic": 259,
+        "two_qubit_native": 259,
+        "total_basic": 260,
+        "total_native": 260,
+        "depth": 260
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 171244.636,
+          "t_count": 0,
+          "two_qubit_basic": 259,
+          "total_basic": 260,
+          "depth": 260
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 153.449,
+          "t_count": 0,
+          "two_qubit_basic": 259,
+          "total_basic": 260,
+          "depth": 260
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 87.166,
+          "t_count": 0,
+          "two_qubit_basic": 259,
+          "total_basic": 260,
+          "depth": 260
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 4997.079208493233,
+          "qubits": 260,
+          "t_count": 0,
+          "two_qubit_basic": 259,
+          "two_qubit_native": 259,
+          "total_basic": 260,
+          "total_native": 260,
+          "depth": 260,
+          "basic_depth": 260
+        }
+      }
+    },
+    {
+      "name": "qasmbench_bv_n280",
+      "qubits": 280,
+      "init": {
+        "qubits": 280,
+        "t_count": 0,
+        "two_qubit_basic": 152,
+        "two_qubit_native": 152,
+        "total_basic": 712,
+        "total_native": 712,
+        "depth": 155
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 3421.547,
+          "t_count": 0,
+          "two_qubit_basic": 152,
+          "total_basic": 306,
+          "depth": 154
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 561.493,
+          "t_count": 0,
+          "two_qubit_basic": 152,
+          "total_basic": 306,
+          "depth": 154
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 45.524,
+          "t_count": 0,
+          "two_qubit_basic": 152,
+          "total_basic": 306,
+          "depth": 154
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 5644.446894526482,
+          "qubits": 280,
+          "t_count": 0,
+          "two_qubit_basic": 152,
+          "two_qubit_native": 152,
+          "total_basic": 762,
+          "total_native": 762,
+          "depth": 156,
+          "basic_depth": 156
+        }
+      }
+    },
+    {
+      "name": "qasmbench_swap_test_n361",
+      "qubits": 361,
+      "init": {
+        "qubits": 361,
+        "t_count": 1620,
+        "two_qubit_basic": 1440,
+        "two_qubit_native": 1440,
+        "total_basic": 3422,
+        "total_native": 3422,
+        "depth": 1446
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240111.224
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 229646.515,
+          "t_count": 1440,
+          "two_qubit_basic": 1440,
+          "total_basic": 3603,
+          "depth": 1449
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 3171.848,
+          "t_count": 1440,
+          "two_qubit_basic": 4026,
+          "total_basic": 6556,
+          "depth": 1693
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 62474.81211647391,
+          "qubits": 361,
+          "t_count": 1440,
+          "two_qubit_basic": 1260,
+          "two_qubit_native": 1260,
+          "total_basic": 3424,
+          "total_native": 3424,
+          "depth": 1447,
+          "basic_depth": 1447
+        }
+      }
+    },
+    {
+      "name": "qasmbench_wstate_n380",
+      "qubits": 380,
+      "init": {
+        "qubits": 380,
+        "t_count": 758,
+        "two_qubit_basic": 758,
+        "two_qubit_native": 758,
+        "total_basic": 3033,
+        "total_native": 3033,
+        "depth": 1520
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240642.221
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 2370.27,
+          "t_count": 758,
+          "two_qubit_basic": 758,
+          "total_basic": 3033,
+          "depth": 1142
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1541.955,
+          "t_count": 758,
+          "two_qubit_basic": 3030,
+          "total_basic": 5687,
+          "depth": 3604
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 16162.581905722618,
+          "qubits": 380,
+          "t_count": 758,
+          "two_qubit_basic": 758,
+          "two_qubit_native": 758,
+          "total_basic": 3033,
+          "total_native": 3033,
+          "depth": 1520,
+          "basic_depth": 1520
+        }
+      }
+    },
+    {
+      "name": "qasmbench_ising_n420",
+      "qubits": 420,
+      "init": {
+        "qubits": 420,
+        "t_count": 1676,
+        "two_qubit_basic": 838,
+        "two_qubit_native": 838,
+        "total_basic": 4614,
+        "total_native": 4614,
+        "depth": 15
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240960.045
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 4601.854,
+          "t_count": 839,
+          "two_qubit_basic": 838,
+          "total_basic": 2097,
+          "depth": 8
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 116266.105,
+          "t_count": 839,
+          "two_qubit_basic": 155374,
+          "total_basic": 156633,
+          "depth": 58604
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 14073.971167206764,
+          "qubits": 420,
+          "t_count": 1048,
+          "two_qubit_basic": 838,
+          "two_qubit_native": 838,
+          "total_basic": 2306,
+          "total_native": 2306,
+          "depth": 9,
+          "basic_depth": 9
+        }
+      }
+    },
+    {
+      "name": "qasmbench_adder_n433",
+      "qubits": 433,
+      "init": {
+        "qubits": 433,
+        "t_count": 2688,
+        "two_qubit_basic": 3120,
+        "two_qubit_native": 3120,
+        "total_basic": 6769,
+        "total_native": 6769,
+        "depth": 2214
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240535.085
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 25021.458,
+          "t_count": 1536,
+          "two_qubit_basic": 2544,
+          "total_basic": 5718,
+          "depth": 1961
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 5181.834,
+          "t_count": 1536,
+          "two_qubit_basic": 4029,
+          "total_basic": 6757,
+          "depth": 2302
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 47394.61210742593,
+          "qubits": 433,
+          "t_count": 2304,
+          "two_qubit_basic": 2928,
+          "two_qubit_native": 2928,
+          "total_basic": 7680,
+          "total_native": 7680,
+          "depth": 2604,
+          "basic_depth": 2604
+        }
+      }
+    },
+    {
+      "name": "qasmbench_qft_n160",
+      "qubits": 160,
+      "init": {
+        "qubits": 160,
+        "t_count": 8550,
+        "two_qubit_basic": 25440,
+        "two_qubit_native": 25440,
+        "total_basic": 63760,
+        "total_native": 63760,
+        "depth": 1269
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240564.861
+        },
+        "PyZX_Teleport": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240473.262
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 9768.688,
+          "t_count": 3168,
+          "two_qubit_basic": 12201,
+          "total_basic": 15855,
+          "depth": 8112
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 147261.19972765446,
+          "qubits": 160,
+          "t_count": 5859,
+          "two_qubit_basic": 5700,
+          "two_qubit_native": 5700,
+          "total_basic": 11878,
+          "total_native": 11878,
+          "depth": 1112,
+          "basic_depth": 1112
+        }
+      }
+    },
+    {
+      "name": "qasmbench_QAOA_3SAT_N1000",
+      "qubits": 1000,
+      "init": {
+        "qubits": 1000,
+        "t_count": 28997,
+        "two_qubit_basic": 23974,
+        "two_qubit_native": 23974,
+        "total_basic": 66137,
+        "total_native": 66137,
+        "depth": 314
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240583.821
+        },
+        "PyZX_Teleport": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240612.89
+        },
+        "QuiZX_BasicOpt": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 242107.894
+        },
+        "TKET_FullPeephole": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240110.62712594867,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "cuccaro_128 (258q)",
+      "qubits": 258,
+      "init": {
+        "qubits": 258,
+        "t_count": 1792,
+        "two_qubit_basic": 2049,
+        "two_qubit_native": 2049,
+        "total_basic": 4353,
+        "total_native": 4353,
+        "depth": 3074
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240601.052
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 11664.206,
+          "t_count": 1024,
+          "two_qubit_basic": 1665,
+          "total_basic": 3773,
+          "depth": 2731
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 2347.892,
+          "t_count": 1024,
+          "two_qubit_basic": 2484,
+          "total_basic": 4163,
+          "depth": 2508
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 26387.843422591686,
+          "qubits": 258,
+          "t_count": 1536,
+          "two_qubit_basic": 1921,
+          "two_qubit_native": 1921,
+          "total_basic": 4992,
+          "total_native": 4992,
+          "depth": 3585,
+          "basic_depth": 3585
+        }
+      }
+    },
+    {
+      "name": "cuccaro_256 (514q)",
+      "qubits": 514,
+      "init": {
+        "qubits": 514,
+        "t_count": 3584,
+        "two_qubit_basic": 4097,
+        "two_qubit_native": 4097,
+        "total_basic": 8705,
+        "total_native": 8705,
+        "depth": 6146
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240423.449
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 41967.986,
+          "t_count": 2048,
+          "two_qubit_basic": 3329,
+          "total_basic": 7553,
+          "depth": 5461
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 11737.766,
+          "t_count": 2048,
+          "two_qubit_basic": 5038,
+          "total_basic": 8431,
+          "depth": 4949
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 67295.06334662437,
+          "qubits": 514,
+          "t_count": 3072,
+          "two_qubit_basic": 3841,
+          "two_qubit_native": 3841,
+          "total_basic": 9984,
+          "total_native": 9984,
+          "depth": 7169,
+          "basic_depth": 7169
+        }
+      }
+    },
+    {
+      "name": "cuccaro_512 (1026q)",
+      "qubits": 1026,
+      "init": {
+        "qubits": 1026,
+        "t_count": 7168,
+        "two_qubit_basic": 8193,
+        "two_qubit_native": 8193,
+        "total_basic": 17409,
+        "total_native": 17409,
+        "depth": 12290
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240409.076
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 175220.148,
+          "t_count": 4096,
+          "two_qubit_basic": 6657,
+          "total_basic": 15155,
+          "depth": 10941
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 69025.141,
+          "t_count": 4096,
+          "two_qubit_basic": 10003,
+          "total_basic": 16990,
+          "depth": 9810
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 237197.10844755173,
+          "qubits": 1026,
+          "t_count": 6144,
+          "two_qubit_basic": 7681,
+          "two_qubit_native": 7681,
+          "total_basic": 19968,
+          "total_native": 19968,
+          "depth": 14337,
+          "basic_depth": 14337
+        }
+      }
+    },
+    {
+      "name": "cuccaro_1000 (2002q)",
+      "qubits": 2002,
+      "init": {
+        "qubits": 2002,
+        "t_count": 14000,
+        "two_qubit_basic": 16001,
+        "two_qubit_native": 16001,
+        "total_basic": 34001,
+        "total_native": 34001,
+        "depth": 24002
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240706.163
+        },
+        "PyZX_Teleport": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240482.831
+        },
+        "QuiZX_BasicOpt": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 245544.693
+        },
+        "TKET_FullPeephole": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240121.919747442,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "tof_128 (255q)",
+      "qubits": 255,
+      "init": {
+        "qubits": 255,
+        "t_count": 1771,
+        "two_qubit_basic": 1518,
+        "two_qubit_native": 1518,
+        "total_basic": 3795,
+        "total_native": 3795,
+        "depth": 2531
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240639.613
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 7781.746,
+          "t_count": 1015,
+          "two_qubit_basic": 1266,
+          "total_basic": 3165,
+          "depth": 2219
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 2830.656,
+          "t_count": 1015,
+          "two_qubit_basic": 2116,
+          "total_basic": 3921,
+          "depth": 2383
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 19427.1141551435,
+          "qubits": 255,
+          "t_count": 1519,
+          "two_qubit_basic": 1518,
+          "two_qubit_native": 1518,
+          "total_basic": 3669,
+          "total_native": 3669,
+          "depth": 2657,
+          "basic_depth": 2657
+        }
+      }
+    },
+    {
+      "name": "tof_256 (511q)",
+      "qubits": 511,
+      "init": {
+        "qubits": 511,
+        "t_count": 3563,
+        "two_qubit_basic": 3054,
+        "two_qubit_native": 3054,
+        "total_basic": 7635,
+        "total_native": 7635,
+        "depth": 5091
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 241013.02
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 25545.123,
+          "t_count": 2039,
+          "two_qubit_basic": 2546,
+          "total_basic": 6365,
+          "depth": 4581
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 13233.077,
+          "t_count": 2039,
+          "two_qubit_basic": 4237,
+          "total_basic": 7857,
+          "depth": 4831
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 51225.21483525634,
+          "qubits": 511,
+          "t_count": 3055,
+          "two_qubit_basic": 3054,
+          "two_qubit_native": 3054,
+          "total_basic": 7381,
+          "total_native": 7381,
+          "depth": 5345,
+          "basic_depth": 5345
+        }
+      }
+    },
+    {
+      "name": "tof_512 (1023q)",
+      "qubits": 1023,
+      "init": {
+        "qubits": 1023,
+        "t_count": 7147,
+        "two_qubit_basic": 6126,
+        "two_qubit_native": 6126,
+        "total_basic": 15315,
+        "total_native": 15315,
+        "depth": 10211
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240804.68
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 111034.532,
+          "t_count": 4087,
+          "two_qubit_basic": 5106,
+          "total_basic": 12765,
+          "depth": 9036
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 81647.349,
+          "t_count": 4087,
+          "two_qubit_basic": 8509,
+          "total_basic": 15773,
+          "depth": 9695
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 168795.55642977357,
+          "qubits": 1023,
+          "t_count": 6127,
+          "two_qubit_basic": 6126,
+          "two_qubit_native": 6126,
+          "total_basic": 14805,
+          "total_native": 14805,
+          "depth": 10721,
+          "basic_depth": 10721
+        }
+      }
+    },
+    {
+      "name": "tof_1000 (1999q)",
+      "qubits": 1999,
+      "init": {
+        "qubits": 1999,
+        "t_count": 13979,
+        "two_qubit_basic": 11982,
+        "two_qubit_native": 11982,
+        "total_basic": 29955,
+        "total_native": 29955,
+        "depth": 19971
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240725.572
+        },
+        "PyZX_Teleport": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240658.057
+        },
+        "QuiZX_BasicOpt": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 247124.715
+        },
+        "TKET_FullPeephole": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240127.74673476815,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "trotter_250q_s2",
+      "qubits": 250,
+      "init": {
+        "qubits": 250,
+        "t_count": 1492,
+        "two_qubit_basic": 3976,
+        "two_qubit_native": 3976,
+        "total_basic": 8452,
+        "total_native": 8452,
+        "depth": 2039
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240693.338
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 40577.531,
+          "t_count": 1492,
+          "two_qubit_basic": 3345,
+          "total_basic": 6823,
+          "depth": 1468
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 115312.626,
+          "t_count": 1492,
+          "two_qubit_basic": 42894,
+          "total_basic": 46627,
+          "depth": 26569
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 65215.08851274848,
+          "qubits": 250,
+          "t_count": 1492,
+          "two_qubit_basic": 2977,
+          "two_qubit_native": 2977,
+          "total_basic": 6472,
+          "total_native": 6472,
+          "depth": 1531,
+          "basic_depth": 1531
+        }
+      }
+    },
+    {
+      "name": "trotter_500q_s2",
+      "qubits": 500,
+      "init": {
+        "qubits": 500,
+        "t_count": 2992,
+        "two_qubit_basic": 7976,
+        "two_qubit_native": 7976,
+        "total_basic": 16952,
+        "total_native": 16952,
+        "depth": 4039
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240526.958
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 206673.287,
+          "t_count": 2992,
+          "two_qubit_basic": 6723,
+          "total_basic": 13701,
+          "depth": 2907
+        },
+        "QuiZX_BasicOpt": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 246010.961
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 169811.66379153728,
+          "qubits": 500,
+          "t_count": 2992,
+          "two_qubit_basic": 5977,
+          "two_qubit_native": 5977,
+          "total_basic": 12972,
+          "total_native": 12972,
+          "depth": 3031,
+          "basic_depth": 3031
+        }
+      }
+    },
+    {
+      "name": "trotter_1000q_s2",
+      "qubits": 1000,
+      "init": {
+        "qubits": 1000,
+        "t_count": 5992,
+        "two_qubit_basic": 15976,
+        "two_qubit_native": 15976,
+        "total_basic": 33952,
+        "total_native": 33952,
+        "depth": 8039
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240531.0
+        },
+        "PyZX_Teleport": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240513.149
+        },
+        "QuiZX_BasicOpt": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 245756.147
+        },
+        "TKET_FullPeephole": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240101.6315817833,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "trotter_2000q_s2",
+      "qubits": 2000,
+      "init": {
+        "qubits": 2000,
+        "t_count": 11992,
+        "two_qubit_basic": 31976,
+        "two_qubit_native": 31976,
+        "total_basic": 67952,
+        "total_native": 67952,
+        "depth": 16039
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240476.792
+        },
+        "PyZX_Teleport": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240591.703
+        },
+        "QuiZX_BasicOpt": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 245629.718
+        },
+        "TKET_FullPeephole": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240054.2674958706,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "aqft_256",
+      "qubits": 256,
+      "init": {
+        "qubits": 256,
+        "t_count": 5292,
+        "two_qubit_basic": 3912,
+        "two_qubit_native": 3912,
+        "total_basic": 9460,
+        "total_native": 9460,
+        "depth": 2041
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240566.955
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 170771.908,
+          "t_count": 1776,
+          "two_qubit_basic": 3912,
+          "total_basic": 6442,
+          "depth": 1830
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 7488.198,
+          "t_count": 1776,
+          "two_qubit_basic": 6178,
+          "total_basic": 8582,
+          "depth": 4361
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 68457.3343321681,
+          "qubits": 256,
+          "t_count": 3534,
+          "two_qubit_basic": 3910,
+          "two_qubit_native": 3910,
+          "total_basic": 8226,
+          "total_native": 8226,
+          "depth": 2036,
+          "basic_depth": 2036
+        }
+      }
+    },
+    {
+      "name": "aqft_512",
+      "qubits": 512,
+      "init": {
+        "qubits": 512,
+        "t_count": 12180,
+        "two_qubit_basic": 8888,
+        "two_qubit_native": 8888,
+        "total_basic": 21580,
+        "total_native": 21580,
+        "depth": 4089
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240733.997
+        },
+        "PyZX_Teleport": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240486.678
+        },
+        "QuiZX_BasicOpt": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 245467.268
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 217525.34179762006,
+          "qubits": 512,
+          "t_count": 8630,
+          "two_qubit_basic": 8888,
+          "two_qubit_native": 8888,
+          "total_basic": 18032,
+          "total_native": 18032,
+          "depth": 3580,
+          "basic_depth": 3580
+        }
+      }
+    },
+    {
+      "name": "aqft_1024",
+      "qubits": 1024,
+      "init": {
+        "qubits": 1024,
+        "t_count": 27513,
+        "two_qubit_basic": 19878,
+        "two_qubit_native": 19878,
+        "total_basic": 48415,
+        "total_native": 48415,
+        "depth": 8185
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240724.334
+        },
+        "PyZX_Teleport": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240925.758
+        },
+        "QuiZX_BasicOpt": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 246904.132
+        },
+        "TKET_FullPeephole": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240132.32668489218,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "aqft_2048",
+      "qubits": 2048,
+      "init": {
+        "qubits": 2048,
+        "t_count": 61275,
+        "two_qubit_basic": 43922,
+        "two_qubit_native": 43922,
+        "total_basic": 107245,
+        "total_native": 107245,
+        "depth": 16377
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240707.849
+        },
+        "PyZX_Teleport": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 241002.65
+        },
+        "QuiZX_BasicOpt": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 246681.62
+        },
+        "TKET_FullPeephole": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240150.46644955873,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "qaoa_256q_p2",
+      "qubits": 256,
+      "init": {
+        "qubits": 256,
+        "t_count": 1280,
+        "two_qubit_basic": 1536,
+        "two_qubit_native": 1536,
+        "total_basic": 3072,
+        "total_native": 3072,
+        "depth": 1545
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240113.417
+        },
+        "PyZX_Teleport": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240115.82
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 64251.822,
+          "t_count": 1280,
+          "two_qubit_basic": 99442,
+          "total_basic": 101998,
+          "depth": 35415
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 28398.59563857317,
+          "qubits": 256,
+          "t_count": 1280,
+          "two_qubit_basic": 1536,
+          "two_qubit_native": 1536,
+          "total_basic": 3072,
+          "total_native": 3072,
+          "depth": 1547,
+          "basic_depth": 1547
+        }
+      }
+    },
+    {
+      "name": "qaoa_512q_p2",
+      "qubits": 512,
+      "init": {
+        "qubits": 512,
+        "t_count": 2560,
+        "two_qubit_basic": 3072,
+        "two_qubit_native": 3072,
+        "total_basic": 6144,
+        "total_native": 6144,
+        "depth": 3081
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240733.647
+        },
+        "PyZX_Teleport": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240801.624
+        },
+        "QuiZX_BasicOpt": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 242808.418
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 69001.95571407676,
+          "qubits": 512,
+          "t_count": 2560,
+          "two_qubit_basic": 3072,
+          "two_qubit_native": 3072,
+          "total_basic": 6144,
+          "total_native": 6144,
+          "depth": 3083,
+          "basic_depth": 3083
+        }
+      }
+    },
+    {
+      "name": "qaoa_1000q_p2",
+      "qubits": 1000,
+      "init": {
+        "qubits": 1000,
+        "t_count": 5000,
+        "two_qubit_basic": 6000,
+        "two_qubit_native": 6000,
+        "total_basic": 12000,
+        "total_native": 12000,
+        "depth": 6009
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240645.528
+        },
+        "PyZX_Teleport": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240627.121
+        },
+        "QuiZX_BasicOpt": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 242293.969
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 175236.43573746085,
+          "qubits": 1000,
+          "t_count": 5000,
+          "two_qubit_basic": 6000,
+          "two_qubit_native": 6000,
+          "total_basic": 12000,
+          "total_native": 12000,
+          "depth": 6011,
+          "basic_depth": 6011
+        }
+      }
+    },
+    {
+      "name": "qaoa_2000q_p2",
+      "qubits": 2000,
+      "init": {
+        "qubits": 2000,
+        "t_count": 10000,
+        "two_qubit_basic": 12000,
+        "two_qubit_native": 12000,
+        "total_basic": 24000,
+        "total_native": 24000,
+        "depth": 12009
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240622.425
+        },
+        "PyZX_Teleport": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240647.266
+        },
+        "QuiZX_BasicOpt": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 243203.291
+        },
+        "TKET_FullPeephole": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240107.76415094733,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "bv_512",
+      "qubits": 512,
+      "init": {
+        "qubits": 512,
+        "t_count": 0,
+        "two_qubit_basic": 766,
+        "two_qubit_native": 766,
+        "total_basic": 1790,
+        "total_native": 1790,
+        "depth": 769
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 18404.459,
+          "t_count": 0,
+          "two_qubit_basic": 256,
+          "total_basic": 514,
+          "depth": 258
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 2393.578,
+          "t_count": 0,
+          "two_qubit_basic": 256,
+          "total_basic": 514,
+          "depth": 258
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 132.986,
+          "t_count": 0,
+          "two_qubit_basic": 256,
+          "total_basic": 514,
+          "depth": 258
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 10253.135312348604,
+          "qubits": 512,
+          "t_count": 0,
+          "two_qubit_basic": 256,
+          "two_qubit_native": 256,
+          "total_basic": 1282,
+          "total_native": 1282,
+          "depth": 260,
+          "basic_depth": 260
+        }
+      }
+    },
+    {
+      "name": "bv_1024",
+      "qubits": 1024,
+      "init": {
+        "qubits": 1024,
+        "t_count": 0,
+        "two_qubit_basic": 1534,
+        "two_qubit_native": 1534,
+        "total_basic": 3582,
+        "total_native": 3582,
+        "depth": 1537
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 130750.328,
+          "t_count": 0,
+          "two_qubit_basic": 512,
+          "total_basic": 1026,
+          "depth": 514
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 8143.186,
+          "t_count": 0,
+          "two_qubit_basic": 512,
+          "total_basic": 1026,
+          "depth": 514
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 576.809,
+          "t_count": 0,
+          "two_qubit_basic": 512,
+          "total_basic": 1026,
+          "depth": 514
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 33856.79446533322,
+          "qubits": 1024,
+          "t_count": 0,
+          "two_qubit_basic": 512,
+          "two_qubit_native": 512,
+          "total_basic": 2562,
+          "total_native": 2562,
+          "depth": 516,
+          "basic_depth": 516
+        }
+      }
+    },
+    {
+      "name": "graphstate_1000",
+      "qubits": 1000,
+      "init": {
+        "qubits": 1000,
+        "t_count": 0,
+        "two_qubit_basic": 1250,
+        "two_qubit_native": 1250,
+        "total_basic": 4750,
+        "total_native": 4750,
+        "depth": 2004
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 82184.94,
+          "t_count": 0,
+          "two_qubit_basic": 1250,
+          "total_basic": 2250,
+          "depth": 7
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 7284.968,
+          "t_count": 0,
+          "two_qubit_basic": 1250,
+          "total_basic": 2250,
+          "depth": 7
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 700.789,
+          "t_count": 0,
+          "two_qubit_basic": 1250,
+          "total_basic": 2250,
+          "depth": 10
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 46231.552470475435,
+          "qubits": 1000,
+          "t_count": 0,
+          "two_qubit_basic": 1250,
+          "two_qubit_native": 1250,
+          "total_basic": 3504,
+          "total_native": 3504,
+          "depth": 2254,
+          "basic_depth": 2254
+        }
+      }
+    },
+    {
+      "name": "ghz_2000",
+      "qubits": 2000,
+      "init": {
+        "qubits": 2000,
+        "t_count": 0,
+        "two_qubit_basic": 1999,
+        "two_qubit_native": 1999,
+        "total_basic": 5998,
+        "total_native": 5998,
+        "depth": 3999
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240753.772
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 16630.772,
+          "t_count": 0,
+          "two_qubit_basic": 1999,
+          "total_basic": 2000,
+          "depth": 2000
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 5627.148,
+          "t_count": 0,
+          "two_qubit_basic": 1999,
+          "total_basic": 2000,
+          "depth": 2000
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 56626.77541747689,
+          "qubits": 2000,
+          "t_count": 0,
+          "two_qubit_basic": 1999,
+          "two_qubit_native": 1999,
+          "total_basic": 2000,
+          "total_native": 2000,
+          "depth": 2000,
+          "basic_depth": 2000
+        }
+      }
+    },
+    {
+      "name": "csum_mux_9_corrected",
+      "qubits": 30,
+      "init": {
+        "qubits": 30,
+        "t_count": 196,
+        "two_qubit_basic": 168,
+        "two_qubit_native": 168,
+        "total_basic": 448,
+        "total_native": 448,
+        "depth": 60
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 665.066,
+          "t_count": 84,
+          "two_qubit_basic": 343,
+          "total_basic": 478,
+          "depth": 137
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 664.014,
+          "t_count": 84,
+          "two_qubit_basic": 168,
+          "total_basic": 308,
+          "depth": 53
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 38.837,
+          "t_count": 84,
+          "two_qubit_basic": 320,
+          "total_basic": 453,
+          "depth": 123
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 2067.886658012867,
+          "qubits": 30,
+          "t_count": 182,
+          "two_qubit_basic": 168,
+          "two_qubit_native": 168,
+          "total_basic": 431,
+          "total_native": 431,
+          "depth": 74,
+          "basic_depth": 74
+        }
+      }
+    },
+    {
+      "name": "qcla_adder_10",
+      "qubits": 36,
+      "init": {
+        "qubits": 36,
+        "t_count": 238,
+        "two_qubit_basic": 233,
+        "two_qubit_native": 233,
+        "total_basic": 521,
+        "total_native": 521,
+        "depth": 78
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1566.72,
+          "t_count": 162,
+          "two_qubit_basic": 389,
+          "total_basic": 608,
+          "depth": 156
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 811.428,
+          "t_count": 162,
+          "two_qubit_basic": 199,
+          "total_basic": 433,
+          "depth": 82
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 72.237,
+          "t_count": 162,
+          "two_qubit_basic": 345,
+          "total_basic": 566,
+          "depth": 195
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 2989.3304966390133,
+          "qubits": 36,
+          "t_count": 212,
+          "two_qubit_basic": 213,
+          "two_qubit_native": 213,
+          "total_basic": 489,
+          "total_native": 489,
+          "depth": 79,
+          "basic_depth": 79
+        }
+      }
+    },
+    {
+      "name": "gf2^10_mult",
+      "qubits": 30,
+      "init": {
+        "qubits": 30,
+        "t_count": 700,
+        "two_qubit_basic": 609,
+        "two_qubit_native": 609,
+        "total_basic": 1509,
+        "total_native": 1509,
+        "depth": 341
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 12516.593,
+          "t_count": 410,
+          "two_qubit_basic": 2347,
+          "total_basic": 2856,
+          "depth": 931
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 11870.841,
+          "t_count": 410,
+          "two_qubit_basic": 609,
+          "total_basic": 1144,
+          "depth": 353
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 536.883,
+          "t_count": 410,
+          "two_qubit_basic": 4180,
+          "total_basic": 4720,
+          "depth": 2032
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 8048.371031880379,
+          "qubits": 30,
+          "t_count": 600,
+          "two_qubit_basic": 609,
+          "two_qubit_native": 609,
+          "total_basic": 1262,
+          "total_native": 1262,
+          "depth": 315,
+          "basic_depth": 315
+        }
+      }
+    },
+    {
+      "name": "gf2^16_mult",
+      "qubits": 48,
+      "init": {
+        "qubits": 48,
+        "t_count": 1792,
+        "two_qubit_basic": 1581,
+        "two_qubit_native": 1581,
+        "total_basic": 3885,
+        "total_native": 3885,
+        "depth": 578
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 98011.359,
+          "t_count": 1040,
+          "two_qubit_basic": 7452,
+          "total_basic": 8707,
+          "depth": 2562
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 88944.874,
+          "t_count": 1040,
+          "two_qubit_basic": 1581,
+          "total_basic": 2901,
+          "depth": 558
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 4180.426,
+          "t_count": 1040,
+          "two_qubit_basic": 17349,
+          "total_basic": 18687,
+          "depth": 7861
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 21068.375375121832,
+          "qubits": 48,
+          "t_count": 1536,
+          "two_qubit_basic": 1581,
+          "two_qubit_native": 1581,
+          "total_basic": 3183,
+          "total_native": 3183,
+          "depth": 534,
+          "basic_depth": 534
+        }
+      }
+    },
+    {
+      "name": "QFT32",
+      "qubits": 32,
+      "init": {
+        "qubits": 32,
+        "t_count": 918,
+        "two_qubit_basic": 612,
+        "two_qubit_native": 612,
+        "total_basic": 1562,
+        "total_native": 1562,
+        "depth": 246
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 16638.333,
+          "t_count": 368,
+          "two_qubit_basic": 1359,
+          "total_basic": 1792,
+          "depth": 921
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 4376.717,
+          "t_count": 368,
+          "two_qubit_basic": 612,
+          "total_basic": 1012,
+          "depth": 373
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 316.74,
+          "t_count": 368,
+          "two_qubit_basic": 1266,
+          "total_basic": 1699,
+          "depth": 802
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 9323.148231953382,
+          "qubits": 32,
+          "t_count": 643,
+          "two_qubit_basic": 612,
+          "two_qubit_native": 612,
+          "total_basic": 1318,
+          "total_native": 1318,
+          "depth": 216,
+          "basic_depth": 216
+        }
+      }
+    },
+    {
+      "name": "Adder16",
+      "qubits": 47,
+      "init": {
+        "qubits": 47,
+        "t_count": 602,
+        "two_qubit_basic": 547,
+        "two_qubit_native": 547,
+        "total_basic": 1437,
+        "total_native": 1437,
+        "depth": 752
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 7165.74,
+          "t_count": 120,
+          "two_qubit_basic": 333,
+          "total_basic": 569,
+          "depth": 285
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 2109.516,
+          "t_count": 120,
+          "two_qubit_basic": 443,
+          "total_basic": 817,
+          "depth": 642
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 476.407,
+          "t_count": 120,
+          "two_qubit_basic": 1938,
+          "total_basic": 2338,
+          "depth": 1166
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 6414.744507521391,
+          "qubits": 47,
+          "t_count": 516,
+          "two_qubit_basic": 547,
+          "two_qubit_native": 547,
+          "total_basic": 1169,
+          "total_native": 1169,
+          "depth": 768,
+          "basic_depth": 768
+        }
+      }
+    },
+    {
+      "name": "Adder32",
+      "qubits": 95,
+      "init": {
+        "qubits": 95,
+        "t_count": 1274,
+        "two_qubit_basic": 1155,
+        "two_qubit_native": 1155,
+        "total_basic": 3037,
+        "total_native": 3037,
+        "depth": 1584
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 65710.594,
+          "t_count": 248,
+          "two_qubit_basic": 878,
+          "total_basic": 1403,
+          "depth": 585
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 7434.877,
+          "t_count": 248,
+          "two_qubit_basic": 933,
+          "total_basic": 1719,
+          "depth": 1325
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 3471.311,
+          "t_count": 248,
+          "two_qubit_basic": 8009,
+          "total_basic": 8844,
+          "depth": 5239
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 14420.486509799957,
+          "qubits": 95,
+          "t_count": 1092,
+          "two_qubit_basic": 1155,
+          "two_qubit_native": 1155,
+          "total_basic": 2465,
+          "total_native": 2465,
+          "depth": 1616,
+          "basic_depth": 1616
+        }
+      }
+    },
+    {
+      "name": "Adder64",
+      "qubits": 191,
+      "init": {
+        "qubits": 191,
+        "t_count": 2618,
+        "two_qubit_basic": 2371,
+        "two_qubit_native": 2371,
+        "total_basic": 6237,
+        "total_native": 6237,
+        "depth": 3248
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240668.441
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 22472.909,
+          "t_count": 504,
+          "two_qubit_basic": 1905,
+          "total_basic": 3500,
+          "depth": 2707
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 26513.041,
+          "t_count": 504,
+          "two_qubit_basic": 29904,
+          "total_basic": 31576,
+          "depth": 18279
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 33121.79582193494,
+          "qubits": 191,
+          "t_count": 2244,
+          "two_qubit_basic": 2371,
+          "two_qubit_native": 2371,
+          "total_basic": 5057,
+          "total_native": 5057,
+          "depth": 3312,
+          "basic_depth": 3312
+        }
+      }
+    },
+    {
+      "name": "QFTAdd16",
+      "qubits": 32,
+      "init": {
+        "qubits": 32,
+        "t_count": 1026,
+        "two_qubit_basic": 716,
+        "two_qubit_native": 716,
+        "total_basic": 1822,
+        "total_native": 1822,
+        "depth": 291
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 12394.229,
+          "t_count": 402,
+          "two_qubit_basic": 1208,
+          "total_basic": 1678,
+          "depth": 819
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 2902.282,
+          "t_count": 402,
+          "two_qubit_basic": 716,
+          "total_basic": 1184,
+          "depth": 351
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 252.826,
+          "t_count": 402,
+          "two_qubit_basic": 1021,
+          "total_basic": 1464,
+          "depth": 764
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 10974.616188555956,
+          "qubits": 32,
+          "t_count": 729,
+          "two_qubit_basic": 700,
+          "two_qubit_native": 700,
+          "total_basic": 1528,
+          "total_native": 1528,
+          "depth": 261,
+          "basic_depth": 261
+        }
+      }
+    },
+    {
+      "name": "QFTAdd32",
+      "qubits": 64,
+      "init": {
+        "qubits": 64,
+        "t_count": 2754,
+        "two_qubit_basic": 1900,
+        "two_qubit_native": 1900,
+        "total_basic": 4814,
+        "total_native": 4814,
+        "depth": 547
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 159477.917,
+          "t_count": 1042,
+          "two_qubit_basic": 4866,
+          "total_basic": 6203,
+          "depth": 3265
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 18337.409,
+          "t_count": 1042,
+          "two_qubit_basic": 1900,
+          "total_basic": 3080,
+          "depth": 806
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1432.501,
+          "t_count": 1042,
+          "two_qubit_basic": 3386,
+          "total_basic": 4538,
+          "depth": 2226
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 32182.435046881437,
+          "qubits": 64,
+          "t_count": 1929,
+          "two_qubit_basic": 1868,
+          "two_qubit_native": 1868,
+          "total_basic": 3976,
+          "total_native": 3976,
+          "depth": 485,
+          "basic_depth": 485
+        }
+      }
+    },
+    {
+      "name": "qft_32",
+      "qubits": 32,
+      "init": {
+        "qubits": 32,
+        "t_count": 1488,
+        "two_qubit_basic": 1040,
+        "two_qubit_native": 1040,
+        "total_basic": 2560,
+        "total_native": 2560,
+        "depth": 249
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 23349.475,
+          "t_count": 554,
+          "two_qubit_basic": 1738,
+          "total_basic": 2354,
+          "depth": 1095
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 7795.76,
+          "t_count": 554,
+          "two_qubit_basic": 1040,
+          "total_basic": 1638,
+          "depth": 222
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 598.866,
+          "t_count": 554,
+          "two_qubit_basic": 2161,
+          "total_basic": 2774,
+          "depth": 1641
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 15734.688360244036,
+          "qubits": 32,
+          "t_count": 1021,
+          "two_qubit_basic": 1040,
+          "two_qubit_native": 1040,
+          "total_basic": 2096,
+          "total_native": 2096,
+          "depth": 221,
+          "basic_depth": 221
+        }
+      }
+    },
+    {
+      "name": "qaoa_48q_p2",
+      "qubits": 48,
+      "init": {
+        "qubits": 48,
+        "t_count": 240,
+        "two_qubit_basic": 288,
+        "two_qubit_native": 288,
+        "total_basic": 576,
+        "total_native": 576,
+        "depth": 297
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 2932.458,
+          "t_count": 240,
+          "two_qubit_basic": 2378,
+          "total_basic": 2858,
+          "depth": 1083
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1080.835,
+          "t_count": 240,
+          "two_qubit_basic": 288,
+          "total_basic": 768,
+          "depth": 393
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 701.02,
+          "t_count": 240,
+          "two_qubit_basic": 3660,
+          "total_basic": 4136,
+          "depth": 1546
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 4762.902837246656,
+          "qubits": 48,
+          "t_count": 240,
+          "two_qubit_basic": 288,
+          "two_qubit_native": 288,
+          "total_basic": 576,
+          "total_native": 576,
+          "depth": 299,
+          "basic_depth": 299
+        }
+      }
+    },
+    {
+      "name": "qaoa_80q_p2",
+      "qubits": 80,
+      "init": {
+        "qubits": 80,
+        "t_count": 400,
+        "two_qubit_basic": 480,
+        "two_qubit_native": 480,
+        "total_basic": 960,
+        "total_native": 960,
+        "depth": 489
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 12487.502,
+          "t_count": 400,
+          "two_qubit_basic": 6547,
+          "total_basic": 7353,
+          "depth": 2659
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 3944.232,
+          "t_count": 400,
+          "two_qubit_basic": 480,
+          "total_basic": 1280,
+          "depth": 649
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 2411.469,
+          "t_count": 400,
+          "two_qubit_basic": 9946,
+          "total_basic": 10742,
+          "depth": 3843
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 8005.7627856731415,
+          "qubits": 80,
+          "t_count": 400,
+          "two_qubit_basic": 480,
+          "two_qubit_native": 480,
+          "total_basic": 960,
+          "total_native": 960,
+          "depth": 491,
+          "basic_depth": 491
+        }
+      }
+    },
+    {
+      "name": "qaoa_100q_p2",
+      "qubits": 100,
+      "init": {
+        "qubits": 100,
+        "t_count": 500,
+        "two_qubit_basic": 600,
+        "two_qubit_native": 600,
+        "total_basic": 1200,
+        "total_native": 1200,
+        "depth": 609
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 27065.363,
+          "t_count": 500,
+          "two_qubit_basic": 9976,
+          "total_basic": 10990,
+          "depth": 3858
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 8254.186,
+          "t_count": 500,
+          "two_qubit_basic": 600,
+          "total_basic": 1600,
+          "depth": 809
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 4337.789,
+          "t_count": 500,
+          "two_qubit_basic": 15436,
+          "total_basic": 16432,
+          "depth": 5833
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 10106.428235769272,
+          "qubits": 100,
+          "t_count": 500,
+          "two_qubit_basic": 600,
+          "two_qubit_native": 600,
+          "total_basic": 1200,
+          "total_native": 1200,
+          "depth": 611,
+          "basic_depth": 611
+        }
+      }
+    },
+    {
+      "name": "trotter_48q_s2",
+      "qubits": 48,
+      "init": {
+        "qubits": 48,
+        "t_count": 280,
+        "two_qubit_basic": 744,
+        "two_qubit_native": 744,
+        "total_basic": 1584,
+        "total_native": 1584,
+        "depth": 423
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 14897.212,
+          "t_count": 280,
+          "two_qubit_basic": 1292,
+          "total_basic": 1989,
+          "depth": 756
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 2520.643,
+          "t_count": 280,
+          "two_qubit_basic": 621,
+          "total_basic": 1271,
+          "depth": 308
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 729.802,
+          "t_count": 280,
+          "two_qubit_basic": 2320,
+          "total_basic": 2987,
+          "depth": 1779
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 9941.139981150627,
+          "qubits": 48,
+          "t_count": 280,
+          "two_qubit_basic": 553,
+          "two_qubit_native": 553,
+          "total_basic": 1220,
+          "total_native": 1220,
+          "depth": 319,
+          "basic_depth": 319
+        }
+      }
+    },
+    {
+      "name": "trotter_80q_s2",
+      "qubits": 80,
+      "init": {
+        "qubits": 80,
+        "t_count": 472,
+        "two_qubit_basic": 1256,
+        "two_qubit_native": 1256,
+        "total_basic": 2672,
+        "total_native": 2672,
+        "depth": 679
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 50898.094,
+          "t_count": 472,
+          "two_qubit_basic": 2270,
+          "total_basic": 3435,
+          "depth": 1209
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 3725.592,
+          "t_count": 472,
+          "two_qubit_basic": 1053,
+          "total_basic": 2151,
+          "depth": 492
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1284.932,
+          "t_count": 472,
+          "two_qubit_basic": 2872,
+          "total_basic": 4009,
+          "depth": 1948
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 17086.936999112368,
+          "qubits": 80,
+          "t_count": 472,
+          "two_qubit_basic": 937,
+          "two_qubit_native": 937,
+          "total_basic": 2052,
+          "total_native": 2052,
+          "depth": 511,
+          "basic_depth": 511
+        }
+      }
+    },
+    {
+      "name": "trotter_100q_s2",
+      "qubits": 100,
+      "init": {
+        "qubits": 100,
+        "t_count": 592,
+        "two_qubit_basic": 1576,
+        "two_qubit_native": 1576,
+        "total_basic": 3352,
+        "total_native": 3352,
+        "depth": 839
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 102065.809,
+          "t_count": 592,
+          "two_qubit_basic": 2922,
+          "total_basic": 4416,
+          "depth": 1472
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 8077.374,
+          "t_count": 592,
+          "two_qubit_basic": 1323,
+          "total_basic": 2701,
+          "depth": 607
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 5177.316,
+          "t_count": 592,
+          "two_qubit_basic": 6823,
+          "total_basic": 8318,
+          "depth": 4175
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 21653.264213353395,
+          "qubits": 100,
+          "t_count": 592,
+          "two_qubit_basic": 1177,
+          "two_qubit_native": 1177,
+          "total_basic": 2572,
+          "total_native": 2572,
+          "depth": 631,
+          "basic_depth": 631
+        }
+      }
+    },
+    {
+      "name": "cuccaro_adder_16 (34q)",
+      "qubits": 34,
+      "init": {
+        "qubits": 34,
+        "t_count": 224,
+        "two_qubit_basic": 257,
+        "two_qubit_native": 257,
+        "total_basic": 545,
+        "total_native": 545,
+        "depth": 386
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1718.476,
+          "t_count": 128,
+          "two_qubit_basic": 329,
+          "total_basic": 565,
+          "depth": 305
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 574.755,
+          "t_count": 128,
+          "two_qubit_basic": 209,
+          "total_basic": 471,
+          "depth": 343
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 64.091,
+          "t_count": 128,
+          "two_qubit_basic": 309,
+          "total_basic": 534,
+          "depth": 305
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 2441.808070987463,
+          "qubits": 34,
+          "t_count": 192,
+          "two_qubit_basic": 241,
+          "two_qubit_native": 241,
+          "total_basic": 624,
+          "total_native": 624,
+          "depth": 449,
+          "basic_depth": 449
+        }
+      }
+    },
+    {
+      "name": "cuccaro_adder_32 (66q)",
+      "qubits": 66,
+      "init": {
+        "qubits": 66,
+        "t_count": 448,
+        "two_qubit_basic": 513,
+        "two_qubit_native": 513,
+        "total_basic": 1089,
+        "total_native": 1089,
+        "depth": 770
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 17857.495,
+          "t_count": 256,
+          "two_qubit_basic": 643,
+          "total_basic": 1113,
+          "depth": 590
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1264.646,
+          "t_count": 256,
+          "two_qubit_basic": 417,
+          "total_basic": 943,
+          "depth": 689
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 210.425,
+          "t_count": 256,
+          "two_qubit_basic": 637,
+          "total_basic": 1080,
+          "depth": 611
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 5084.6245512366295,
+          "qubits": 66,
+          "t_count": 384,
+          "two_qubit_basic": 481,
+          "two_qubit_native": 481,
+          "total_basic": 1248,
+          "total_native": 1248,
+          "depth": 897,
+          "basic_depth": 897
+        }
+      }
+    },
+    {
+      "name": "cuccaro_adder_50 (102q)",
+      "qubits": 102,
+      "init": {
+        "qubits": 102,
+        "t_count": 700,
+        "two_qubit_basic": 801,
+        "two_qubit_native": 801,
+        "total_basic": 1701,
+        "total_native": 1701,
+        "depth": 1202
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 93649.06,
+          "t_count": 400,
+          "two_qubit_basic": 1125,
+          "total_basic": 1858,
+          "depth": 967
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 2294.247,
+          "t_count": 400,
+          "two_qubit_basic": 651,
+          "total_basic": 1471,
+          "depth": 1073
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 482.589,
+          "t_count": 400,
+          "two_qubit_basic": 971,
+          "total_basic": 1652,
+          "depth": 971
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 8187.727879732847,
+          "qubits": 102,
+          "t_count": 600,
+          "two_qubit_basic": 751,
+          "two_qubit_native": 751,
+          "total_basic": 1950,
+          "total_native": 1950,
+          "depth": 1401,
+          "basic_depth": 1401
+        }
+      }
+    },
+    {
+      "name": "tof_20 (39q)",
+      "qubits": 39,
+      "init": {
+        "qubits": 39,
+        "t_count": 259,
+        "two_qubit_basic": 222,
+        "two_qubit_native": 222,
+        "total_basic": 555,
+        "total_native": 555,
+        "depth": 371
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 3579.892,
+          "t_count": 151,
+          "two_qubit_basic": 342,
+          "total_basic": 601,
+          "depth": 384
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 517.861,
+          "t_count": 151,
+          "two_qubit_basic": 186,
+          "total_basic": 465,
+          "depth": 329
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 94.227,
+          "t_count": 151,
+          "two_qubit_basic": 312,
+          "total_basic": 578,
+          "depth": 361
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 2269.0491639077663,
+          "qubits": 39,
+          "t_count": 223,
+          "two_qubit_basic": 222,
+          "two_qubit_native": 222,
+          "total_basic": 537,
+          "total_native": 537,
+          "depth": 389,
+          "basic_depth": 389
+        }
+      }
+    },
+    {
+      "name": "tof_35 (69q)",
+      "qubits": 69,
+      "init": {
+        "qubits": 69,
+        "t_count": 469,
+        "two_qubit_basic": 402,
+        "two_qubit_native": 402,
+        "total_basic": 1005,
+        "total_native": 1005,
+        "depth": 671
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 20256.953,
+          "t_count": 271,
+          "two_qubit_basic": 548,
+          "total_basic": 1027,
+          "depth": 583
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1019.169,
+          "t_count": 271,
+          "two_qubit_basic": 336,
+          "total_basic": 840,
+          "depth": 606
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 194.178,
+          "t_count": 271,
+          "two_qubit_basic": 554,
+          "total_basic": 1031,
+          "depth": 628
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 4295.316550880671,
+          "qubits": 69,
+          "t_count": 403,
+          "two_qubit_basic": 402,
+          "two_qubit_native": 402,
+          "total_basic": 972,
+          "total_native": 972,
+          "depth": 704,
+          "basic_depth": 704
+        }
+      }
+    },
+    {
+      "name": "tof_50 (99q)",
+      "qubits": 99,
+      "init": {
+        "qubits": 99,
+        "t_count": 679,
+        "two_qubit_basic": 582,
+        "two_qubit_native": 582,
+        "total_basic": 1455,
+        "total_native": 1455,
+        "depth": 971
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 103781.217,
+          "t_count": 391,
+          "two_qubit_basic": 798,
+          "total_basic": 1494,
+          "depth": 920
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 2166.283,
+          "t_count": 391,
+          "two_qubit_basic": 486,
+          "total_basic": 1215,
+          "depth": 840
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 474.273,
+          "t_count": 391,
+          "two_qubit_basic": 827,
+          "total_basic": 1525,
+          "depth": 924
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 6356.7307740449905,
+          "qubits": 99,
+          "t_count": 583,
+          "two_qubit_basic": 582,
+          "two_qubit_native": 582,
+          "total_basic": 1407,
+          "total_native": 1407,
+          "depth": 1019,
+          "basic_depth": 1019
+        }
+      }
+    },
+    {
+      "name": "bv_64",
+      "qubits": 64,
+      "init": {
+        "qubits": 64,
+        "t_count": 0,
+        "two_qubit_basic": 94,
+        "two_qubit_native": 94,
+        "total_basic": 222,
+        "total_native": 222,
+        "depth": 97
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 111.121,
+          "t_count": 0,
+          "two_qubit_basic": 32,
+          "total_basic": 66,
+          "depth": 34
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 70.838,
+          "t_count": 0,
+          "two_qubit_basic": 32,
+          "total_basic": 66,
+          "depth": 34
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 6.527,
+          "t_count": 0,
+          "two_qubit_basic": 32,
+          "total_basic": 66,
+          "depth": 34
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1100.9668298065662,
+          "qubits": 64,
+          "t_count": 0,
+          "two_qubit_basic": 32,
+          "two_qubit_native": 32,
+          "total_basic": 162,
+          "total_native": 162,
+          "depth": 36,
+          "basic_depth": 36
+        }
+      }
+    },
+    {
+      "name": "dj_64",
+      "qubits": 64,
+      "init": {
+        "qubits": 64,
+        "t_count": 0,
+        "two_qubit_basic": 63,
+        "two_qubit_native": 63,
+        "total_basic": 255,
+        "total_native": 255,
+        "depth": 67
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 232.557,
+          "t_count": 0,
+          "two_qubit_basic": 63,
+          "total_basic": 128,
+          "depth": 65
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 197.546,
+          "t_count": 0,
+          "two_qubit_basic": 63,
+          "total_basic": 128,
+          "depth": 65
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 17.284,
+          "t_count": 0,
+          "two_qubit_basic": 125,
+          "total_basic": 190,
+          "depth": 126
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 2168.3286651968956,
+          "qubits": 64,
+          "t_count": 0,
+          "two_qubit_basic": 63,
+          "two_qubit_native": 63,
+          "total_basic": 317,
+          "total_native": 317,
+          "depth": 67,
+          "basic_depth": 67
+        }
+      }
+    },
+    {
+      "name": "graphstate_64",
+      "qubits": 64,
+      "init": {
+        "qubits": 64,
+        "t_count": 0,
+        "two_qubit_basic": 80,
+        "two_qubit_native": 80,
+        "total_basic": 304,
+        "total_native": 304,
+        "depth": 132
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 109.226,
+          "t_count": 0,
+          "two_qubit_basic": 80,
+          "total_basic": 144,
+          "depth": 7
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 81.616,
+          "t_count": 0,
+          "two_qubit_basic": 80,
+          "total_basic": 144,
+          "depth": 7
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 10.195,
+          "t_count": 0,
+          "two_qubit_basic": 80,
+          "total_basic": 144,
+          "depth": 10
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 2003.8184151053429,
+          "qubits": 64,
+          "t_count": 0,
+          "two_qubit_basic": 80,
+          "two_qubit_native": 80,
+          "total_basic": 228,
+          "total_native": 228,
+          "depth": 148,
+          "basic_depth": 148
+        }
+      }
+    },
+    {
+      "name": "ghz_100",
+      "qubits": 100,
+      "init": {
+        "qubits": 100,
+        "t_count": 0,
+        "two_qubit_basic": 99,
+        "two_qubit_native": 99,
+        "total_basic": 298,
+        "total_native": 298,
+        "depth": 199
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 3788.185,
+          "t_count": 0,
+          "two_qubit_basic": 99,
+          "total_basic": 100,
+          "depth": 100
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 76.61,
+          "t_count": 0,
+          "two_qubit_basic": 99,
+          "total_basic": 100,
+          "depth": 100
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 16.691,
+          "t_count": 0,
+          "two_qubit_basic": 99,
+          "total_basic": 100,
+          "depth": 100
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1882.7083632349968,
+          "qubits": 100,
+          "t_count": 0,
+          "two_qubit_basic": 99,
+          "two_qubit_native": 99,
+          "total_basic": 100,
+          "total_native": 100,
+          "depth": 100,
+          "basic_depth": 100
+        }
+      }
+    },
+    {
+      "name": "qbl__multiplier_n400",
+      "qubits": 400,
+      "init": {
+        "qubits": 400,
+        "t_count": 222320,
+        "two_qubit_basic": 216000,
+        "two_qubit_native": 216000,
+        "total_basic": 501877,
+        "total_native": 501877,
+        "depth": 197315
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240608.759
+        },
+        "PyZX_Teleport": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 241125.325
+        },
+        "QuiZX_BasicOpt": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240537.452
+        },
+        "TKET_FullPeephole": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240178.1873330474,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "mqt__graphstate_42q",
+      "qubits": 42,
+      "init": {
+        "qubits": 42,
+        "t_count": 0,
+        "two_qubit_basic": 42,
+        "two_qubit_native": 42,
+        "total_basic": 84,
+        "total_native": 84,
+        "depth": 7
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 28.679,
+          "t_count": 0,
+          "two_qubit_basic": 42,
+          "total_basic": 84,
+          "depth": 6
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 26.131,
+          "t_count": 0,
+          "two_qubit_basic": 42,
+          "total_basic": 84,
+          "depth": 8
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 5.307,
+          "t_count": 0,
+          "two_qubit_basic": 42,
+          "total_basic": 84,
+          "depth": 6
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 968.1152626872063,
+          "qubits": 42,
+          "t_count": 0,
+          "two_qubit_basic": 42,
+          "two_qubit_native": 42,
+          "total_basic": 84,
+          "total_native": 84,
+          "depth": 11,
+          "basic_depth": 11
+        }
+      }
+    },
+    {
+      "name": "voqc__Adder2048",
+      "qubits": 6143,
+      "init": {
+        "qubits": 6143,
+        "t_count": 85946,
+        "two_qubit_basic": 77763,
+        "two_qubit_native": 77763,
+        "total_basic": 204637,
+        "total_native": 204637,
+        "depth": 106416
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240141.281
+        },
+        "PyZX_Teleport": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240293.347
+        },
+        "QuiZX_BasicOpt": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240629.457
+        },
+        "TKET_FullPeephole": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240159.9186733365,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "voqc__Adder1024",
+      "qubits": 3071,
+      "init": {
+        "qubits": 3071,
+        "t_count": 42938,
+        "two_qubit_basic": 38851,
+        "two_qubit_native": 38851,
+        "total_basic": 102237,
+        "total_native": 102237,
+        "depth": 53168
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240184.573
+        },
+        "PyZX_Teleport": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240247.752
+        },
+        "QuiZX_BasicOpt": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240243.264
+        },
+        "TKET_FullPeephole": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240072.78307527304,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "qbl__multiplier_n45",
+      "qubits": 45,
+      "init": {
+        "qubits": 45,
+        "t_count": 2646,
+        "two_qubit_basic": 2574,
+        "two_qubit_native": 2574,
+        "total_basic": 5981,
+        "total_native": 5981,
+        "depth": 2397
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 131565.769,
+          "t_count": 634,
+          "two_qubit_basic": 2442,
+          "total_basic": 3514,
+          "depth": 1519
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 38597.863,
+          "t_count": 634,
+          "two_qubit_basic": 1488,
+          "total_basic": 2879,
+          "depth": 1147
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 3180.347,
+          "t_count": 634,
+          "two_qubit_basic": 3507,
+          "total_basic": 4615,
+          "depth": 2900
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 35217.534966766834,
+          "qubits": 45,
+          "t_count": 2124,
+          "two_qubit_basic": 2286,
+          "two_qubit_native": 2286,
+          "total_basic": 4909,
+          "total_native": 4909,
+          "depth": 2426,
+          "basic_depth": 2426
+        }
+      }
+    },
+    {
+      "name": "nwq__qec_9qubit_34q",
+      "qubits": 34,
+      "init": {
+        "qubits": 34,
+        "t_count": 0,
+        "two_qubit_basic": 64,
+        "two_qubit_native": 64,
+        "total_basic": 106,
+        "total_native": 106,
+        "depth": 16
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 53.906,
+          "t_count": 0,
+          "two_qubit_basic": 69,
+          "total_basic": 85,
+          "depth": 14
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 33.276,
+          "t_count": 0,
+          "two_qubit_basic": 64,
+          "total_basic": 102,
+          "depth": 14
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 7.811,
+          "t_count": 0,
+          "two_qubit_basic": 66,
+          "total_basic": 80,
+          "depth": 16
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1900.312416255474,
+          "qubits": 34,
+          "t_count": 0,
+          "two_qubit_basic": 64,
+          "two_qubit_native": 64,
+          "total_basic": 150,
+          "total_native": 150,
+          "depth": 18,
+          "basic_depth": 18
+        }
+      }
+    },
+    {
+      "name": "qbl__multiplier_n350",
+      "qubits": 350,
+      "init": {
+        "qubits": 350,
+        "t_count": 170030,
+        "two_qubit_basic": 165200,
+        "two_qubit_native": 165200,
+        "total_basic": 383844,
+        "total_native": 383844,
+        "depth": 150945
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240166.025
+        },
+        "PyZX_Teleport": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240286.697
+        },
+        "QuiZX_BasicOpt": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240334.396
+        },
+        "TKET_FullPeephole": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240162.06149756908,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "qbl__multiplier_n75",
+      "qubits": 75,
+      "init": {
+        "qubits": 75,
+        "t_count": 7560,
+        "two_qubit_basic": 7350,
+        "two_qubit_native": 7350,
+        "total_basic": 17077,
+        "total_native": 17077,
+        "depth": 6771
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240122.373
+        },
+        "PyZX_Teleport": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240047.071
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 19709.501,
+          "t_count": 1774,
+          "two_qubit_basic": 11906,
+          "total_basic": 15293,
+          "depth": 10011
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 127153.00585702062,
+          "qubits": 75,
+          "t_count": 6060,
+          "two_qubit_basic": 6510,
+          "two_qubit_native": 6510,
+          "total_basic": 13942,
+          "total_native": 13942,
+          "depth": 6908,
+          "basic_depth": 6908
+        }
+      }
+    },
+    {
+      "name": "atq__unary_iteration_n5",
+      "qubits": 42,
+      "init": {
+        "qubits": 42,
+        "t_count": 434,
+        "two_qubit_basic": 387,
+        "two_qubit_native": 387,
+        "total_basic": 943,
+        "total_native": 943,
+        "depth": 636
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 12736.927,
+          "t_count": 204,
+          "two_qubit_basic": 779,
+          "total_basic": 1043,
+          "depth": 491
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 2452.021,
+          "t_count": 204,
+          "two_qubit_basic": 245,
+          "total_basic": 511,
+          "depth": 331
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 352.597,
+          "t_count": 204,
+          "two_qubit_basic": 1070,
+          "total_basic": 1358,
+          "depth": 784
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 5360.933031886816,
+          "qubits": 42,
+          "t_count": 408,
+          "two_qubit_basic": 387,
+          "two_qubit_native": 387,
+          "total_basic": 939,
+          "total_native": 939,
+          "depth": 739,
+          "basic_depth": 739
+        }
+      }
+    },
+    {
+      "name": "pyzx__cycle17_3-corrected",
+      "qubits": 35,
+      "init": {
+        "qubits": 35,
+        "t_count": 4739,
+        "two_qubit_basic": 4065,
+        "two_qubit_native": 4065,
+        "total_basic": 10158,
+        "total_native": 10158,
+        "depth": 6145
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 101928.645,
+          "t_count": 551,
+          "two_qubit_basic": 1133,
+          "total_basic": 1955,
+          "depth": 1313
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 89549.247,
+          "t_count": 551,
+          "two_qubit_basic": 2723,
+          "total_basic": 5965,
+          "depth": 2309
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1654.945,
+          "t_count": 551,
+          "two_qubit_basic": 1213,
+          "total_basic": 2026,
+          "depth": 1408
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 57279.82983365655,
+          "qubits": 35,
+          "t_count": 3635,
+          "two_qubit_basic": 3591,
+          "two_qubit_native": 3591,
+          "total_basic": 8452,
+          "total_native": 8452,
+          "depth": 6055,
+          "basic_depth": 6055
+        }
+      }
+    },
+    {
+      "name": "autoq__grover_40q",
+      "qubits": 40,
+      "init": {
+        "qubits": 40,
+        "t_count": 416472,
+        "two_qubit_basic": 358584,
+        "two_qubit_native": 358584,
+        "total_basic": 974471,
+        "total_native": 974471,
+        "depth": 599785
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240541.222
+        },
+        "PyZX_Teleport": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240462.621
+        },
+        "QuiZX_BasicOpt": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240574.736
+        },
+        "TKET_FullPeephole": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240256.68501853943,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "veriq__grover_99q",
+      "qubits": 99,
+      "init": {
+        "qubits": 99,
+        "t_count": 1344,
+        "two_qubit_basic": 1152,
+        "two_qubit_native": 1152,
+        "total_basic": 3134,
+        "total_native": 3134,
+        "depth": 1925
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 235753.848,
+          "t_count": 680,
+          "two_qubit_basic": 1386,
+          "total_basic": 2633,
+          "depth": 1614
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 7251.995,
+          "t_count": 680,
+          "two_qubit_basic": 962,
+          "total_basic": 2410,
+          "depth": 1668
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 5454.756,
+          "t_count": 680,
+          "two_qubit_basic": 5392,
+          "total_basic": 7112,
+          "depth": 4945
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 16818.903259932995,
+          "qubits": 99,
+          "t_count": 1154,
+          "two_qubit_basic": 1152,
+          "two_qubit_native": 1152,
+          "total_basic": 3865,
+          "total_native": 3865,
+          "depth": 2675,
+          "basic_depth": 2675
+        }
+      }
+    },
+    {
+      "name": "qbl__square_root_n60",
+      "qubits": 60,
+      "init": {
+        "qubits": 60,
+        "t_count": 427994,
+        "two_qubit_basic": 415123,
+        "two_qubit_native": 415123,
+        "total_basic": 1061939,
+        "total_native": 1061939,
+        "depth": 562346
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240771.066
+        },
+        "PyZX_Teleport": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240522.952
+        },
+        "QuiZX_BasicOpt": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240562.746
+        },
+        "TKET_FullPeephole": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240188.39045241475,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "autoq__oegrover_199q",
+      "qubits": 199,
+      "init": {
+        "qubits": 199,
+        "t_count": 2744,
+        "two_qubit_basic": 2354,
+        "two_qubit_native": 2354,
+        "total_basic": 6383,
+        "total_native": 6383,
+        "depth": 3539
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240140.736
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 18361.254,
+          "t_count": 1372,
+          "two_qubit_basic": 1962,
+          "total_basic": 4808,
+          "depth": 3183
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 7926.768,
+          "t_count": 1372,
+          "two_qubit_basic": 2389,
+          "total_basic": 4818,
+          "depth": 2909
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 34145.80490067601,
+          "qubits": 199,
+          "t_count": 2352,
+          "two_qubit_basic": 2354,
+          "two_qubit_native": 2354,
+          "total_basic": 6197,
+          "total_native": 6197,
+          "depth": 4087,
+          "basic_depth": 4087
+        }
+      }
+    },
+    {
+      "name": "autoq__mctoffoli_2000q",
+      "qubits": 2000,
+      "init": {
+        "qubits": 2000,
+        "t_count": 13986,
+        "two_qubit_basic": 11989,
+        "two_qubit_native": 11989,
+        "total_basic": 29971,
+        "total_native": 29971,
+        "depth": 17986
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240138.616
+        },
+        "PyZX_Teleport": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240140.105
+        },
+        "QuiZX_BasicOpt": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240062.586
+        },
+        "TKET_FullPeephole": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240131.64763897657,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "qbl__adder_n118",
+      "qubits": 118,
+      "init": {
+        "qubits": 118,
+        "t_count": 728,
+        "two_qubit_basic": 845,
+        "two_qubit_native": 845,
+        "total_basic": 1834,
+        "total_native": 1834,
+        "depth": 639
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 69970.803,
+          "t_count": 416,
+          "two_qubit_basic": 1341,
+          "total_basic": 2175,
+          "depth": 741
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 2546.619,
+          "t_count": 416,
+          "two_qubit_basic": 689,
+          "total_basic": 1558,
+          "depth": 581
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 740.816,
+          "t_count": 416,
+          "two_qubit_basic": 1084,
+          "total_basic": 1838,
+          "depth": 691
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 10034.942593425512,
+          "qubits": 118,
+          "t_count": 624,
+          "two_qubit_basic": 793,
+          "two_qubit_native": 793,
+          "total_basic": 2080,
+          "total_native": 2080,
+          "depth": 749,
+          "basic_depth": 749
+        }
+      }
+    },
+    {
+      "name": "qbl__adder_n64",
+      "qubits": 64,
+      "init": {
+        "qubits": 64,
+        "t_count": 392,
+        "two_qubit_basic": 455,
+        "two_qubit_native": 455,
+        "total_basic": 988,
+        "total_native": 988,
+        "depth": 369
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 11119.919,
+          "t_count": 224,
+          "two_qubit_basic": 639,
+          "total_basic": 1076,
+          "depth": 378
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1059.782,
+          "t_count": 224,
+          "two_qubit_basic": 371,
+          "total_basic": 842,
+          "depth": 335
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 276.055,
+          "t_count": 224,
+          "two_qubit_basic": 585,
+          "total_basic": 1002,
+          "depth": 387
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 5048.056863248348,
+          "qubits": 64,
+          "t_count": 336,
+          "two_qubit_basic": 427,
+          "two_qubit_native": 427,
+          "total_basic": 1120,
+          "total_native": 1120,
+          "depth": 431,
+          "basic_depth": 431
+        }
+      }
+    },
+    {
+      "name": "nwq__square_root_45q",
+      "qubits": 45,
+      "init": {
+        "qubits": 45,
+        "t_count": 55860,
+        "two_qubit_basic": 54151,
+        "two_qubit_native": 54151,
+        "total_basic": 138794,
+        "total_native": 138794,
+        "depth": 73815
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240193.003
+        },
+        "PyZX_Teleport": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240202.336
+        },
+        "QuiZX_BasicOpt": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240130.003
+        },
+        "TKET_FullPeephole": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240155.25060147047,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "guoq__TFIM_step_100_32",
+      "qubits": 32,
+      "init": {
+        "qubits": 32,
+        "t_count": 2466,
+        "two_qubit_basic": 992,
+        "two_qubit_native": 992,
+        "total_basic": 25792,
+        "total_native": 25792,
+        "depth": 992
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 113102.133,
+          "t_count": 1506,
+          "two_qubit_basic": 2969,
+          "total_basic": 5793,
+          "depth": 2001
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 103594.756,
+          "t_count": 1506,
+          "two_qubit_basic": 992,
+          "total_basic": 7472,
+          "depth": 352
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 778.813,
+          "t_count": 1506,
+          "two_qubit_basic": 1757,
+          "total_basic": 4295,
+          "depth": 1424
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 21005.169361829758,
+          "qubits": 32,
+          "t_count": 1506,
+          "two_qubit_basic": 992,
+          "two_qubit_native": 992,
+          "total_basic": 4475,
+          "total_native": 4475,
+          "depth": 193,
+          "basic_depth": 193
+        }
+      }
+    },
+    {
+      "name": "atq__basis_change_p6_o3",
+      "qubits": 31,
+      "init": {
+        "qubits": 31,
+        "t_count": 224,
+        "two_qubit_basic": 344,
+        "two_qubit_native": 344,
+        "total_basic": 692,
+        "total_native": 692,
+        "depth": 442
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 7194.159,
+          "t_count": 100,
+          "two_qubit_basic": 507,
+          "total_basic": 695,
+          "depth": 405
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1446.173,
+          "t_count": 100,
+          "two_qubit_basic": 300,
+          "total_basic": 532,
+          "depth": 398
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 112.079,
+          "t_count": 100,
+          "two_qubit_basic": 449,
+          "total_basic": 658,
+          "depth": 440
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 5778.46997231245,
+          "qubits": 31,
+          "t_count": 192,
+          "two_qubit_basic": 324,
+          "two_qubit_native": 324,
+          "total_basic": 608,
+          "total_native": 608,
+          "depth": 432,
+          "basic_depth": 432
+        }
+      }
+    },
+    {
+      "name": "atq__basis_change_p4_o5",
+      "qubits": 31,
+      "init": {
+        "qubits": 31,
+        "t_count": 224,
+        "two_qubit_basic": 368,
+        "two_qubit_native": 368,
+        "total_basic": 776,
+        "total_native": 776,
+        "depth": 492
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 3726.903,
+          "t_count": 92,
+          "two_qubit_basic": 447,
+          "total_basic": 619,
+          "depth": 397
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1670.852,
+          "t_count": 92,
+          "two_qubit_basic": 308,
+          "total_basic": 558,
+          "depth": 409
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 181.603,
+          "t_count": 92,
+          "two_qubit_basic": 480,
+          "total_basic": 692,
+          "depth": 449
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 6188.293978571892,
+          "qubits": 31,
+          "t_count": 192,
+          "two_qubit_basic": 328,
+          "two_qubit_native": 328,
+          "total_basic": 630,
+          "total_native": 630,
+          "depth": 448,
+          "basic_depth": 448
+        }
+      }
+    },
+    {
+      "name": "ftodd__adder_4096",
+      "qubits": 8192,
+      "init": {
+        "qubits": 8192,
+        "t_count": 57330,
+        "two_qubit_basic": 69614,
+        "two_qubit_native": 69614,
+        "total_basic": 143324,
+        "total_native": 143324,
+        "depth": 94185
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240145.521
+        },
+        "PyZX_Teleport": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240201.009
+        },
+        "QuiZX_BasicOpt": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240238.357
+        },
+        "TKET_FullPeephole": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240146.45946398377,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "voqc__QFT2048",
+      "qubits": 2048,
+      "init": {
+        "qubits": 2048,
+        "t_count": 73494,
+        "two_qubit_basic": 48996,
+        "two_qubit_native": 48996,
+        "total_basic": 124538,
+        "total_native": 124538,
+        "depth": 16374
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240170.848
+        },
+        "PyZX_Teleport": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240195.65
+        },
+        "QuiZX_BasicOpt": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240148.733
+        },
+        "TKET_FullPeephole": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240140.5948959291,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "voqc__QFT1024",
+      "qubits": 1024,
+      "init": {
+        "qubits": 1024,
+        "t_count": 36630,
+        "two_qubit_basic": 24420,
+        "two_qubit_native": 24420,
+        "total_basic": 62074,
+        "total_native": 62074,
+        "depth": 8182
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240123.608
+        },
+        "PyZX_Teleport": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240160.251
+        },
+        "QuiZX_BasicOpt": {
+          "ok": false,
+          "timeout": false,
+          "elapsed_ms": 0.0
+        },
+        "TKET_FullPeephole": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240126.40101090074,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "atq__basis_change_p5_o4",
+      "qubits": 32,
+      "init": {
+        "qubits": 32,
+        "t_count": 252,
+        "two_qubit_basic": 396,
+        "two_qubit_native": 396,
+        "total_basic": 810,
+        "total_native": 810,
+        "depth": 516
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 5807.613,
+          "t_count": 108,
+          "two_qubit_basic": 566,
+          "total_basic": 777,
+          "depth": 481
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 2124.11,
+          "t_count": 108,
+          "two_qubit_basic": 340,
+          "total_basic": 605,
+          "depth": 448
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 186.168,
+          "t_count": 108,
+          "two_qubit_basic": 642,
+          "total_basic": 937,
+          "depth": 605
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 6648.641139268875,
+          "qubits": 32,
+          "t_count": 216,
+          "two_qubit_basic": 366,
+          "two_qubit_native": 366,
+          "total_basic": 689,
+          "total_native": 689,
+          "depth": 491,
+          "basic_depth": 491
+        }
+      }
+    },
+    {
+      "name": "queso__qaoa_n30_p4",
+      "qubits": 30,
+      "init": {
+        "qubits": 30,
+        "t_count": 300,
+        "two_qubit_basic": 360,
+        "two_qubit_native": 360,
+        "total_basic": 1650,
+        "total_native": 1650,
+        "depth": 115
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 2051.004,
+          "t_count": 300,
+          "two_qubit_basic": 1755,
+          "total_basic": 2325,
+          "depth": 817
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1547.026,
+          "t_count": 300,
+          "two_qubit_basic": 360,
+          "total_basic": 930,
+          "depth": 92
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 540.138,
+          "t_count": 300,
+          "two_qubit_basic": 1819,
+          "total_basic": 2395,
+          "depth": 896
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 5334.273673593998,
+          "qubits": 30,
+          "t_count": 300,
+          "two_qubit_basic": 360,
+          "two_qubit_native": 360,
+          "total_basic": 690,
+          "total_native": 690,
+          "depth": 87,
+          "basic_depth": 87
+        }
+      }
+    },
+    {
+      "name": "atq__basis_change_p7_o3",
+      "qubits": 36,
+      "init": {
+        "qubits": 36,
+        "t_count": 280,
+        "two_qubit_basic": 424,
+        "two_qubit_native": 424,
+        "total_basic": 844,
+        "total_native": 844,
+        "depth": 540
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 16036.973,
+          "t_count": 126,
+          "two_qubit_basic": 770,
+          "total_basic": 1019,
+          "depth": 576
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 2420.269,
+          "t_count": 126,
+          "two_qubit_basic": 370,
+          "total_basic": 653,
+          "depth": 482
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 295.709,
+          "t_count": 126,
+          "two_qubit_basic": 724,
+          "total_basic": 1034,
+          "depth": 654
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 7288.861159235239,
+          "qubits": 36,
+          "t_count": 240,
+          "two_qubit_basic": 404,
+          "two_qubit_native": 404,
+          "total_basic": 752,
+          "total_native": 752,
+          "depth": 535,
+          "basic_depth": 535
+        }
+      }
+    },
+    {
+      "name": "autoq__bvsym_1000q",
+      "qubits": 1000,
+      "init": {
+        "qubits": 1000,
+        "t_count": 0,
+        "two_qubit_basic": 500,
+        "two_qubit_native": 500,
+        "total_basic": 2501,
+        "total_native": 2501,
+        "depth": 503
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 121551.619,
+          "t_count": 0,
+          "two_qubit_basic": 500,
+          "total_basic": 1001,
+          "depth": 501
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 4313.38,
+          "t_count": 0,
+          "two_qubit_basic": 500,
+          "total_basic": 1001,
+          "depth": 501
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 502.345,
+          "t_count": 0,
+          "two_qubit_basic": 500,
+          "total_basic": 1001,
+          "depth": 501
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 31914.759185165167,
+          "qubits": 1000,
+          "t_count": 0,
+          "two_qubit_basic": 500,
+          "two_qubit_native": 500,
+          "total_basic": 2503,
+          "total_native": 2503,
+          "depth": 504,
+          "basic_depth": 504
+        }
+      }
+    },
+    {
+      "name": "hlopt__max3sat_uf100_70q",
+      "qubits": 70,
+      "init": {
+        "qubits": 70,
+        "t_count": 688,
+        "two_qubit_basic": 1558,
+        "two_qubit_native": 1558,
+        "total_basic": 2246,
+        "total_native": 2246,
+        "depth": 900
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 108862.03,
+          "t_count": 688,
+          "two_qubit_basic": 5294,
+          "total_basic": 5982,
+          "depth": 1696
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 104022.269,
+          "t_count": 688,
+          "two_qubit_basic": 1268,
+          "total_basic": 1956,
+          "depth": 431
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 2454.748,
+          "t_count": 688,
+          "two_qubit_basic": 8573,
+          "total_basic": 9261,
+          "depth": 3189
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 19527.707528322935,
+          "qubits": 70,
+          "t_count": 688,
+          "two_qubit_basic": 1558,
+          "two_qubit_native": 1558,
+          "total_basic": 2246,
+          "total_native": 2246,
+          "depth": 900,
+          "basic_depth": 900
+        }
+      }
+    },
+    {
+      "name": "bp__dtc_100_cz",
+      "qubits": 100,
+      "init": {
+        "qubits": 100,
+        "t_count": 34751,
+        "two_qubit_basic": 19800,
+        "two_qubit_native": 19800,
+        "total_basic": 118306,
+        "total_native": 118306,
+        "depth": 1503
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240164.729
+        },
+        "PyZX_Teleport": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240347.681
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 19510.102,
+          "t_count": 34702,
+          "two_qubit_basic": 45028,
+          "total_basic": 105303,
+          "depth": 8512
+        },
+        "TKET_FullPeephole": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240149.5294086635,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "nam__gf2_163_mult",
+      "qubits": 489,
+      "init": {
+        "qubits": 489,
+        "t_count": 185983,
+        "two_qubit_basic": 159900,
+        "two_qubit_native": 159900,
+        "total_basic": 399021,
+        "total_native": 399021,
+        "depth": 6170
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240163.837
+        },
+        "PyZX_Teleport": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240239.655
+        },
+        "QuiZX_BasicOpt": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240204.02
+        },
+        "TKET_FullPeephole": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240188.72109800577,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "voqc__QFTAdd512",
+      "qubits": 1024,
+      "init": {
+        "qubits": 1024,
+        "t_count": 54594,
+        "two_qubit_basic": 37420,
+        "two_qubit_native": 37420,
+        "total_basic": 94574,
+        "total_native": 94574,
+        "depth": 8227
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240101.657
+        },
+        "PyZX_Teleport": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240167.25
+        },
+        "QuiZX_BasicOpt": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240152.308
+        },
+        "TKET_FullPeephole": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240160.1568683982,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "voqc__QFTAdd1024",
+      "qubits": 2048,
+      "init": {
+        "qubits": 2048,
+        "t_count": 109890,
+        "two_qubit_basic": 75308,
+        "two_qubit_native": 75308,
+        "total_basic": 190318,
+        "total_native": 190318,
+        "depth": 16419
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240162.825
+        },
+        "PyZX_Teleport": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240397.948
+        },
+        "QuiZX_BasicOpt": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240141.257
+        },
+        "TKET_FullPeephole": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240152.41045504808,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "voqc__QFTAdd2048",
+      "qubits": 4096,
+      "init": {
+        "qubits": 4096,
+        "t_count": 220482,
+        "two_qubit_basic": 151084,
+        "two_qubit_native": 151084,
+        "total_basic": 381806,
+        "total_native": 381806,
+        "depth": 32803
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240192.547
+        },
+        "PyZX_Teleport": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240104.109
+        },
+        "QuiZX_BasicOpt": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240185.302
+        },
+        "TKET_FullPeephole": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240173.54279756546,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "guoq__qaoa_n30_p4_namrz",
+      "qubits": 30,
+      "init": {
+        "qubits": 30,
+        "t_count": 300,
+        "two_qubit_basic": 360,
+        "two_qubit_native": 360,
+        "total_basic": 2730,
+        "total_native": 2730,
+        "depth": 151
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 3048.208,
+          "t_count": 300,
+          "two_qubit_basic": 1787,
+          "total_basic": 2371,
+          "depth": 833
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 2375.998,
+          "t_count": 300,
+          "two_qubit_basic": 360,
+          "total_basic": 930,
+          "depth": 92
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 783.97,
+          "t_count": 300,
+          "two_qubit_basic": 1807,
+          "total_basic": 2375,
+          "depth": 827
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 5269.738432019949,
+          "qubits": 30,
+          "t_count": 300,
+          "two_qubit_basic": 360,
+          "two_qubit_native": 360,
+          "total_basic": 690,
+          "total_native": 690,
+          "depth": 87,
+          "basic_depth": 87
+        }
+      }
+    },
+    {
+      "name": "qbl__swap_test_n41",
+      "qubits": 41,
+      "init": {
+        "qubits": 41,
+        "t_count": 180,
+        "two_qubit_basic": 160,
+        "two_qubit_native": 160,
+        "total_basic": 382,
+        "total_native": 382,
+        "depth": 166
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 880.816,
+          "t_count": 160,
+          "two_qubit_basic": 336,
+          "total_basic": 593,
+          "depth": 157
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 685.626,
+          "t_count": 160,
+          "two_qubit_basic": 160,
+          "total_basic": 403,
+          "depth": 169
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 73.231,
+          "t_count": 160,
+          "two_qubit_basic": 433,
+          "total_basic": 714,
+          "depth": 225
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1703.0578963458538,
+          "qubits": 41,
+          "t_count": 160,
+          "two_qubit_basic": 140,
+          "two_qubit_native": 140,
+          "total_basic": 384,
+          "total_native": 384,
+          "depth": 167,
+          "basic_depth": 167
+        }
+      }
+    },
+    {
+      "name": "qbl__swap_test_n83",
+      "qubits": 83,
+      "init": {
+        "qubits": 83,
+        "t_count": 369,
+        "two_qubit_basic": 328,
+        "two_qubit_native": 328,
+        "total_basic": 781,
+        "total_native": 781,
+        "depth": 334
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 6027.205,
+          "t_count": 329,
+          "two_qubit_basic": 712,
+          "total_basic": 1259,
+          "depth": 360
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1289.877,
+          "t_count": 329,
+          "two_qubit_basic": 328,
+          "total_basic": 823,
+          "depth": 336
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 231.856,
+          "t_count": 329,
+          "two_qubit_basic": 701,
+          "total_basic": 1243,
+          "depth": 338
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 3915.7346300780773,
+          "qubits": 83,
+          "t_count": 329,
+          "two_qubit_basic": 287,
+          "two_qubit_native": 287,
+          "total_basic": 783,
+          "total_native": 783,
+          "depth": 335,
+          "basic_depth": 335
+        }
+      }
+    },
+    {
+      "name": "qbl__swap_test_n115",
+      "qubits": 115,
+      "init": {
+        "qubits": 115,
+        "t_count": 513,
+        "two_qubit_basic": 456,
+        "two_qubit_native": 456,
+        "total_basic": 1085,
+        "total_native": 1085,
+        "depth": 462
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 11722.487,
+          "t_count": 457,
+          "two_qubit_basic": 1039,
+          "total_basic": 1802,
+          "depth": 436
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 2389.349,
+          "t_count": 457,
+          "two_qubit_basic": 456,
+          "total_basic": 1143,
+          "depth": 464
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 461.235,
+          "t_count": 457,
+          "two_qubit_basic": 1248,
+          "total_basic": 1993,
+          "depth": 540
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 5739.690639078617,
+          "qubits": 115,
+          "t_count": 457,
+          "two_qubit_basic": 399,
+          "two_qubit_native": 399,
+          "total_basic": 1087,
+          "total_native": 1087,
+          "depth": 463,
+          "basic_depth": 463
+        }
+      }
+    },
+    {
+      "name": "nam__gf2_131_mult",
+      "qubits": 393,
+      "init": {
+        "qubits": 393,
+        "t_count": 120127,
+        "two_qubit_basic": 103616,
+        "two_qubit_native": 103616,
+        "total_basic": 258065,
+        "total_native": 258065,
+        "depth": 4954
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240293.845
+        },
+        "PyZX_Teleport": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240163.282
+        },
+        "QuiZX_BasicOpt": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240169.456
+        },
+        "TKET_FullPeephole": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240182.48051777482,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "qbl__dnn_n51",
+      "qubits": 51,
+      "init": {
+        "qubits": 51,
+        "t_count": 419,
+        "two_qubit_basic": 392,
+        "two_qubit_native": 392,
+        "total_basic": 1107,
+        "total_native": 1107,
+        "depth": 235
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 4641.207,
+          "t_count": 395,
+          "two_qubit_basic": 716,
+          "total_basic": 1455,
+          "depth": 434
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 980.92,
+          "t_count": 395,
+          "two_qubit_basic": 367,
+          "total_basic": 1252,
+          "depth": 317
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 389.826,
+          "t_count": 395,
+          "two_qubit_basic": 771,
+          "total_basic": 1484,
+          "depth": 425
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 4499.476056545973,
+          "qubits": 51,
+          "t_count": 449,
+          "two_qubit_basic": 271,
+          "two_qubit_native": 271,
+          "total_basic": 1011,
+          "total_native": 1011,
+          "depth": 227,
+          "basic_depth": 227
+        }
+      }
+    },
+    {
+      "name": "qbl__dnn_n33",
+      "qubits": 33,
+      "init": {
+        "qubits": 33,
+        "t_count": 266,
+        "two_qubit_basic": 248,
+        "two_qubit_native": 248,
+        "total_basic": 702,
+        "total_native": 702,
+        "depth": 163
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1534.981,
+          "t_count": 250,
+          "two_qubit_basic": 542,
+          "total_basic": 1003,
+          "depth": 338
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 524.719,
+          "t_count": 250,
+          "two_qubit_basic": 232,
+          "total_basic": 792,
+          "depth": 218
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 100.611,
+          "t_count": 250,
+          "two_qubit_basic": 483,
+          "total_basic": 942,
+          "depth": 306
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 3018.2689987123013,
+          "qubits": 33,
+          "t_count": 274,
+          "two_qubit_basic": 172,
+          "two_qubit_native": 172,
+          "total_basic": 641,
+          "total_native": 641,
+          "depth": 156,
+          "basic_depth": 156
+        }
+      }
+    },
+    {
+      "name": "hlopt__color3_bin_72q",
+      "qubits": 72,
+      "init": {
+        "qubits": 72,
+        "t_count": 675,
+        "two_qubit_basic": 1962,
+        "two_qubit_native": 1962,
+        "total_basic": 2637,
+        "total_native": 2637,
+        "depth": 1094
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 24889.328,
+          "t_count": 675,
+          "two_qubit_basic": 3343,
+          "total_basic": 4018,
+          "depth": 972
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 20499.804,
+          "t_count": 675,
+          "two_qubit_basic": 1332,
+          "total_basic": 2007,
+          "depth": 627
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1295.373,
+          "t_count": 675,
+          "two_qubit_basic": 5487,
+          "total_basic": 6162,
+          "depth": 1955
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 27597.485065460205,
+          "qubits": 72,
+          "t_count": 675,
+          "two_qubit_basic": 1962,
+          "two_qubit_native": 1962,
+          "total_basic": 2637,
+          "total_native": 2637,
+          "depth": 1094,
+          "basic_depth": 1094
+        }
+      }
+    },
+    {
+      "name": "qbl__qugan_n71",
+      "qubits": 71,
+      "init": {
+        "qubits": 71,
+        "t_count": 519,
+        "two_qubit_basic": 552,
+        "two_qubit_native": 552,
+        "total_basic": 1691,
+        "total_native": 1691,
+        "depth": 397
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 33865.167,
+          "t_count": 417,
+          "two_qubit_basic": 1352,
+          "total_basic": 2124,
+          "depth": 683
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1887.476,
+          "t_count": 417,
+          "two_qubit_basic": 518,
+          "total_basic": 1291,
+          "depth": 297
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1113.178,
+          "t_count": 417,
+          "two_qubit_basic": 2502,
+          "total_basic": 3262,
+          "depth": 1602
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 6219.994965940714,
+          "qubits": 71,
+          "t_count": 582,
+          "two_qubit_basic": 381,
+          "two_qubit_native": 381,
+          "total_basic": 1299,
+          "total_native": 1299,
+          "depth": 295,
+          "basic_depth": 295
+        }
+      }
+    },
+    {
+      "name": "qbl__qugan_n111",
+      "qubits": 111,
+      "init": {
+        "qubits": 111,
+        "t_count": 819,
+        "two_qubit_basic": 872,
+        "two_qubit_native": 872,
+        "total_basic": 2671,
+        "total_native": 2671,
+        "depth": 617
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 99673.563,
+          "t_count": 657,
+          "two_qubit_basic": 2358,
+          "total_basic": 3576,
+          "depth": 1138
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 4166.187,
+          "t_count": 657,
+          "two_qubit_basic": 818,
+          "total_basic": 2033,
+          "depth": 457
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 2774.776,
+          "t_count": 657,
+          "two_qubit_basic": 5268,
+          "total_basic": 6468,
+          "depth": 3657
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 10567.221384495497,
+          "qubits": 111,
+          "t_count": 912,
+          "two_qubit_basic": 601,
+          "two_qubit_native": 601,
+          "total_basic": 2045,
+          "total_native": 2045,
+          "depth": 455,
+          "basic_depth": 455
+        }
+      }
+    },
+    {
+      "name": "autoq__mobv_1999q",
+      "qubits": 1999,
+      "init": {
+        "qubits": 1999,
+        "t_count": 6993,
+        "two_qubit_basic": 5994,
+        "two_qubit_native": 5994,
+        "total_basic": 16986,
+        "total_native": 16986,
+        "depth": 9994
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240134.337
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 147688.626,
+          "t_count": 5995,
+          "two_qubit_basic": 5994,
+          "total_basic": 14487,
+          "depth": 7498
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 73813.912,
+          "t_count": 5995,
+          "two_qubit_basic": 16611,
+          "total_basic": 24605,
+          "depth": 6633
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 213589.8396410048,
+          "qubits": 1999,
+          "t_count": 6993,
+          "two_qubit_basic": 5994,
+          "two_qubit_native": 5994,
+          "total_basic": 14986,
+          "total_native": 14986,
+          "depth": 7997,
+          "basic_depth": 7997
+        }
+      }
+    },
+    {
+      "name": "qbl__qugan_n39",
+      "qubits": 39,
+      "init": {
+        "qubits": 39,
+        "t_count": 279,
+        "two_qubit_basic": 296,
+        "two_qubit_native": 296,
+        "total_basic": 907,
+        "total_native": 907,
+        "depth": 221
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 3404.079,
+          "t_count": 225,
+          "two_qubit_basic": 601,
+          "total_basic": 1019,
+          "depth": 387
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 835.139,
+          "t_count": 225,
+          "two_qubit_basic": 278,
+          "total_basic": 701,
+          "depth": 169
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 271.496,
+          "t_count": 225,
+          "two_qubit_basic": 1229,
+          "total_basic": 1620,
+          "depth": 864
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 3182.260848581791,
+          "qubits": 39,
+          "t_count": 312,
+          "two_qubit_basic": 205,
+          "two_qubit_native": 205,
+          "total_basic": 702,
+          "total_native": 702,
+          "depth": 166,
+          "basic_depth": 166
+        }
+      }
+    },
+    {
+      "name": "qbl__qugan_n395",
+      "qubits": 395,
+      "init": {
+        "qubits": 395,
+        "t_count": 2949,
+        "two_qubit_basic": 3144,
+        "two_qubit_native": 3144,
+        "total_basic": 9629,
+        "total_native": 9629,
+        "depth": 2179
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240029.558
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 63994.137,
+          "t_count": 2361,
+          "two_qubit_basic": 2948,
+          "total_basic": 7324,
+          "depth": 1593
+        },
+        "QuiZX_BasicOpt": {
+          "ok": false,
+          "timeout": false,
+          "elapsed_ms": 0.0
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 108643.46706494689,
+          "qubits": 395,
+          "t_count": 3315,
+          "two_qubit_basic": 2163,
+          "two_qubit_native": 2163,
+          "total_basic": 7401,
+          "total_native": 7401,
+          "depth": 1590,
+          "basic_depth": 1590
+        }
+      }
+    },
+    {
+      "name": "qbl__qft_n29",
+      "qubits": 29,
+      "init": {
+        "qubits": 29,
+        "t_count": 1083,
+        "two_qubit_basic": 812,
+        "two_qubit_native": 812,
+        "total_basic": 2059,
+        "total_native": 2059,
+        "depth": 221
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 21590.872,
+          "t_count": 417,
+          "two_qubit_basic": 1403,
+          "total_basic": 1875,
+          "depth": 970
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 6332.409,
+          "t_count": 417,
+          "two_qubit_basic": 722,
+          "total_basic": 1168,
+          "depth": 422
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 365.569,
+          "t_count": 417,
+          "two_qubit_basic": 1419,
+          "total_basic": 1890,
+          "depth": 819
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 10884.039249271154,
+          "qubits": 29,
+          "t_count": 750,
+          "two_qubit_basic": 722,
+          "two_qubit_native": 722,
+          "total_basic": 1529,
+          "total_native": 1529,
+          "depth": 195,
+          "basic_depth": 195
+        }
+      }
+    },
+    {
+      "name": "chem__uccsd_35q",
+      "qubits": 35,
+      "init": {
+        "qubits": 35,
+        "t_count": 9680,
+        "two_qubit_basic": 301072,
+        "two_qubit_native": 301072,
+        "total_basic": 697952,
+        "total_native": 697952,
+        "depth": 387642
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240634.618
+        },
+        "PyZX_Teleport": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240463.552
+        },
+        "QuiZX_BasicOpt": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240603.375
+        },
+        "TKET_FullPeephole": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240131.25118985772,
+          "error": "TIMEOUT (240s)"
+        }
+      }
+    },
+    {
+      "name": "qbl__knn_n67",
+      "qubits": 67,
+      "init": {
+        "qubits": 67,
+        "t_count": 297,
+        "two_qubit_basic": 264,
+        "two_qubit_native": 264,
+        "total_basic": 761,
+        "total_native": 761,
+        "depth": 272
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 4788.581,
+          "t_count": 265,
+          "two_qubit_basic": 760,
+          "total_basic": 1243,
+          "depth": 386
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 616.292,
+          "t_count": 265,
+          "two_qubit_basic": 231,
+          "total_basic": 696,
+          "depth": 171
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 141.868,
+          "t_count": 265,
+          "two_qubit_basic": 751,
+          "total_basic": 1278,
+          "depth": 356
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 2874.2982111871243,
+          "qubits": 67,
+          "t_count": 265,
+          "two_qubit_basic": 231,
+          "two_qubit_native": 231,
+          "total_basic": 697,
+          "total_native": 697,
+          "depth": 272,
+          "basic_depth": 272
+        }
+      }
+    },
+    {
+      "name": "qbl__ising_n98",
+      "qubits": 98,
+      "init": {
+        "qubits": 98,
+        "t_count": 388,
+        "two_qubit_basic": 194,
+        "two_qubit_native": 194,
+        "total_basic": 1072,
+        "total_native": 1072,
+        "depth": 15
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 11059.863,
+          "t_count": 195,
+          "two_qubit_basic": 9506,
+          "total_basic": 9799,
+          "depth": 4949
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 412.075,
+          "t_count": 195,
+          "two_qubit_basic": 194,
+          "total_basic": 487,
+          "depth": 8
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 20976.524,
+          "t_count": 195,
+          "two_qubit_basic": 8680,
+          "total_basic": 8973,
+          "depth": 3223
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 3131.408393383026,
+          "qubits": 98,
+          "t_count": 243,
+          "two_qubit_basic": 194,
+          "two_qubit_native": 194,
+          "total_basic": 535,
+          "total_native": 535,
+          "depth": 9,
+          "basic_depth": 9
+        }
+      }
+    },
+    {
+      "name": "qbl__ising_n66",
+      "qubits": 66,
+      "init": {
+        "qubits": 66,
+        "t_count": 260,
+        "two_qubit_basic": 130,
+        "two_qubit_native": 130,
+        "total_basic": 720,
+        "total_native": 720,
+        "depth": 15
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 2531.482,
+          "t_count": 131,
+          "two_qubit_basic": 4290,
+          "total_basic": 4487,
+          "depth": 2277
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 163.182,
+          "t_count": 131,
+          "two_qubit_basic": 130,
+          "total_basic": 327,
+          "depth": 8
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 4596.026,
+          "t_count": 131,
+          "two_qubit_basic": 3707,
+          "total_basic": 3904,
+          "depth": 1712
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1953.1089179217815,
+          "qubits": 66,
+          "t_count": 163,
+          "two_qubit_basic": 130,
+          "two_qubit_native": 130,
+          "total_basic": 359,
+          "total_native": 359,
+          "depth": 9,
+          "basic_depth": 9
+        }
+      }
+    },
+    {
+      "name": "qbl__ising_n42",
+      "qubits": 42,
+      "init": {
+        "qubits": 42,
+        "t_count": 164,
+        "two_qubit_basic": 82,
+        "two_qubit_native": 82,
+        "total_basic": 456,
+        "total_native": 456,
+        "depth": 15
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 525.555,
+          "t_count": 83,
+          "two_qubit_basic": 1722,
+          "total_basic": 1847,
+          "depth": 945
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 81.257,
+          "t_count": 83,
+          "two_qubit_basic": 82,
+          "total_basic": 207,
+          "depth": 8
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 515.861,
+          "t_count": 83,
+          "two_qubit_basic": 1328,
+          "total_basic": 1453,
+          "depth": 559
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1280.3429812192917,
+          "qubits": 42,
+          "t_count": 103,
+          "two_qubit_basic": 82,
+          "two_qubit_native": 82,
+          "total_basic": 227,
+          "total_native": 227,
+          "depth": 9,
+          "basic_depth": 9
+        }
+      }
+    },
+    {
+      "name": "qbl__ising_n34",
+      "qubits": 34,
+      "init": {
+        "qubits": 34,
+        "t_count": 132,
+        "two_qubit_basic": 66,
+        "two_qubit_native": 66,
+        "total_basic": 368,
+        "total_native": 368,
+        "depth": 15
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 327.107,
+          "t_count": 67,
+          "two_qubit_basic": 1122,
+          "total_basic": 1223,
+          "depth": 629
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 62.286,
+          "t_count": 67,
+          "two_qubit_basic": 66,
+          "total_basic": 167,
+          "depth": 8
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 455.708,
+          "t_count": 67,
+          "two_qubit_basic": 1053,
+          "total_basic": 1154,
+          "depth": 548
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1063.2372722029686,
+          "qubits": 34,
+          "t_count": 83,
+          "two_qubit_basic": 66,
+          "two_qubit_native": 66,
+          "total_basic": 183,
+          "total_native": 183,
+          "depth": 9,
+          "basic_depth": 9
+        }
+      }
+    },
+    {
+      "name": "qbl__knn_n31",
+      "qubits": 31,
+      "init": {
+        "qubits": 31,
+        "t_count": 135,
+        "two_qubit_basic": 120,
+        "two_qubit_native": 120,
+        "total_basic": 347,
+        "total_native": 347,
+        "depth": 128
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 468.892,
+          "t_count": 121,
+          "two_qubit_basic": 335,
+          "total_basic": 563,
+          "depth": 196
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 138.071,
+          "t_count": 121,
+          "two_qubit_basic": 105,
+          "total_basic": 318,
+          "depth": 81
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 49.443,
+          "t_count": 121,
+          "two_qubit_basic": 304,
+          "total_basic": 544,
+          "depth": 149
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1251.8841288983822,
+          "qubits": 31,
+          "t_count": 121,
+          "two_qubit_basic": 105,
+          "two_qubit_native": 105,
+          "total_basic": 319,
+          "total_native": 319,
+          "depth": 128,
+          "basic_depth": 128
+        }
+      }
+    },
+    {
+      "name": "hlopt__max3sat_flat100_90q",
+      "qubits": 90,
+      "init": {
+        "qubits": 90,
+        "t_count": 223,
+        "two_qubit_basic": 282,
+        "two_qubit_native": 282,
+        "total_basic": 505,
+        "total_native": 505,
+        "depth": 46
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1646.372,
+          "t_count": 223,
+          "two_qubit_basic": 640,
+          "total_basic": 863,
+          "depth": 109
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 327.955,
+          "t_count": 223,
+          "two_qubit_basic": 268,
+          "total_basic": 491,
+          "depth": 50
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 101.717,
+          "t_count": 223,
+          "two_qubit_basic": 824,
+          "total_basic": 1047,
+          "depth": 254
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 3383.9272372424603,
+          "qubits": 90,
+          "t_count": 223,
+          "two_qubit_basic": 282,
+          "two_qubit_native": 282,
+          "total_basic": 505,
+          "total_native": 505,
+          "depth": 46,
+          "basic_depth": 46
+        }
+      }
+    },
+    {
+      "name": "mqt__qftentangled_42q",
+      "qubits": 42,
+      "init": {
+        "qubits": 42,
+        "t_count": 1890,
+        "two_qubit_basic": 1826,
+        "two_qubit_native": 1826,
+        "total_basic": 4452,
+        "total_native": 4452,
+        "depth": 332
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 53644.703,
+          "t_count": 712,
+          "two_qubit_basic": 2690,
+          "total_basic": 3484,
+          "depth": 1307
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 13783.13,
+          "t_count": 712,
+          "two_qubit_basic": 1364,
+          "total_basic": 2119,
+          "depth": 512
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 796.608,
+          "t_count": 712,
+          "two_qubit_basic": 2029,
+          "total_basic": 2817,
+          "depth": 1275
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 19919.242471456528,
+          "qubits": 42,
+          "t_count": 1301,
+          "two_qubit_basic": 1364,
+          "two_qubit_native": 1364,
+          "total_basic": 2708,
+          "total_native": 2708,
+          "depth": 292,
+          "basic_depth": 292
+        }
+      }
+    },
+    {
+      "name": "qbl__qft_n63",
+      "qubits": 63,
+      "init": {
+        "qubits": 63,
+        "t_count": 3021,
+        "two_qubit_basic": 3906,
+        "two_qubit_native": 3906,
+        "total_basic": 9828,
+        "total_native": 9828,
+        "depth": 493
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 162292.188,
+          "t_count": 1131,
+          "two_qubit_basic": 5823,
+          "total_basic": 7111,
+          "depth": 3510
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 58084.703,
+          "t_count": 1131,
+          "two_qubit_basic": 2014,
+          "total_basic": 3208,
+          "depth": 1144
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 2100.293,
+          "t_count": 1131,
+          "two_qubit_basic": 4264,
+          "total_basic": 5519,
+          "depth": 2611
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 31664.332929998636,
+          "qubits": 63,
+          "t_count": 2076,
+          "two_qubit_basic": 2014,
+          "two_qubit_native": 2014,
+          "total_basic": 4215,
+          "total_native": 4215,
+          "depth": 433,
+          "basic_depth": 433
+        }
+      }
+    },
+    {
+      "name": "mqt__qpeinexact_42q",
+      "qubits": 42,
+      "init": {
+        "qubits": 42,
+        "t_count": 1953,
+        "two_qubit_basic": 1782,
+        "two_qubit_native": 1782,
+        "total_basic": 4448,
+        "total_native": 4448,
+        "depth": 486
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 66820.227,
+          "t_count": 733,
+          "two_qubit_basic": 3237,
+          "total_basic": 4129,
+          "depth": 1575
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 21273.296,
+          "t_count": 733,
+          "two_qubit_basic": 1362,
+          "total_basic": 2178,
+          "depth": 492
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 670.538,
+          "t_count": 733,
+          "two_qubit_basic": 2502,
+          "total_basic": 3384,
+          "depth": 1337
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 22500.03506615758,
+          "qubits": 42,
+          "t_count": 1342,
+          "two_qubit_basic": 1362,
+          "two_qubit_native": 1362,
+          "total_basic": 2829,
+          "total_native": 2829,
+          "depth": 410,
+          "basic_depth": 410
+        }
+      }
+    },
+    {
+      "name": "quartz__qpeexact_42q",
+      "qubits": 42,
+      "init": {
+        "qubits": 42,
+        "t_count": 1950,
+        "two_qubit_basic": 1782,
+        "two_qubit_native": 1782,
+        "total_basic": 4448,
+        "total_native": 4448,
+        "depth": 486
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 62531.951,
+          "t_count": 729,
+          "two_qubit_basic": 2955,
+          "total_basic": 3825,
+          "depth": 1404
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 19870.464,
+          "t_count": 729,
+          "two_qubit_basic": 1362,
+          "total_basic": 2177,
+          "depth": 490
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 982.224,
+          "t_count": 729,
+          "two_qubit_basic": 2464,
+          "total_basic": 3355,
+          "depth": 1279
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 22619.65449899435,
+          "qubits": 42,
+          "t_count": 1340,
+          "two_qubit_basic": 1361,
+          "two_qubit_native": 1361,
+          "total_basic": 2826,
+          "total_native": 2826,
+          "depth": 408,
+          "basic_depth": 408
+        }
+      }
+    },
+    {
+      "name": "hlopt__vib_cyclo_64q",
+      "qubits": 64,
+      "init": {
+        "qubits": 64,
+        "t_count": 120,
+        "two_qubit_basic": 240,
+        "two_qubit_native": 240,
+        "total_basic": 2760,
+        "total_native": 2760,
+        "depth": 390
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1970.166,
+          "t_count": 120,
+          "two_qubit_basic": 461,
+          "total_basic": 766,
+          "depth": 144
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1406.148,
+          "t_count": 120,
+          "two_qubit_basic": 352,
+          "total_basic": 912,
+          "depth": 151
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 66.398,
+          "t_count": 120,
+          "two_qubit_basic": 400,
+          "total_basic": 716,
+          "depth": 114
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 3139.228880405426,
+          "qubits": 64,
+          "t_count": 120,
+          "two_qubit_basic": 120,
+          "two_qubit_native": 120,
+          "total_basic": 588,
+          "total_native": 588,
+          "depth": 78,
+          "basic_depth": 78
+        }
+      }
+    },
+    {
+      "name": "mqt54__qpeexact_54q",
+      "qubits": 54,
+      "init": {
+        "qubits": 54,
+        "t_count": 2706,
+        "two_qubit_basic": 2940,
+        "two_qubit_native": 2940,
+        "total_basic": 7340,
+        "total_native": 7340,
+        "depth": 630
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 121502.379,
+          "t_count": 1005,
+          "two_qubit_basic": 4733,
+          "total_basic": 5958,
+          "depth": 2208
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 42696.888,
+          "t_count": 1005,
+          "two_qubit_basic": 1884,
+          "total_basic": 2999,
+          "depth": 633
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 1638.025,
+          "t_count": 1005,
+          "two_qubit_basic": 3696,
+          "total_basic": 4919,
+          "depth": 1982
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 30815.658561885357,
+          "qubits": 54,
+          "t_count": 1856,
+          "two_qubit_basic": 1883,
+          "two_qubit_native": 1883,
+          "total_basic": 3900,
+          "total_native": 3900,
+          "depth": 528,
+          "basic_depth": 528
+        }
+      }
+    },
+    {
+      "name": "bp__qft_100q",
+      "qubits": 100,
+      "init": {
+        "qubits": 100,
+        "t_count": 5130,
+        "two_qubit_basic": 10050,
+        "two_qubit_native": 10050,
+        "total_basic": 25300,
+        "total_native": 25300,
+        "depth": 898
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240132.402
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 238730.618,
+          "t_count": 1908,
+          "two_qubit_basic": 3570,
+          "total_basic": 5578,
+          "depth": 1876
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 3471.2,
+          "t_count": 1908,
+          "two_qubit_basic": 5098,
+          "total_basic": 7148,
+          "depth": 2784
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 59257.526747882366,
+          "qubits": 100,
+          "t_count": 3519,
+          "two_qubit_basic": 3570,
+          "two_qubit_native": 3570,
+          "total_basic": 7189,
+          "total_native": 7189,
+          "depth": 696,
+          "basic_depth": 696
+        }
+      }
+    },
+    {
+      "name": "mqt__ae_42q",
+      "qubits": 42,
+      "init": {
+        "qubits": 42,
+        "t_count": 1913,
+        "two_qubit_basic": 1722,
+        "two_qubit_native": 1722,
+        "total_basic": 4761,
+        "total_native": 4761,
+        "depth": 809
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 62805.777,
+          "t_count": 732,
+          "two_qubit_basic": 3049,
+          "total_basic": 3908,
+          "depth": 1382
+        },
+        "PyZX_Teleport": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 21202.788,
+          "t_count": 732,
+          "two_qubit_basic": 1302,
+          "total_basic": 2122,
+          "depth": 378
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 971.884,
+          "t_count": 732,
+          "two_qubit_basic": 2722,
+          "total_basic": 3577,
+          "depth": 1498
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 22644.525192677975,
+          "qubits": 42,
+          "t_count": 1343,
+          "two_qubit_basic": 1302,
+          "two_qubit_native": 1302,
+          "total_basic": 2807,
+          "total_native": 2807,
+          "depth": 481,
+          "basic_depth": 481
+        }
+      }
+    },
+    {
+      "name": "mqt__qwalk_33q",
+      "qubits": 33,
+      "init": {
+        "qubits": 33,
+        "t_count": 6432,
+        "two_qubit_basic": 4902,
+        "two_qubit_native": 4902,
+        "total_basic": 14517,
+        "total_native": 14517,
+        "depth": 11394
+      },
+      "results": {
+        "PyZX_FullReduce": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240090.808
+        },
+        "PyZX_Teleport": {
+          "ok": false,
+          "timeout": true,
+          "elapsed_ms": 240132.207
+        },
+        "QuiZX_BasicOpt": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 25434.675,
+          "t_count": 4736,
+          "two_qubit_basic": 12140,
+          "total_basic": 19181,
+          "depth": 14937
+        },
+        "TKET_FullPeephole": {
+          "ok": true,
+          "timeout": false,
+          "elapsed_ms": 114252.69912555814,
+          "qubits": 33,
+          "t_count": 4924,
+          "two_qubit_basic": 4890,
+          "two_qubit_native": 4890,
+          "total_basic": 11676,
+          "total_native": 11676,
+          "depth": 11224,
+          "basic_depth": 11224
+        }
+      }
+    }
+  ],
+  "meta": {
+    "tket_note": "TKET_FullPeephole updated from Exp 20 (allow_swaps=False, exact 1-/2-gate 1Q canonicalization, 12-worker compile-only 240 s cutoff)"
+  }
+}

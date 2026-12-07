@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "luwu"
+version = "2.0.0"
+description = "LuWu: An Efficient, Universal and Scalable Quantum Circuit Optimizer based on the ZX-Calculus."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [
+    { name = "Tao Zhang" },
+    { name = "Linghui Chen" },
+    { name = "Hui Zhai" },
+]
+keywords = ["quantum-computing", "quantum-circuit-optimizer", "zx-calculus", "circuit-optimization"]
+dependencies = [
+    "numpy>=1.24.0",
+    "pyzx>=0.10.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/ZhangTao1999/LuWu_Quantum_Compiler"
+Repository = "https://github.com/ZhangTao1999/LuWu_Quantum_Compiler"
+Paper = "https://arxiv.org/abs/2612.04231"
+
+[project.optional-dependencies]
+benchmarks = [
+    "qiskit>=1.4.5",
+    "pytket>=1.22.0",
+    "quizx>=0.3.0",
+]
+dev = [
+    "pytest>=7.0.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["luwu*", "benchmarks*"]
+
+[tool.setuptools.package-data]
+benchmarks = ["MANIFEST.json"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+filterwarnings = [
+    "ignore:The property .*Instruction\\.condition.*:DeprecationWarning",
+]

@@ -1,0 +1,3711 @@
+{
+  "meta": {
+    "experiment": "Experiment 16 Part A: PyZX teleport_reduce (NO basic_optimization) -> TKET FullPeepholeOptimise on Unseen-131",
+    "host": "Intel Xeon Platinum 8378HC",
+    "timeout_sec": 240.0,
+    "timestamp": "2026-12-03 20:06:11"
+  },
+  "circuits": [
+    {
+      "name": "feynman_hwb8",
+      "source": "orig98",
+      "suite": "ultra_real",
+      "family": "feynman_oracle",
+      "qubits": 12,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 12,
+        "t_count": 5887,
+        "two_qubit_basic": 7129,
+        "two_qubit_native": 7129,
+        "total_basic": 14856,
+        "total_native": 14856,
+        "depth": 8359
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240126.09480693936,
+        "error": "TIMEOUT (240s)"
+      }
+    },
+    {
+      "name": "feynman_gf2^32_mult",
+      "source": "orig98",
+      "suite": "ultra_real",
+      "family": "feynman_gf2",
+      "qubits": 97,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 97,
+        "t_count": 7168,
+        "two_qubit_basic": 6268,
+        "two_qubit_native": 6268,
+        "total_basic": 13562,
+        "total_native": 13562,
+        "depth": 1064
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240125.58766826987,
+        "error": "TIMEOUT (240s)"
+      }
+    },
+    {
+      "name": "feynman_mod_adder_1048576",
+      "source": "orig98",
+      "suite": "ultra_real",
+      "family": "feynman_arith",
+      "qubits": 58,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 58,
+        "t_count": 16660,
+        "two_qubit_basic": 14390,
+        "two_qubit_native": 14390,
+        "total_basic": 35990,
+        "total_native": 35990,
+        "depth": 20778
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240170.88912799954,
+        "error": "TIMEOUT (240s)"
+      }
+    },
+    {
+      "name": "feynman_gf2^64_mult",
+      "source": "orig98",
+      "suite": "ultra_real",
+      "family": "feynman_gf2",
+      "qubits": 193,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 193,
+        "t_count": 28672,
+        "two_qubit_basic": 24765,
+        "two_qubit_native": 24765,
+        "total_basic": 53691,
+        "total_native": 53691,
+        "depth": 2152
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240199.40588250756,
+        "error": "TIMEOUT (240s)"
+      }
+    },
+    {
+      "name": "feynman_hwb10",
+      "source": "orig98",
+      "suite": "ultra_real",
+      "family": "feynman_oracle",
+      "qubits": 16,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 16,
+        "t_count": 29939,
+        "two_qubit_basic": 35170,
+        "two_qubit_native": 35170,
+        "total_basic": 74534,
+        "total_native": 74534,
+        "depth": 39352
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240205.98199218512,
+        "error": "TIMEOUT (240s)"
+      }
+    },
+    {
+      "name": "feynman_gf2^128_mult",
+      "source": "orig98",
+      "suite": "ultra_real",
+      "family": "feynman_gf2",
+      "qubits": 385,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 385,
+        "t_count": 114688,
+        "two_qubit_basic": 98685,
+        "two_qubit_native": 98685,
+        "total_basic": 213883,
+        "total_native": 213883,
+        "depth": 4326
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240117.3046976328,
+        "error": "TIMEOUT (240s)"
+      }
+    },
+    {
+      "name": "qasmbench_ghz_n255",
+      "source": "orig98",
+      "suite": "ultra_real",
+      "family": "qasmbench_clifford",
+      "qubits": 255,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 255,
+        "t_count": 0,
+        "two_qubit_basic": 254,
+        "two_qubit_native": 254,
+        "total_basic": 255,
+        "total_native": 255,
+        "depth": 255
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 73.9288255572319,
+        "stage2_ms": 4375.756148248911,
+        "elapsed_ms": 4449.684973806143,
+        "qubits": 255,
+        "t_count": 0,
+        "two_qubit_basic": 254,
+        "two_qubit_native": 254,
+        "total_basic": 257,
+        "total_native": 257,
+        "depth": 257
+      }
+    },
+    {
+      "name": "qasmbench_cat_n260",
+      "source": "orig98",
+      "suite": "ultra_real",
+      "family": "qasmbench_clifford",
+      "qubits": 260,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 260,
+        "t_count": 0,
+        "two_qubit_basic": 259,
+        "two_qubit_native": 259,
+        "total_basic": 260,
+        "total_native": 260,
+        "depth": 260
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 76.36232301592827,
+        "stage2_ms": 4534.124605357647,
+        "elapsed_ms": 4610.486928373575,
+        "qubits": 260,
+        "t_count": 0,
+        "two_qubit_basic": 259,
+        "two_qubit_native": 259,
+        "total_basic": 262,
+        "total_native": 262,
+        "depth": 262
+      }
+    },
+    {
+      "name": "qasmbench_bv_n280",
+      "source": "orig98",
+      "suite": "ultra_real",
+      "family": "qasmbench_clifford",
+      "qubits": 280,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 280,
+        "t_count": 0,
+        "two_qubit_basic": 152,
+        "two_qubit_native": 152,
+        "total_basic": 712,
+        "total_native": 712,
+        "depth": 155
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 403.7060774862766,
+        "stage2_ms": 4884.253390133381,
+        "elapsed_ms": 5287.9594676196575,
+        "qubits": 280,
+        "t_count": 0,
+        "two_qubit_basic": 152,
+        "two_qubit_native": 152,
+        "total_basic": 763,
+        "total_native": 763,
+        "depth": 157
+      }
+    },
+    {
+      "name": "qasmbench_swap_test_n361",
+      "source": "orig98",
+      "suite": "ultra_real",
+      "family": "qasmbench_algo",
+      "qubits": 361,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 361,
+        "t_count": 1620,
+        "two_qubit_basic": 1440,
+        "two_qubit_native": 1440,
+        "total_basic": 3422,
+        "total_native": 3422,
+        "depth": 1446
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240124.0470930934,
+        "error": "TIMEOUT (240s)"
+      }
+    },
+    {
+      "name": "qasmbench_wstate_n380",
+      "source": "orig98",
+      "suite": "ultra_real",
+      "family": "qasmbench_state",
+      "qubits": 380,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 380,
+        "t_count": 758,
+        "two_qubit_basic": 758,
+        "two_qubit_native": 758,
+        "total_basic": 3033,
+        "total_native": 3033,
+        "depth": 1520
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 1886.7077752947807,
+        "stage2_ms": 20466.922283172607,
+        "elapsed_ms": 22353.630058467388,
+        "qubits": 380,
+        "t_count": 758,
+        "two_qubit_basic": 758,
+        "two_qubit_native": 758,
+        "total_basic": 3414,
+        "total_native": 3414,
+        "depth": 1143
+      }
+    },
+    {
+      "name": "qasmbench_ising_n420",
+      "source": "orig98",
+      "suite": "ultra_real",
+      "family": "qasmbench_sim",
+      "qubits": 420,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 420,
+        "t_count": 1676,
+        "two_qubit_basic": 838,
+        "two_qubit_native": 838,
+        "total_basic": 4614,
+        "total_native": 4614,
+        "depth": 15
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 4751.758128404617,
+        "stage2_ms": 11338.263023644686,
+        "elapsed_ms": 16090.021152049303,
+        "qubits": 420,
+        "t_count": 839,
+        "two_qubit_basic": 838,
+        "two_qubit_native": 838,
+        "total_basic": 2517,
+        "total_native": 2517,
+        "depth": 9
+      }
+    },
+    {
+      "name": "qasmbench_adder_n433",
+      "source": "orig98",
+      "suite": "ultra_real",
+      "family": "qasmbench_arith",
+      "qubits": 433,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 433,
+        "t_count": 2688,
+        "two_qubit_basic": 3120,
+        "two_qubit_native": 3120,
+        "total_basic": 6769,
+        "total_native": 6769,
+        "depth": 2214
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 22325.117461383343,
+        "stage2_ms": 41480.705078691244,
+        "elapsed_ms": 63805.82254007459,
+        "qubits": 433,
+        "t_count": 1536,
+        "two_qubit_basic": 2352,
+        "two_qubit_native": 2352,
+        "total_basic": 7302,
+        "total_native": 7302,
+        "depth": 2748
+      }
+    },
+    {
+      "name": "qasmbench_qft_n160",
+      "source": "orig98",
+      "suite": "ultra_real",
+      "family": "qasmbench_qft",
+      "qubits": 160,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 160,
+        "t_count": 8550,
+        "two_qubit_basic": 25440,
+        "two_qubit_native": 25440,
+        "total_basic": 63760,
+        "total_native": 63760,
+        "depth": 1269
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240198.8345310092,
+        "error": "TIMEOUT (240s)"
+      }
+    },
+    {
+      "name": "qasmbench_QAOA_3SAT_N1000",
+      "source": "orig98",
+      "suite": "ultra_real",
+      "family": "qasmbench_qaoa",
+      "qubits": 1000,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 1000,
+        "t_count": 28997,
+        "two_qubit_basic": 23974,
+        "two_qubit_native": 23974,
+        "total_basic": 66137,
+        "total_native": 66137,
+        "depth": 314
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240203.64978164434,
+        "error": "TIMEOUT (240s)"
+      }
+    },
+    {
+      "name": "cuccaro_128 (258q)",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_adder",
+      "qubits": 258,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 258,
+        "t_count": 1792,
+        "two_qubit_basic": 2049,
+        "two_qubit_native": 2049,
+        "total_basic": 4353,
+        "total_native": 4353,
+        "depth": 3074
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 9404.681961983442,
+        "stage2_ms": 20929.974775761366,
+        "elapsed_ms": 30334.65673774481,
+        "qubits": 258,
+        "t_count": 1024,
+        "two_qubit_basic": 1537,
+        "two_qubit_native": 1537,
+        "total_basic": 4795,
+        "total_native": 4795,
+        "depth": 3711
+      }
+    },
+    {
+      "name": "cuccaro_256 (514q)",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_adder",
+      "qubits": 514,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 514,
+        "t_count": 3584,
+        "two_qubit_basic": 4097,
+        "two_qubit_native": 4097,
+        "total_basic": 8705,
+        "total_native": 8705,
+        "depth": 6146
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 30595.666609704494,
+        "stage2_ms": 56718.95710006356,
+        "elapsed_ms": 87314.62370976806,
+        "qubits": 514,
+        "t_count": 2048,
+        "two_qubit_basic": 3073,
+        "two_qubit_native": 3073,
+        "total_basic": 9599,
+        "total_native": 9599,
+        "depth": 7423
+      }
+    },
+    {
+      "name": "cuccaro_512 (1026q)",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_adder",
+      "qubits": 1026,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 1026,
+        "t_count": 7168,
+        "two_qubit_basic": 8193,
+        "two_qubit_native": 8193,
+        "total_basic": 17409,
+        "total_native": 17409,
+        "depth": 12290
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240040.01891240478,
+        "error": "TIMEOUT (240s)"
+      }
+    },
+    {
+      "name": "cuccaro_1000 (2002q)",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_adder",
+      "qubits": 2002,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 2002,
+        "t_count": 14000,
+        "two_qubit_basic": 16001,
+        "two_qubit_native": 16001,
+        "total_basic": 34001,
+        "total_native": 34001,
+        "depth": 24002
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240170.73575779796,
+        "error": "TIMEOUT (240s)"
+      }
+    },
+    {
+      "name": "tof_128 (255q)",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_toffoli",
+      "qubits": 255,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 255,
+        "t_count": 1771,
+        "two_qubit_basic": 1518,
+        "two_qubit_native": 1518,
+        "total_basic": 3795,
+        "total_native": 3795,
+        "depth": 2531
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 7062.045127153397,
+        "stage2_ms": 18055.968575179577,
+        "elapsed_ms": 25118.013702332973,
+        "qubits": 255,
+        "t_count": 1015,
+        "two_qubit_basic": 1140,
+        "two_qubit_native": 1140,
+        "total_basic": 3442,
+        "total_native": 3442,
+        "depth": 2139
+      }
+    },
+    {
+      "name": "tof_256 (511q)",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_toffoli",
+      "qubits": 511,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 511,
+        "t_count": 3563,
+        "two_qubit_basic": 3054,
+        "two_qubit_native": 3054,
+        "total_basic": 7635,
+        "total_native": 7635,
+        "depth": 5091
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 22505.842346698046,
+        "stage2_ms": 39202.18240469694,
+        "elapsed_ms": 61708.02475139499,
+        "qubits": 511,
+        "t_count": 2039,
+        "two_qubit_basic": 2292,
+        "two_qubit_native": 2292,
+        "total_basic": 6840,
+        "total_native": 6840,
+        "depth": 4315
+      }
+    },
+    {
+      "name": "tof_512 (1023q)",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_toffoli",
+      "qubits": 1023,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 1023,
+        "t_count": 7147,
+        "two_qubit_basic": 6126,
+        "two_qubit_native": 6126,
+        "total_basic": 15315,
+        "total_native": 15315,
+        "depth": 10211
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240127.02069059014,
+        "error": "TIMEOUT (240s)"
+      }
+    },
+    {
+      "name": "tof_1000 (1999q)",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_toffoli",
+      "qubits": 1999,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 1999,
+        "t_count": 13979,
+        "two_qubit_basic": 11982,
+        "two_qubit_native": 11982,
+        "total_basic": 29955,
+        "total_native": 29955,
+        "depth": 19971
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240129.72932308912,
+        "error": "TIMEOUT (240s)"
+      }
+    },
+    {
+      "name": "trotter_250q_s2",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_trotter",
+      "qubits": 250,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 250,
+        "t_count": 1492,
+        "two_qubit_basic": 3976,
+        "two_qubit_native": 3976,
+        "total_basic": 8452,
+        "total_native": 8452,
+        "depth": 2039
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 37720.76581418514,
+        "stage2_ms": 63757.78181105852,
+        "elapsed_ms": 101478.54762524366,
+        "qubits": 250,
+        "t_count": 1492,
+        "two_qubit_basic": 1989,
+        "two_qubit_native": 1989,
+        "total_basic": 8939,
+        "total_native": 8939,
+        "depth": 1535
+      }
+    },
+    {
+      "name": "trotter_500q_s2",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_trotter",
+      "qubits": 500,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 500,
+        "t_count": 2992,
+        "two_qubit_basic": 7976,
+        "two_qubit_native": 7976,
+        "total_basic": 16952,
+        "total_native": 16952,
+        "depth": 4039
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240033.87544676661,
+        "error": "TIMEOUT (240s)"
+      }
+    },
+    {
+      "name": "trotter_1000q_s2",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_trotter",
+      "qubits": 1000,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 1000,
+        "t_count": 5992,
+        "two_qubit_basic": 15976,
+        "two_qubit_native": 15976,
+        "total_basic": 33952,
+        "total_native": 33952,
+        "depth": 8039
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240175.70267617702,
+        "error": "TIMEOUT (240s)"
+      }
+    },
+    {
+      "name": "trotter_2000q_s2",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_trotter",
+      "qubits": 2000,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 2000,
+        "t_count": 11992,
+        "two_qubit_basic": 31976,
+        "two_qubit_native": 31976,
+        "total_basic": 67952,
+        "total_native": 67952,
+        "depth": 16039
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240191.43517687917,
+        "error": "TIMEOUT (240s)"
+      }
+    },
+    {
+      "name": "aqft_256",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_aqft",
+      "qubits": 256,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 256,
+        "t_count": 5292,
+        "two_qubit_basic": 3912,
+        "two_qubit_native": 3912,
+        "total_basic": 9460,
+        "total_native": 9460,
+        "depth": 2041
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 157812.3918734491,
+        "stage2_ms": 49605.73133081198,
+        "elapsed_ms": 207418.12320426106,
+        "qubits": 256,
+        "t_count": 1776,
+        "two_qubit_basic": 3912,
+        "two_qubit_native": 3656,
+        "total_basic": 6702,
+        "total_native": 6446,
+        "depth": 1823
+      }
+    },
+    {
+      "name": "aqft_512",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_aqft",
+      "qubits": 512,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 512,
+        "t_count": 12180,
+        "two_qubit_basic": 8888,
+        "two_qubit_native": 8888,
+        "total_basic": 21580,
+        "total_native": 21580,
+        "depth": 4089
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240128.13575565815,
+        "error": "TIMEOUT (240s)"
+      }
+    },
+    {
+      "name": "aqft_1024",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_aqft",
+      "qubits": 1024,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 1024,
+        "t_count": 27513,
+        "two_qubit_basic": 19878,
+        "two_qubit_native": 19878,
+        "total_basic": 48415,
+        "total_native": 48415,
+        "depth": 8185
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240182.91383609176,
+        "error": "TIMEOUT (240s)"
+      }
+    },
+    {
+      "name": "aqft_2048",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_aqft",
+      "qubits": 2048,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 2048,
+        "t_count": 61275,
+        "two_qubit_basic": 43922,
+        "two_qubit_native": 43922,
+        "total_basic": 107245,
+        "total_native": 107245,
+        "depth": 16377
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240211.1298441887,
+        "error": "TIMEOUT (240s)"
+      }
+    },
+    {
+      "name": "qaoa_256q_p2",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_qaoa",
+      "qubits": 256,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 256,
+        "t_count": 1280,
+        "two_qubit_basic": 1536,
+        "two_qubit_native": 1536,
+        "total_basic": 3072,
+        "total_native": 3072,
+        "depth": 1545
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240121.6918565333,
+        "error": "TIMEOUT (240s)"
+      }
+    },
+    {
+      "name": "qaoa_512q_p2",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_qaoa",
+      "qubits": 512,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 512,
+        "t_count": 2560,
+        "two_qubit_basic": 3072,
+        "two_qubit_native": 3072,
+        "total_basic": 6144,
+        "total_native": 6144,
+        "depth": 3081
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240124.6871203184,
+        "error": "TIMEOUT (240s)"
+      }
+    },
+    {
+      "name": "qaoa_1000q_p2",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_qaoa",
+      "qubits": 1000,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 1000,
+        "t_count": 5000,
+        "two_qubit_basic": 6000,
+        "two_qubit_native": 6000,
+        "total_basic": 12000,
+        "total_native": 12000,
+        "depth": 6009
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240138.78202065825,
+        "error": "TIMEOUT (240s)"
+      }
+    },
+    {
+      "name": "qaoa_2000q_p2",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_qaoa",
+      "qubits": 2000,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 2000,
+        "t_count": 10000,
+        "two_qubit_basic": 12000,
+        "two_qubit_native": 12000,
+        "total_basic": 24000,
+        "total_native": 24000,
+        "depth": 12009
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240166.69515147805,
+        "error": "TIMEOUT (240s)"
+      }
+    },
+    {
+      "name": "bv_512",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_clifford",
+      "qubits": 512,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 512,
+        "t_count": 0,
+        "two_qubit_basic": 766,
+        "two_qubit_native": 766,
+        "total_basic": 1790,
+        "total_native": 1790,
+        "depth": 769
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 2022.506196051836,
+        "stage2_ms": 9359.226629137993,
+        "elapsed_ms": 11381.732825189829,
+        "qubits": 512,
+        "t_count": 0,
+        "two_qubit_basic": 256,
+        "two_qubit_native": 256,
+        "total_basic": 1283,
+        "total_native": 1283,
+        "depth": 261
+      }
+    },
+    {
+      "name": "bv_1024",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_clifford",
+      "qubits": 1024,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 1024,
+        "t_count": 0,
+        "two_qubit_basic": 1534,
+        "two_qubit_native": 1534,
+        "total_basic": 3582,
+        "total_native": 3582,
+        "depth": 1537
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 7541.429683566093,
+        "stage2_ms": 38425.98460242152,
+        "elapsed_ms": 45967.414285987616,
+        "qubits": 1024,
+        "t_count": 0,
+        "two_qubit_basic": 512,
+        "two_qubit_native": 512,
+        "total_basic": 2563,
+        "total_native": 2563,
+        "depth": 517
+      }
+    },
+    {
+      "name": "graphstate_1000",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_clifford",
+      "qubits": 1000,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 1000,
+        "t_count": 0,
+        "two_qubit_basic": 1250,
+        "two_qubit_native": 1250,
+        "total_basic": 4750,
+        "total_native": 4750,
+        "depth": 2004
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 6553.055178374052,
+        "stage2_ms": 41390.488013625145,
+        "elapsed_ms": 47943.5431919992,
+        "qubits": 1000,
+        "t_count": 0,
+        "two_qubit_basic": 1250,
+        "two_qubit_native": 1250,
+        "total_basic": 5504,
+        "total_native": 5504,
+        "depth": 3756
+      }
+    },
+    {
+      "name": "ghz_2000",
+      "source": "orig98",
+      "suite": "ultra_scale",
+      "family": "scaling_clifford",
+      "qubits": 2000,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 2000,
+        "t_count": 0,
+        "two_qubit_basic": 1999,
+        "two_qubit_native": 1999,
+        "total_basic": 5998,
+        "total_native": 5998,
+        "depth": 3999
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 10916.530545800924,
+        "stage2_ms": 87877.81416997313,
+        "elapsed_ms": 98794.34471577406,
+        "qubits": 2000,
+        "t_count": 0,
+        "two_qubit_basic": 1999,
+        "two_qubit_native": 1999,
+        "total_basic": 13994,
+        "total_native": 13994,
+        "depth": 2005
+      }
+    },
+    {
+      "name": "csum_mux_9_corrected",
+      "source": "orig98",
+      "suite": "ind_nam",
+      "family": "adder_alu",
+      "qubits": 30,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 30,
+        "t_count": 196,
+        "two_qubit_basic": 168,
+        "two_qubit_native": 168,
+        "total_basic": 448,
+        "total_native": 448,
+        "depth": 60
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 465.77031910419464,
+        "stage2_ms": 1660.9588526189327,
+        "elapsed_ms": 2126.7291717231274,
+        "qubits": 30,
+        "t_count": 84,
+        "two_qubit_basic": 168,
+        "two_qubit_native": 168,
+        "total_basic": 373,
+        "total_native": 373,
+        "depth": 60
+      }
+    },
+    {
+      "name": "qcla_adder_10",
+      "source": "orig98",
+      "suite": "ind_nam",
+      "family": "adder_alu",
+      "qubits": 36,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 36,
+        "t_count": 238,
+        "two_qubit_basic": 233,
+        "two_qubit_native": 233,
+        "total_basic": 521,
+        "total_native": 521,
+        "depth": 78
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 678.3232279121876,
+        "stage2_ms": 2438.1103441119194,
+        "elapsed_ms": 3116.433572024107,
+        "qubits": 36,
+        "t_count": 162,
+        "two_qubit_basic": 190,
+        "two_qubit_native": 190,
+        "total_basic": 496,
+        "total_native": 496,
+        "depth": 74
+      }
+    },
+    {
+      "name": "gf2^10_mult",
+      "source": "orig98",
+      "suite": "ind_nam",
+      "family": "gf2_mult",
+      "qubits": 30,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 30,
+        "t_count": 700,
+        "two_qubit_basic": 609,
+        "two_qubit_native": 609,
+        "total_basic": 1509,
+        "total_native": 1509,
+        "depth": 341
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 12129.53419238329,
+        "stage2_ms": 6677.002888172865,
+        "elapsed_ms": 18806.537080556154,
+        "qubits": 30,
+        "t_count": 410,
+        "two_qubit_basic": 609,
+        "two_qubit_native": 609,
+        "total_basic": 1216,
+        "total_native": 1216,
+        "depth": 316
+      }
+    },
+    {
+      "name": "gf2^16_mult",
+      "source": "orig98",
+      "suite": "ind_nam",
+      "family": "gf2_mult",
+      "qubits": 48,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 48,
+        "t_count": 1792,
+        "two_qubit_basic": 1581,
+        "two_qubit_native": 1581,
+        "total_basic": 3885,
+        "total_native": 3885,
+        "depth": 578
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 90851.50133445859,
+        "stage2_ms": 16415.551889687777,
+        "elapsed_ms": 107267.05322414637,
+        "qubits": 48,
+        "t_count": 1040,
+        "two_qubit_basic": 1581,
+        "two_qubit_native": 1581,
+        "total_basic": 3027,
+        "total_native": 3027,
+        "depth": 535
+      }
+    },
+    {
+      "name": "QFT32",
+      "source": "orig98",
+      "suite": "ind_nam",
+      "family": "oracle_arith",
+      "qubits": 32,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 32,
+        "t_count": 918,
+        "two_qubit_basic": 612,
+        "two_qubit_native": 612,
+        "total_basic": 1562,
+        "total_native": 1562,
+        "depth": 246
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 4369.5003762841225,
+        "stage2_ms": 7554.960060864687,
+        "elapsed_ms": 11924.46043714881,
+        "qubits": 32,
+        "t_count": 368,
+        "two_qubit_basic": 612,
+        "two_qubit_native": 612,
+        "total_basic": 1045,
+        "total_native": 1045,
+        "depth": 204
+      }
+    },
+    {
+      "name": "Adder16",
+      "source": "orig98",
+      "suite": "ind_nam",
+      "family": "oracle_arith",
+      "qubits": 47,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 47,
+        "t_count": 602,
+        "two_qubit_basic": 547,
+        "two_qubit_native": 547,
+        "total_basic": 1437,
+        "total_native": 1437,
+        "depth": 752
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 2050.249334424734,
+        "stage2_ms": 6019.3483754992485,
+        "elapsed_ms": 8069.597709923983,
+        "qubits": 47,
+        "t_count": 120,
+        "two_qubit_basic": 347,
+        "two_qubit_native": 347,
+        "total_basic": 957,
+        "total_native": 957,
+        "depth": 605
+      }
+    },
+    {
+      "name": "Adder32",
+      "source": "orig98",
+      "suite": "ind_nam",
+      "family": "oracle_arith",
+      "qubits": 95,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 95,
+        "t_count": 1274,
+        "two_qubit_basic": 1155,
+        "two_qubit_native": 1155,
+        "total_basic": 3037,
+        "total_native": 3037,
+        "depth": 1584
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 7042.46012866497,
+        "stage2_ms": 12306.853540241718,
+        "elapsed_ms": 19349.31366890669,
+        "qubits": 95,
+        "t_count": 248,
+        "two_qubit_basic": 711,
+        "two_qubit_native": 711,
+        "total_basic": 2010,
+        "total_native": 2010,
+        "depth": 1284
+      }
+    },
+    {
+      "name": "Adder64",
+      "source": "orig98",
+      "suite": "ind_nam",
+      "family": "oracle_arith",
+      "qubits": 191,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 191,
+        "t_count": 2618,
+        "two_qubit_basic": 2371,
+        "two_qubit_native": 2371,
+        "total_basic": 6237,
+        "total_native": 6237,
+        "depth": 3248
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 23165.302511304617,
+        "stage2_ms": 31245.962388813496,
+        "elapsed_ms": 54411.26490011811,
+        "qubits": 191,
+        "t_count": 504,
+        "two_qubit_basic": 1471,
+        "two_qubit_native": 1471,
+        "total_basic": 4139,
+        "total_native": 4139,
+        "depth": 2604
+      }
+    },
+    {
+      "name": "QFTAdd16",
+      "source": "orig98",
+      "suite": "ind_nam",
+      "family": "oracle_arith",
+      "qubits": 32,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 32,
+        "t_count": 1026,
+        "two_qubit_basic": 716,
+        "two_qubit_native": 716,
+        "total_basic": 1822,
+        "total_native": 1822,
+        "depth": 291
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 3409.08532589674,
+        "stage2_ms": 8677.528504282236,
+        "elapsed_ms": 12086.613830178976,
+        "qubits": 32,
+        "t_count": 402,
+        "two_qubit_basic": 700,
+        "two_qubit_native": 700,
+        "total_basic": 1275,
+        "total_native": 1275,
+        "depth": 245
+      }
+    },
+    {
+      "name": "QFTAdd32",
+      "source": "orig98",
+      "suite": "ind_nam",
+      "family": "oracle_arith",
+      "qubits": 64,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 64,
+        "t_count": 2754,
+        "two_qubit_basic": 1900,
+        "two_qubit_native": 1900,
+        "total_basic": 4814,
+        "total_native": 4814,
+        "depth": 547
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 18348.293717950583,
+        "stage2_ms": 25376.773454248905,
+        "elapsed_ms": 43725.06717219949,
+        "qubits": 64,
+        "t_count": 1042,
+        "two_qubit_basic": 1868,
+        "two_qubit_native": 1868,
+        "total_basic": 3251,
+        "total_native": 3251,
+        "depth": 455
+      }
+    },
+    {
+      "name": "qft_32",
+      "source": "orig98",
+      "suite": "ind_mqt",
+      "family": "qft",
+      "qubits": 32,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 32,
+        "t_count": 1488,
+        "two_qubit_basic": 1040,
+        "two_qubit_native": 1040,
+        "total_basic": 2560,
+        "total_native": 2560,
+        "depth": 249
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 7575.912158936262,
+        "stage2_ms": 12937.283266335726,
+        "elapsed_ms": 20513.195425271988,
+        "qubits": 32,
+        "t_count": 554,
+        "two_qubit_basic": 1040,
+        "two_qubit_native": 1008,
+        "total_basic": 1672,
+        "total_native": 1640,
+        "depth": 203
+      }
+    },
+    {
+      "name": "qaoa_48q_p2",
+      "source": "orig98",
+      "suite": "ind_mqt",
+      "family": "qaoa",
+      "qubits": 48,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 48,
+        "t_count": 240,
+        "two_qubit_basic": 288,
+        "two_qubit_native": 288,
+        "total_basic": 576,
+        "total_native": 576,
+        "depth": 297
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 766.3635574281216,
+        "stage2_ms": 3943.8382983207703,
+        "elapsed_ms": 4710.201855748892,
+        "qubits": 48,
+        "t_count": 240,
+        "two_qubit_basic": 288,
+        "two_qubit_native": 288,
+        "total_basic": 672,
+        "total_native": 672,
+        "depth": 301
+      }
+    },
+    {
+      "name": "qaoa_80q_p2",
+      "source": "orig98",
+      "suite": "ind_mqt",
+      "family": "qaoa",
+      "qubits": 80,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 80,
+        "t_count": 400,
+        "two_qubit_basic": 480,
+        "two_qubit_native": 480,
+        "total_basic": 960,
+        "total_native": 960,
+        "depth": 489
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 3687.486071139574,
+        "stage2_ms": 6970.767289400101,
+        "elapsed_ms": 10658.253360539675,
+        "qubits": 80,
+        "t_count": 400,
+        "two_qubit_basic": 480,
+        "two_qubit_native": 480,
+        "total_basic": 1120,
+        "total_native": 1120,
+        "depth": 493
+      }
+    },
+    {
+      "name": "qaoa_100q_p2",
+      "source": "orig98",
+      "suite": "ind_mqt",
+      "family": "qaoa",
+      "qubits": 100,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 100,
+        "t_count": 500,
+        "two_qubit_basic": 600,
+        "two_qubit_native": 600,
+        "total_basic": 1200,
+        "total_native": 1200,
+        "depth": 609
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 8379.736490547657,
+        "stage2_ms": 8794.20268163085,
+        "elapsed_ms": 17173.939172178507,
+        "qubits": 100,
+        "t_count": 500,
+        "two_qubit_basic": 600,
+        "two_qubit_native": 600,
+        "total_basic": 1400,
+        "total_native": 1400,
+        "depth": 613
+      }
+    },
+    {
+      "name": "trotter_48q_s2",
+      "source": "orig98",
+      "suite": "ind_mqt",
+      "family": "trotter",
+      "qubits": 48,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 48,
+        "t_count": 280,
+        "two_qubit_basic": 744,
+        "two_qubit_native": 744,
+        "total_basic": 1584,
+        "total_native": 1584,
+        "depth": 423
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 2171.115592122078,
+        "stage2_ms": 8413.643516600132,
+        "elapsed_ms": 10584.75910872221,
+        "qubits": 48,
+        "t_count": 280,
+        "two_qubit_basic": 373,
+        "two_qubit_native": 373,
+        "total_basic": 1667,
+        "total_native": 1667,
+        "depth": 323
+      }
+    },
+    {
+      "name": "trotter_80q_s2",
+      "source": "orig98",
+      "suite": "ind_mqt",
+      "family": "trotter",
+      "qubits": 80,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 80,
+        "t_count": 472,
+        "two_qubit_basic": 1256,
+        "two_qubit_native": 1256,
+        "total_basic": 2672,
+        "total_native": 2672,
+        "depth": 679
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 3806.642346084118,
+        "stage2_ms": 15183.727130293846,
+        "elapsed_ms": 18990.369476377964,
+        "qubits": 80,
+        "t_count": 472,
+        "two_qubit_basic": 629,
+        "two_qubit_native": 629,
+        "total_basic": 2819,
+        "total_native": 2819,
+        "depth": 515
+      }
+    },
+    {
+      "name": "trotter_100q_s2",
+      "source": "orig98",
+      "suite": "ind_mqt",
+      "family": "trotter",
+      "qubits": 100,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 100,
+        "t_count": 592,
+        "two_qubit_basic": 1576,
+        "two_qubit_native": 1576,
+        "total_basic": 3352,
+        "total_native": 3352,
+        "depth": 839
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 8543.068490922451,
+        "stage2_ms": 19924.266681075096,
+        "elapsed_ms": 28467.335171997547,
+        "qubits": 100,
+        "t_count": 592,
+        "two_qubit_basic": 789,
+        "two_qubit_native": 789,
+        "total_basic": 3539,
+        "total_native": 3539,
+        "depth": 635
+      }
+    },
+    {
+      "name": "cuccaro_adder_16 (34q)",
+      "source": "orig98",
+      "suite": "ind_mqt",
+      "family": "adder",
+      "qubits": 34,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 34,
+        "t_count": 224,
+        "two_qubit_basic": 257,
+        "two_qubit_native": 257,
+        "total_basic": 545,
+        "total_native": 545,
+        "depth": 386
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 373.6491836607456,
+        "stage2_ms": 2108.497738838196,
+        "elapsed_ms": 2482.1469224989414,
+        "qubits": 34,
+        "t_count": 128,
+        "two_qubit_basic": 193,
+        "two_qubit_native": 193,
+        "total_basic": 597,
+        "total_native": 597,
+        "depth": 463
+      }
+    },
+    {
+      "name": "cuccaro_adder_32 (66q)",
+      "source": "orig98",
+      "suite": "ind_mqt",
+      "family": "adder",
+      "qubits": 66,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 66,
+        "t_count": 448,
+        "two_qubit_basic": 513,
+        "two_qubit_native": 513,
+        "total_basic": 1089,
+        "total_native": 1089,
+        "depth": 770
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 1075.0468261539936,
+        "stage2_ms": 4444.478273391724,
+        "elapsed_ms": 5519.525099545717,
+        "qubits": 66,
+        "t_count": 256,
+        "two_qubit_basic": 385,
+        "two_qubit_native": 385,
+        "total_basic": 1197,
+        "total_native": 1197,
+        "depth": 927
+      }
+    },
+    {
+      "name": "cuccaro_adder_50 (102q)",
+      "source": "orig98",
+      "suite": "ind_mqt",
+      "family": "adder",
+      "qubits": 102,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 102,
+        "t_count": 700,
+        "two_qubit_basic": 801,
+        "two_qubit_native": 801,
+        "total_basic": 1701,
+        "total_native": 1701,
+        "depth": 1202
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 2330.143328756094,
+        "stage2_ms": 6993.834804743528,
+        "elapsed_ms": 9323.978133499622,
+        "qubits": 102,
+        "t_count": 400,
+        "two_qubit_basic": 601,
+        "two_qubit_native": 601,
+        "total_basic": 1869,
+        "total_native": 1869,
+        "depth": 1450
+      }
+    },
+    {
+      "name": "tof_20 (39q)",
+      "source": "orig98",
+      "suite": "ind_mqt",
+      "family": "toffoli",
+      "qubits": 39,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 39,
+        "t_count": 259,
+        "two_qubit_basic": 222,
+        "two_qubit_native": 222,
+        "total_basic": 555,
+        "total_native": 555,
+        "depth": 371
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 363.7823350727558,
+        "stage2_ms": 1851.8576137721539,
+        "elapsed_ms": 2215.6399488449097,
+        "qubits": 39,
+        "t_count": 151,
+        "two_qubit_basic": 168,
+        "two_qubit_native": 168,
+        "total_basic": 506,
+        "total_native": 506,
+        "depth": 320
+      }
+    },
+    {
+      "name": "tof_35 (69q)",
+      "source": "orig98",
+      "suite": "ind_mqt",
+      "family": "toffoli",
+      "qubits": 69,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 69,
+        "t_count": 469,
+        "two_qubit_basic": 402,
+        "two_qubit_native": 402,
+        "total_basic": 1005,
+        "total_native": 1005,
+        "depth": 671
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 943.7106028199196,
+        "stage2_ms": 3701.7062194645405,
+        "elapsed_ms": 4645.41682228446,
+        "qubits": 69,
+        "t_count": 271,
+        "two_qubit_basic": 303,
+        "two_qubit_native": 303,
+        "total_basic": 909,
+        "total_native": 909,
+        "depth": 577
+      }
+    },
+    {
+      "name": "tof_50 (99q)",
+      "source": "orig98",
+      "suite": "ind_mqt",
+      "family": "toffoli",
+      "qubits": 99,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 99,
+        "t_count": 679,
+        "two_qubit_basic": 582,
+        "two_qubit_native": 582,
+        "total_basic": 1455,
+        "total_native": 1455,
+        "depth": 971
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 1756.276898086071,
+        "stage2_ms": 5509.217068552971,
+        "elapsed_ms": 7265.493966639042,
+        "qubits": 99,
+        "t_count": 391,
+        "two_qubit_basic": 438,
+        "two_qubit_native": 438,
+        "total_basic": 1340,
+        "total_native": 1340,
+        "depth": 827
+      }
+    },
+    {
+      "name": "bv_64",
+      "source": "orig98",
+      "suite": "ind_mqt",
+      "family": "oracle",
+      "qubits": 64,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 64,
+        "t_count": 0,
+        "two_qubit_basic": 94,
+        "two_qubit_native": 94,
+        "total_basic": 222,
+        "total_native": 222,
+        "depth": 97
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 49.948107451200485,
+        "stage2_ms": 921.2870709598064,
+        "elapsed_ms": 971.2351784110069,
+        "qubits": 64,
+        "t_count": 0,
+        "two_qubit_basic": 32,
+        "two_qubit_native": 32,
+        "total_basic": 163,
+        "total_native": 163,
+        "depth": 37
+      }
+    },
+    {
+      "name": "dj_64",
+      "source": "orig98",
+      "suite": "ind_mqt",
+      "family": "oracle",
+      "qubits": 64,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 64,
+        "t_count": 0,
+        "two_qubit_basic": 63,
+        "two_qubit_native": 63,
+        "total_basic": 255,
+        "total_native": 255,
+        "depth": 67
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 123.46156686544418,
+        "stage2_ms": 1902.6345424354076,
+        "elapsed_ms": 2026.0961093008518,
+        "qubits": 64,
+        "t_count": 0,
+        "two_qubit_basic": 63,
+        "two_qubit_native": 63,
+        "total_basic": 318,
+        "total_native": 318,
+        "depth": 68
+      }
+    },
+    {
+      "name": "graphstate_64",
+      "source": "orig98",
+      "suite": "ind_mqt",
+      "family": "state_prep",
+      "qubits": 64,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 64,
+        "t_count": 0,
+        "two_qubit_basic": 80,
+        "two_qubit_native": 80,
+        "total_basic": 304,
+        "total_native": 304,
+        "depth": 132
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 58.06223303079605,
+        "stage2_ms": 1716.2642180919647,
+        "elapsed_ms": 1774.3264511227608,
+        "qubits": 64,
+        "t_count": 0,
+        "two_qubit_basic": 80,
+        "two_qubit_native": 80,
+        "total_basic": 356,
+        "total_native": 356,
+        "depth": 246
+      }
+    },
+    {
+      "name": "ghz_100",
+      "source": "orig98",
+      "suite": "ind_mqt",
+      "family": "state_prep",
+      "qubits": 100,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 100,
+        "t_count": 0,
+        "two_qubit_basic": 99,
+        "two_qubit_native": 99,
+        "total_basic": 298,
+        "total_native": 298,
+        "depth": 199
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 64.63350355625153,
+        "stage2_ms": 2528.858181089163,
+        "elapsed_ms": 2593.4916846454144,
+        "qubits": 100,
+        "t_count": 0,
+        "two_qubit_basic": 99,
+        "two_qubit_native": 99,
+        "total_basic": 694,
+        "total_native": 694,
+        "depth": 105
+      }
+    },
+    {
+      "name": "qbl__multiplier_n400",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 400,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 400,
+        "t_count": 222320,
+        "two_qubit_basic": 216000,
+        "two_qubit_native": 216000,
+        "total_basic": 501877,
+        "total_native": 501877,
+        "depth": 197315
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240237.8534115851,
+        "error": "TIMEOUT (240s)"
+      }
+    },
+    {
+      "name": "mqt__graphstate_42q",
+      "source": "114new",
+      "suite": "pub_scout5",
+      "family": "mqt",
+      "qubits": 42,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 42,
+        "t_count": 0,
+        "two_qubit_basic": 42,
+        "two_qubit_native": 42,
+        "total_basic": 84,
+        "total_native": 84,
+        "depth": 7
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 17.602000385522842,
+        "stage2_ms": 1119.7512969374657,
+        "elapsed_ms": 1137.3532973229885,
+        "qubits": 42,
+        "t_count": 0,
+        "two_qubit_basic": 42,
+        "two_qubit_native": 42,
+        "total_basic": 256,
+        "total_native": 256,
+        "depth": 17
+      }
+    },
+    {
+      "name": "voqc__Adder2048",
+      "source": "114new",
+      "suite": "pub_scout2",
+      "family": "voqc",
+      "qubits": 6143,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 6143,
+        "t_count": 85946,
+        "two_qubit_basic": 77763,
+        "two_qubit_native": 77763,
+        "total_basic": 204637,
+        "total_native": 204637,
+        "depth": 106416
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240239.46402966976,
+        "error": "TIMEOUT (240s)"
+      }
+    },
+    {
+      "name": "voqc__Adder1024",
+      "source": "114new",
+      "suite": "pub_scout2",
+      "family": "voqc",
+      "qubits": 3071,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 3071,
+        "t_count": 42938,
+        "two_qubit_basic": 38851,
+        "two_qubit_native": 38851,
+        "total_basic": 102237,
+        "total_native": 102237,
+        "depth": 53168
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240192.65664741397,
+        "error": "TIMEOUT (240s)"
+      }
+    },
+    {
+      "name": "qbl__multiplier_n45",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 45,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 45,
+        "t_count": 2646,
+        "two_qubit_basic": 2574,
+        "two_qubit_native": 2574,
+        "total_basic": 5981,
+        "total_native": 5981,
+        "depth": 2397
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 45237.84001544118,
+        "stage2_ms": 25782.069638371468,
+        "elapsed_ms": 71019.90965381265,
+        "qubits": 45,
+        "t_count": 642,
+        "two_qubit_basic": 1297,
+        "two_qubit_native": 1289,
+        "total_basic": 3255,
+        "total_native": 3247,
+        "depth": 1331
+      }
+    },
+    {
+      "name": "nwq__qec_9qubit_34q",
+      "source": "114new",
+      "suite": "pub_scout8",
+      "family": "nwq",
+      "qubits": 34,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 34,
+        "t_count": 0,
+        "two_qubit_basic": 64,
+        "two_qubit_native": 64,
+        "total_basic": 106,
+        "total_native": 106,
+        "depth": 16
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 30.29787540435791,
+        "stage2_ms": 1638.292245566845,
+        "elapsed_ms": 1668.5901209712029,
+        "qubits": 34,
+        "t_count": 0,
+        "two_qubit_basic": 64,
+        "two_qubit_native": 64,
+        "total_basic": 150,
+        "total_native": 150,
+        "depth": 18
+      }
+    },
+    {
+      "name": "qbl__multiplier_n350",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 350,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 350,
+        "t_count": 170030,
+        "two_qubit_basic": 165200,
+        "two_qubit_native": 165200,
+        "total_basic": 383844,
+        "total_native": 383844,
+        "depth": 150945
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240265.15775546432,
+        "error": "TIMEOUT (240s)"
+      }
+    },
+    {
+      "name": "qbl__multiplier_n75",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 75,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 75,
+        "t_count": 7560,
+        "two_qubit_basic": 7350,
+        "two_qubit_native": 7350,
+        "total_basic": 17077,
+        "total_native": 17077,
+        "depth": 6771
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240039.45100679994,
+        "error": "TIMEOUT (240s)"
+      }
+    },
+    {
+      "name": "atq__unary_iteration_n5",
+      "source": "114new",
+      "suite": "pub_scout2",
+      "family": "atq",
+      "qubits": 42,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 42,
+        "t_count": 434,
+        "two_qubit_basic": 387,
+        "two_qubit_native": 387,
+        "total_basic": 943,
+        "total_native": 943,
+        "depth": 636
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 2732.428401708603,
+        "stage2_ms": 4002.4318136274815,
+        "elapsed_ms": 6734.860215336084,
+        "qubits": 42,
+        "t_count": 204,
+        "two_qubit_basic": 245,
+        "two_qubit_native": 245,
+        "total_basic": 578,
+        "total_native": 578,
+        "depth": 435
+      }
+    },
+    {
+      "name": "pyzx__cycle17_3-corrected",
+      "source": "114new",
+      "suite": "pub_scout2",
+      "family": "pyzx",
+      "qubits": 35,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 35,
+        "t_count": 4739,
+        "two_qubit_basic": 4065,
+        "two_qubit_native": 4065,
+        "total_basic": 10158,
+        "total_native": 10158,
+        "depth": 6145
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 102503.96810472012,
+        "stage2_ms": 49345.84175795317,
+        "elapsed_ms": 151849.80986267328,
+        "qubits": 35,
+        "t_count": 551,
+        "two_qubit_basic": 1512,
+        "two_qubit_native": 1512,
+        "total_basic": 4628,
+        "total_native": 4628,
+        "depth": 1762
+      }
+    },
+    {
+      "name": "autoq__grover_40q",
+      "source": "114new",
+      "suite": "pub_scout8",
+      "family": "autoq",
+      "qubits": 40,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 40,
+        "t_count": 416472,
+        "two_qubit_basic": 358584,
+        "two_qubit_native": 358584,
+        "total_basic": 974471,
+        "total_native": 974471,
+        "depth": 599785
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240325.0320442021,
+        "error": "TIMEOUT (240s)"
+      }
+    },
+    {
+      "name": "veriq__grover_99q",
+      "source": "114new",
+      "suite": "pub_scout8",
+      "family": "veriq",
+      "qubits": 99,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 99,
+        "t_count": 1344,
+        "two_qubit_basic": 1152,
+        "two_qubit_native": 1152,
+        "total_basic": 3134,
+        "total_native": 3134,
+        "depth": 1925
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 6643.07327568531,
+        "stage2_ms": 13323.616843670607,
+        "elapsed_ms": 19966.690119355917,
+        "qubits": 99,
+        "t_count": 680,
+        "two_qubit_basic": 869,
+        "two_qubit_native": 867,
+        "total_basic": 2867,
+        "total_native": 2865,
+        "depth": 1840
+      }
+    },
+    {
+      "name": "qbl__square_root_n60",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 60,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 60,
+        "t_count": 427994,
+        "two_qubit_basic": 415123,
+        "two_qubit_native": 415123,
+        "total_basic": 1061939,
+        "total_native": 1061939,
+        "depth": 562346
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240283.73734652996,
+        "error": "TIMEOUT (240s)"
+      }
+    },
+    {
+      "name": "autoq__oegrover_199q",
+      "source": "114new",
+      "suite": "pub_scout8",
+      "family": "autoq",
+      "qubits": 199,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 199,
+        "t_count": 2744,
+        "two_qubit_basic": 2354,
+        "two_qubit_native": 2354,
+        "total_basic": 6383,
+        "total_native": 6383,
+        "depth": 3539
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 17935.22596731782,
+        "stage2_ms": 29664.128094911575,
+        "elapsed_ms": 47599.354062229395,
+        "qubits": 199,
+        "t_count": 1372,
+        "two_qubit_basic": 1768,
+        "two_qubit_native": 1766,
+        "total_basic": 5951,
+        "total_native": 5949,
+        "depth": 3634
+      }
+    },
+    {
+      "name": "autoq__mctoffoli_2000q",
+      "source": "114new",
+      "suite": "pub_scout8",
+      "family": "autoq",
+      "qubits": 2000,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 2000,
+        "t_count": 13986,
+        "two_qubit_basic": 11989,
+        "two_qubit_native": 11989,
+        "total_basic": 29971,
+        "total_native": 29971,
+        "depth": 17986
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240125.8144453168,
+        "error": "TIMEOUT (240s)"
+      }
+    },
+    {
+      "name": "qbl__adder_n118",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 118,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 118,
+        "t_count": 728,
+        "two_qubit_basic": 845,
+        "two_qubit_native": 845,
+        "total_basic": 1834,
+        "total_native": 1834,
+        "depth": 639
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 2526.590295135975,
+        "stage2_ms": 8163.141433149576,
+        "elapsed_ms": 10689.731728285551,
+        "qubits": 118,
+        "t_count": 416,
+        "two_qubit_basic": 637,
+        "two_qubit_native": 637,
+        "total_basic": 1987,
+        "total_native": 1987,
+        "depth": 788
+      }
+    },
+    {
+      "name": "qbl__adder_n64",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 64,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 64,
+        "t_count": 392,
+        "two_qubit_basic": 455,
+        "two_qubit_native": 455,
+        "total_basic": 988,
+        "total_native": 988,
+        "depth": 369
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 925.3248311579227,
+        "stage2_ms": 4444.3808272480965,
+        "elapsed_ms": 5369.705658406019,
+        "qubits": 64,
+        "t_count": 224,
+        "two_qubit_basic": 343,
+        "two_qubit_native": 343,
+        "total_basic": 1073,
+        "total_native": 1073,
+        "depth": 452
+      }
+    },
+    {
+      "name": "nwq__square_root_45q",
+      "source": "114new",
+      "suite": "pub_scout8",
+      "family": "nwq",
+      "qubits": 45,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 45,
+        "t_count": 55860,
+        "two_qubit_basic": 54151,
+        "two_qubit_native": 54151,
+        "total_basic": 138794,
+        "total_native": 138794,
+        "depth": 73815
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240232.32416063547,
+        "error": "TIMEOUT (240s)"
+      }
+    },
+    {
+      "name": "guoq__TFIM_step_100_32",
+      "source": "114new",
+      "suite": "pub_scout6",
+      "family": "guoq",
+      "qubits": 32,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 32,
+        "t_count": 2466,
+        "two_qubit_basic": 992,
+        "two_qubit_native": 992,
+        "total_basic": 25792,
+        "total_native": 25792,
+        "depth": 992
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 125035.90286150575,
+        "stage2_ms": 18171.892646700144,
+        "elapsed_ms": 143207.7955082059,
+        "qubits": 32,
+        "t_count": 1494,
+        "two_qubit_basic": 992,
+        "two_qubit_native": 992,
+        "total_basic": 4469,
+        "total_native": 4469,
+        "depth": 193
+      }
+    },
+    {
+      "name": "atq__basis_change_p6_o3",
+      "source": "114new",
+      "suite": "pub_scout6",
+      "family": "atq",
+      "qubits": 31,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 31,
+        "t_count": 224,
+        "two_qubit_basic": 344,
+        "two_qubit_native": 344,
+        "total_basic": 692,
+        "total_native": 692,
+        "depth": 442
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 1428.9733916521072,
+        "stage2_ms": 5022.267643362284,
+        "elapsed_ms": 6451.241035014391,
+        "qubits": 31,
+        "t_count": 100,
+        "two_qubit_basic": 279,
+        "two_qubit_native": 279,
+        "total_basic": 619,
+        "total_native": 619,
+        "depth": 466
+      }
+    },
+    {
+      "name": "atq__basis_change_p4_o5",
+      "source": "114new",
+      "suite": "pub_scout6",
+      "family": "atq",
+      "qubits": 31,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 31,
+        "t_count": 224,
+        "two_qubit_basic": 368,
+        "two_qubit_native": 368,
+        "total_basic": 776,
+        "total_native": 776,
+        "depth": 492
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 1923.6910343170166,
+        "stage2_ms": 5009.785734117031,
+        "elapsed_ms": 6933.476768434048,
+        "qubits": 31,
+        "t_count": 92,
+        "two_qubit_basic": 284,
+        "two_qubit_native": 284,
+        "total_basic": 644,
+        "total_native": 644,
+        "depth": 513
+      }
+    },
+    {
+      "name": "ftodd__adder_4096",
+      "source": "114new",
+      "suite": "pub_scout6",
+      "family": "ftodd",
+      "qubits": 8192,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 8192,
+        "t_count": 57330,
+        "two_qubit_basic": 69614,
+        "two_qubit_native": 69614,
+        "total_basic": 143324,
+        "total_native": 143324,
+        "depth": 94185
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240214.54148367047,
+        "error": "TIMEOUT (240s)"
+      }
+    },
+    {
+      "name": "voqc__QFT2048",
+      "source": "114new",
+      "suite": "pub_scout5",
+      "family": "voqc",
+      "qubits": 2048,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 2048,
+        "t_count": 73494,
+        "two_qubit_basic": 48996,
+        "two_qubit_native": 48996,
+        "total_basic": 124538,
+        "total_native": 124538,
+        "depth": 16374
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240226.99866443872,
+        "error": "TIMEOUT (240s)"
+      }
+    },
+    {
+      "name": "voqc__QFT1024",
+      "source": "114new",
+      "suite": "pub_scout5",
+      "family": "voqc",
+      "qubits": 1024,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 1024,
+        "t_count": 36630,
+        "two_qubit_basic": 24420,
+        "two_qubit_native": 24420,
+        "total_basic": 62074,
+        "total_native": 62074,
+        "depth": 8182
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240190.57293981314,
+        "error": "TIMEOUT (240s)"
+      }
+    },
+    {
+      "name": "atq__basis_change_p5_o4",
+      "source": "114new",
+      "suite": "pub_scout6",
+      "family": "atq",
+      "qubits": 32,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 32,
+        "t_count": 252,
+        "two_qubit_basic": 396,
+        "two_qubit_native": 396,
+        "total_basic": 810,
+        "total_native": 810,
+        "depth": 516
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 2191.3029178977013,
+        "stage2_ms": 5502.488177269697,
+        "elapsed_ms": 7693.791095167398,
+        "qubits": 32,
+        "t_count": 108,
+        "two_qubit_basic": 316,
+        "two_qubit_native": 316,
+        "total_basic": 700,
+        "total_native": 700,
+        "depth": 542
+      }
+    },
+    {
+      "name": "queso__qaoa_n30_p4",
+      "source": "114new",
+      "suite": "pub_scout6",
+      "family": "queso",
+      "qubits": 30,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 30,
+        "t_count": 300,
+        "two_qubit_basic": 360,
+        "two_qubit_native": 360,
+        "total_basic": 1650,
+        "total_native": 1650,
+        "depth": 115
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 1533.115528523922,
+        "stage2_ms": 4824.2590464651585,
+        "elapsed_ms": 6357.37457498908,
+        "qubits": 30,
+        "t_count": 300,
+        "two_qubit_basic": 360,
+        "two_qubit_native": 360,
+        "total_basic": 750,
+        "total_native": 750,
+        "depth": 89
+      }
+    },
+    {
+      "name": "atq__basis_change_p7_o3",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "atq",
+      "qubits": 36,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 36,
+        "t_count": 280,
+        "two_qubit_basic": 424,
+        "two_qubit_native": 424,
+        "total_basic": 844,
+        "total_native": 844,
+        "depth": 540
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 2377.9181838035583,
+        "stage2_ms": 6138.049319386482,
+        "elapsed_ms": 8515.96750319004,
+        "qubits": 36,
+        "t_count": 126,
+        "two_qubit_basic": 346,
+        "two_qubit_native": 346,
+        "total_basic": 794,
+        "total_native": 794,
+        "depth": 596
+      }
+    },
+    {
+      "name": "autoq__bvsym_1000q",
+      "source": "114new",
+      "suite": "pub_scout8",
+      "family": "autoq",
+      "qubits": 1000,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 1000,
+        "t_count": 0,
+        "two_qubit_basic": 500,
+        "two_qubit_native": 500,
+        "total_basic": 2501,
+        "total_native": 2501,
+        "depth": 503
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 4145.4624980688095,
+        "stage2_ms": 30012.503273785114,
+        "elapsed_ms": 34157.965771853924,
+        "qubits": 1000,
+        "t_count": 0,
+        "two_qubit_basic": 500,
+        "two_qubit_native": 500,
+        "total_basic": 2506,
+        "total_native": 2506,
+        "depth": 506
+      }
+    },
+    {
+      "name": "hlopt__max3sat_uf100_70q",
+      "source": "114new",
+      "suite": "pub_hamlib_opt",
+      "family": "hlopt",
+      "qubits": 70,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 70,
+        "t_count": 688,
+        "two_qubit_basic": 1558,
+        "two_qubit_native": 1558,
+        "total_basic": 2246,
+        "total_native": 2246,
+        "depth": 900
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 102288.25330361724,
+        "stage2_ms": 17293.7727086246,
+        "elapsed_ms": 119582.02601224184,
+        "qubits": 70,
+        "t_count": 688,
+        "two_qubit_basic": 1268,
+        "two_qubit_native": 1268,
+        "total_basic": 2246,
+        "total_native": 2246,
+        "depth": 900
+      }
+    },
+    {
+      "name": "bp__dtc_100_cz",
+      "source": "114new",
+      "suite": "pub_scout5",
+      "family": "bp",
+      "qubits": 100,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 100,
+        "t_count": 34751,
+        "two_qubit_basic": 19800,
+        "two_qubit_native": 19800,
+        "total_basic": 118306,
+        "total_native": 118306,
+        "depth": 1503
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240211.73306927085,
+        "error": "TIMEOUT (240s)"
+      }
+    },
+    {
+      "name": "nam__gf2_163_mult",
+      "source": "114new",
+      "suite": "pub_scout2",
+      "family": "nam",
+      "qubits": 489,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 489,
+        "t_count": 185983,
+        "two_qubit_basic": 159900,
+        "two_qubit_native": 159900,
+        "total_basic": 399021,
+        "total_native": 399021,
+        "depth": 6170
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240243.11405792832,
+        "error": "TIMEOUT (240s)"
+      }
+    },
+    {
+      "name": "voqc__QFTAdd512",
+      "source": "114new",
+      "suite": "pub_scout5",
+      "family": "voqc",
+      "qubits": 1024,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 1024,
+        "t_count": 54594,
+        "two_qubit_basic": 37420,
+        "two_qubit_native": 37420,
+        "total_basic": 94574,
+        "total_native": 94574,
+        "depth": 8227
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240210.48790961504,
+        "error": "TIMEOUT (240s)"
+      }
+    },
+    {
+      "name": "voqc__QFTAdd1024",
+      "source": "114new",
+      "suite": "pub_scout5",
+      "family": "voqc",
+      "qubits": 2048,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 2048,
+        "t_count": 109890,
+        "two_qubit_basic": 75308,
+        "two_qubit_native": 75308,
+        "total_basic": 190318,
+        "total_native": 190318,
+        "depth": 16419
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240221.1471311748,
+        "error": "TIMEOUT (240s)"
+      }
+    },
+    {
+      "name": "voqc__QFTAdd2048",
+      "source": "114new",
+      "suite": "pub_scout5",
+      "family": "voqc",
+      "qubits": 4096,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 4096,
+        "t_count": 220482,
+        "two_qubit_basic": 151084,
+        "two_qubit_native": 151084,
+        "total_basic": 381806,
+        "total_native": 381806,
+        "depth": 32803
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240248.15883114934,
+        "error": "TIMEOUT (240s)"
+      }
+    },
+    {
+      "name": "guoq__qaoa_n30_p4_namrz",
+      "source": "114new",
+      "suite": "pub_scout8",
+      "family": "guoq",
+      "qubits": 30,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 30,
+        "t_count": 300,
+        "two_qubit_basic": 360,
+        "two_qubit_native": 360,
+        "total_basic": 2730,
+        "total_native": 2730,
+        "depth": 151
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 2421.477612107992,
+        "stage2_ms": 4659.374922513962,
+        "elapsed_ms": 7080.852534621954,
+        "qubits": 30,
+        "t_count": 300,
+        "two_qubit_basic": 360,
+        "two_qubit_native": 360,
+        "total_basic": 750,
+        "total_native": 750,
+        "depth": 89
+      }
+    },
+    {
+      "name": "qbl__swap_test_n41",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 41,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 41,
+        "t_count": 180,
+        "two_qubit_basic": 160,
+        "two_qubit_native": 160,
+        "total_basic": 382,
+        "total_native": 382,
+        "depth": 166
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 679.3236248195171,
+        "stage2_ms": 1561.5716390311718,
+        "elapsed_ms": 2240.895263850689,
+        "qubits": 41,
+        "t_count": 160,
+        "two_qubit_basic": 140,
+        "two_qubit_native": 140,
+        "total_basic": 404,
+        "total_native": 404,
+        "depth": 167
+      }
+    },
+    {
+      "name": "qbl__swap_test_n83",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 83,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 83,
+        "t_count": 369,
+        "two_qubit_basic": 328,
+        "two_qubit_native": 328,
+        "total_basic": 781,
+        "total_native": 781,
+        "depth": 334
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 1113.1257228553295,
+        "stage2_ms": 3279.8065580427647,
+        "elapsed_ms": 4392.932280898094,
+        "qubits": 83,
+        "t_count": 329,
+        "two_qubit_basic": 287,
+        "two_qubit_native": 287,
+        "total_basic": 825,
+        "total_native": 825,
+        "depth": 335
+      }
+    },
+    {
+      "name": "qbl__swap_test_n115",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 115,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 115,
+        "t_count": 513,
+        "two_qubit_basic": 456,
+        "two_qubit_native": 456,
+        "total_basic": 1085,
+        "total_native": 1085,
+        "depth": 462
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 2078.3755369484425,
+        "stage2_ms": 5071.887660771608,
+        "elapsed_ms": 7150.263197720051,
+        "qubits": 115,
+        "t_count": 457,
+        "two_qubit_basic": 399,
+        "two_qubit_native": 399,
+        "total_basic": 1145,
+        "total_native": 1145,
+        "depth": 463
+      }
+    },
+    {
+      "name": "nam__gf2_131_mult",
+      "source": "114new",
+      "suite": "pub_scout2",
+      "family": "nam",
+      "qubits": 393,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 393,
+        "t_count": 120127,
+        "two_qubit_basic": 103616,
+        "two_qubit_native": 103616,
+        "total_basic": 258065,
+        "total_native": 258065,
+        "depth": 4954
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240241.16734787822,
+        "error": "TIMEOUT (240s)"
+      }
+    },
+    {
+      "name": "qbl__dnn_n51",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 51,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 51,
+        "t_count": 419,
+        "two_qubit_basic": 392,
+        "two_qubit_native": 392,
+        "total_basic": 1107,
+        "total_native": 1107,
+        "depth": 235
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 923.710286617279,
+        "stage2_ms": 3597.677018493414,
+        "elapsed_ms": 4521.387305110693,
+        "qubits": 51,
+        "t_count": 449,
+        "two_qubit_basic": 271,
+        "two_qubit_native": 271,
+        "total_basic": 1055,
+        "total_native": 1055,
+        "depth": 227
+      }
+    },
+    {
+      "name": "qbl__dnn_n33",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 33,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 33,
+        "t_count": 266,
+        "two_qubit_basic": 248,
+        "two_qubit_native": 248,
+        "total_basic": 702,
+        "total_native": 702,
+        "depth": 163
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 606.1200797557831,
+        "stage2_ms": 2372.4638000130653,
+        "elapsed_ms": 2978.5838797688484,
+        "qubits": 33,
+        "t_count": 274,
+        "two_qubit_basic": 172,
+        "two_qubit_native": 172,
+        "total_basic": 669,
+        "total_native": 669,
+        "depth": 158
+      }
+    },
+    {
+      "name": "hlopt__color3_bin_72q",
+      "source": "114new",
+      "suite": "pub_hamlib_opt",
+      "family": "hlopt",
+      "qubits": 72,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 72,
+        "t_count": 675,
+        "two_qubit_basic": 1962,
+        "two_qubit_native": 1962,
+        "total_basic": 2637,
+        "total_native": 2637,
+        "depth": 1094
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 20777.966920286417,
+        "stage2_ms": 16426.241032779217,
+        "elapsed_ms": 37204.207953065634,
+        "qubits": 72,
+        "t_count": 678,
+        "two_qubit_basic": 1329,
+        "two_qubit_native": 1329,
+        "total_basic": 2650,
+        "total_native": 2650,
+        "depth": 1095
+      }
+    },
+    {
+      "name": "qbl__qugan_n71",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 71,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 71,
+        "t_count": 519,
+        "two_qubit_basic": 552,
+        "two_qubit_native": 552,
+        "total_basic": 1691,
+        "total_native": 1691,
+        "depth": 397
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 1654.8293642699718,
+        "stage2_ms": 5219.96084228158,
+        "elapsed_ms": 6874.790206551552,
+        "qubits": 71,
+        "t_count": 487,
+        "two_qubit_basic": 381,
+        "two_qubit_native": 381,
+        "total_basic": 1314,
+        "total_native": 1314,
+        "depth": 295
+      }
+    },
+    {
+      "name": "qbl__qugan_n111",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 111,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 111,
+        "t_count": 819,
+        "two_qubit_basic": 872,
+        "two_qubit_native": 872,
+        "total_basic": 2671,
+        "total_native": 2671,
+        "depth": 617
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 4535.503719002008,
+        "stage2_ms": 8874.418023973703,
+        "elapsed_ms": 13409.921742975712,
+        "qubits": 111,
+        "t_count": 770,
+        "two_qubit_basic": 601,
+        "two_qubit_native": 601,
+        "total_basic": 2073,
+        "total_native": 2073,
+        "depth": 455
+      }
+    },
+    {
+      "name": "autoq__mobv_1999q",
+      "source": "114new",
+      "suite": "pub_scout8",
+      "family": "autoq",
+      "qubits": 1999,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 1999,
+        "t_count": 6993,
+        "two_qubit_basic": 5994,
+        "two_qubit_native": 5994,
+        "total_basic": 16986,
+        "total_native": 16986,
+        "depth": 9994
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240127.28859856725,
+        "error": "TIMEOUT (240s)"
+      }
+    },
+    {
+      "name": "qbl__qugan_n39",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 39,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 39,
+        "t_count": 279,
+        "two_qubit_basic": 296,
+        "two_qubit_native": 296,
+        "total_basic": 907,
+        "total_native": 907,
+        "depth": 221
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 587.7251736819744,
+        "stage2_ms": 2774.9012857675552,
+        "elapsed_ms": 3362.6264594495296,
+        "qubits": 39,
+        "t_count": 262,
+        "two_qubit_basic": 205,
+        "two_qubit_native": 205,
+        "total_basic": 707,
+        "total_native": 707,
+        "depth": 167
+      }
+    },
+    {
+      "name": "qbl__qugan_n395",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 395,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 395,
+        "t_count": 2949,
+        "two_qubit_basic": 3144,
+        "two_qubit_native": 3144,
+        "total_basic": 9629,
+        "total_native": 9629,
+        "depth": 2179
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 63394.98318731785,
+        "stage2_ms": 103653.16281840205,
+        "elapsed_ms": 167048.1460057199,
+        "qubits": 395,
+        "t_count": 2764,
+        "two_qubit_basic": 2163,
+        "two_qubit_native": 2163,
+        "total_basic": 7447,
+        "total_native": 7447,
+        "depth": 1590
+      }
+    },
+    {
+      "name": "qbl__qft_n29",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 29,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 29,
+        "t_count": 1083,
+        "two_qubit_basic": 812,
+        "two_qubit_native": 812,
+        "total_basic": 2059,
+        "total_native": 2059,
+        "depth": 221
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 6220.877256244421,
+        "stage2_ms": 8809.921771287918,
+        "elapsed_ms": 15030.79902753234,
+        "qubits": 29,
+        "t_count": 313,
+        "two_qubit_basic": 722,
+        "two_qubit_native": 722,
+        "total_basic": 1198,
+        "total_native": 1198,
+        "depth": 181
+      }
+    },
+    {
+      "name": "chem__uccsd_35q",
+      "source": "114new",
+      "suite": "pub_chem_physics",
+      "family": "chem",
+      "qubits": 35,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 35,
+        "t_count": 9680,
+        "two_qubit_basic": 301072,
+        "two_qubit_native": 301072,
+        "total_basic": 697952,
+        "total_native": 697952,
+        "depth": 387642
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240306.201800704,
+        "error": "TIMEOUT (240s)"
+      }
+    },
+    {
+      "name": "qbl__knn_n67",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 67,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 67,
+        "t_count": 297,
+        "two_qubit_basic": 264,
+        "two_qubit_native": 264,
+        "total_basic": 761,
+        "total_native": 761,
+        "depth": 272
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 396.63050696253777,
+        "stage2_ms": 2557.6219148933887,
+        "elapsed_ms": 2954.2524218559265,
+        "qubits": 67,
+        "t_count": 265,
+        "two_qubit_basic": 231,
+        "two_qubit_native": 231,
+        "total_basic": 731,
+        "total_native": 731,
+        "depth": 272
+      }
+    },
+    {
+      "name": "qbl__ising_n98",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 98,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 98,
+        "t_count": 388,
+        "two_qubit_basic": 194,
+        "two_qubit_native": 194,
+        "total_basic": 1072,
+        "total_native": 1072,
+        "depth": 15
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 315.0884844362736,
+        "stage2_ms": 2597.064543515444,
+        "elapsed_ms": 2912.1530279517174,
+        "qubits": 98,
+        "t_count": 195,
+        "two_qubit_basic": 194,
+        "two_qubit_native": 194,
+        "total_basic": 585,
+        "total_native": 585,
+        "depth": 9
+      }
+    },
+    {
+      "name": "qbl__ising_n66",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 66,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 66,
+        "t_count": 260,
+        "two_qubit_basic": 130,
+        "two_qubit_native": 130,
+        "total_basic": 720,
+        "total_native": 720,
+        "depth": 15
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 156.7213013768196,
+        "stage2_ms": 1612.8223575651646,
+        "elapsed_ms": 1769.5436589419842,
+        "qubits": 66,
+        "t_count": 131,
+        "two_qubit_basic": 130,
+        "two_qubit_native": 130,
+        "total_basic": 393,
+        "total_native": 393,
+        "depth": 9
+      }
+    },
+    {
+      "name": "qbl__ising_n42",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 42,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 42,
+        "t_count": 164,
+        "two_qubit_basic": 82,
+        "two_qubit_native": 82,
+        "total_basic": 456,
+        "total_native": 456,
+        "depth": 15
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 76.46546140313148,
+        "stage2_ms": 998.9117234945297,
+        "elapsed_ms": 1075.3771848976612,
+        "qubits": 42,
+        "t_count": 83,
+        "two_qubit_basic": 82,
+        "two_qubit_native": 82,
+        "total_basic": 249,
+        "total_native": 249,
+        "depth": 9
+      }
+    },
+    {
+      "name": "qbl__ising_n34",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 34,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 34,
+        "t_count": 132,
+        "two_qubit_basic": 66,
+        "two_qubit_native": 66,
+        "total_basic": 368,
+        "total_native": 368,
+        "depth": 15
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 60.1942203938961,
+        "stage2_ms": 808.3292059600353,
+        "elapsed_ms": 868.5234263539314,
+        "qubits": 34,
+        "t_count": 67,
+        "two_qubit_basic": 66,
+        "two_qubit_native": 66,
+        "total_basic": 201,
+        "total_native": 201,
+        "depth": 9
+      }
+    },
+    {
+      "name": "qbl__knn_n31",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 31,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 31,
+        "t_count": 135,
+        "two_qubit_basic": 120,
+        "two_qubit_native": 120,
+        "total_basic": 347,
+        "total_native": 347,
+        "depth": 128
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 117.18960478901863,
+        "stage2_ms": 1074.849858880043,
+        "elapsed_ms": 1192.0394636690617,
+        "qubits": 31,
+        "t_count": 121,
+        "two_qubit_basic": 105,
+        "two_qubit_native": 105,
+        "total_basic": 335,
+        "total_native": 335,
+        "depth": 128
+      }
+    },
+    {
+      "name": "hlopt__max3sat_flat100_90q",
+      "source": "114new",
+      "suite": "pub_hamlib_opt",
+      "family": "hlopt",
+      "qubits": 90,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 90,
+        "t_count": 223,
+        "two_qubit_basic": 282,
+        "two_qubit_native": 282,
+        "total_basic": 505,
+        "total_native": 505,
+        "depth": 46
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 295.19256576895714,
+        "stage2_ms": 2890.343587845564,
+        "elapsed_ms": 3185.536153614521,
+        "qubits": 90,
+        "t_count": 223,
+        "two_qubit_basic": 268,
+        "two_qubit_native": 268,
+        "total_basic": 505,
+        "total_native": 505,
+        "depth": 46
+      }
+    },
+    {
+      "name": "mqt__qftentangled_42q",
+      "source": "114new",
+      "suite": "pub_scout5",
+      "family": "mqt",
+      "qubits": 42,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 42,
+        "t_count": 1890,
+        "two_qubit_basic": 1826,
+        "two_qubit_native": 1826,
+        "total_basic": 4452,
+        "total_native": 4452,
+        "depth": 332
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 14712.156593799591,
+        "stage2_ms": 17161.716651171446,
+        "elapsed_ms": 31873.873244971037,
+        "qubits": 42,
+        "t_count": 482,
+        "two_qubit_basic": 1364,
+        "two_qubit_native": 1322,
+        "total_basic": 2160,
+        "total_native": 2118,
+        "depth": 265
+      }
+    },
+    {
+      "name": "qbl__qft_n63",
+      "source": "114new",
+      "suite": "pub_qasmbench_clean",
+      "family": "qbl",
+      "qubits": 63,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 63,
+        "t_count": 3021,
+        "two_qubit_basic": 3906,
+        "two_qubit_native": 3906,
+        "total_basic": 9828,
+        "total_native": 9828,
+        "depth": 493
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 68343.13966333866,
+        "stage2_ms": 28436.87529116869,
+        "elapsed_ms": 96780.01495450735,
+        "qubits": 63,
+        "t_count": 755,
+        "two_qubit_basic": 2014,
+        "two_qubit_native": 2014,
+        "total_basic": 3272,
+        "total_native": 3272,
+        "depth": 410
+      }
+    },
+    {
+      "name": "mqt__qpeinexact_42q",
+      "source": "114new",
+      "suite": "pub_scout5",
+      "family": "mqt",
+      "qubits": 42,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 42,
+        "t_count": 1953,
+        "two_qubit_basic": 1782,
+        "two_qubit_native": 1782,
+        "total_basic": 4448,
+        "total_native": 4448,
+        "depth": 486
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 20338.995028287172,
+        "stage2_ms": 16163.662813603878,
+        "elapsed_ms": 36502.65784189105,
+        "qubits": 42,
+        "t_count": 539,
+        "two_qubit_basic": 1362,
+        "two_qubit_native": 1322,
+        "total_basic": 2133,
+        "total_native": 2093,
+        "depth": 385
+      }
+    },
+    {
+      "name": "quartz__qpeexact_42q",
+      "source": "114new",
+      "suite": "pub_chem_physics",
+      "family": "quartz",
+      "qubits": 42,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 42,
+        "t_count": 1950,
+        "two_qubit_basic": 1782,
+        "two_qubit_native": 1782,
+        "total_basic": 4448,
+        "total_native": 4448,
+        "depth": 486
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 18939.77415189147,
+        "stage2_ms": 16358.551807701588,
+        "elapsed_ms": 35298.32595959306,
+        "qubits": 42,
+        "t_count": 535,
+        "two_qubit_basic": 1361,
+        "two_qubit_native": 1321,
+        "total_basic": 2124,
+        "total_native": 2084,
+        "depth": 379
+      }
+    },
+    {
+      "name": "hlopt__vib_cyclo_64q",
+      "source": "114new",
+      "suite": "pub_hamlib_opt",
+      "family": "hlopt",
+      "qubits": 64,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 64,
+        "t_count": 120,
+        "two_qubit_basic": 240,
+        "two_qubit_native": 240,
+        "total_basic": 2760,
+        "total_native": 2760,
+        "depth": 390
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 1022.5532725453377,
+        "stage2_ms": 2827.665664255619,
+        "elapsed_ms": 3850.2189368009567,
+        "qubits": 64,
+        "t_count": 120,
+        "two_qubit_basic": 120,
+        "two_qubit_native": 120,
+        "total_basic": 636,
+        "total_native": 636,
+        "depth": 96
+      }
+    },
+    {
+      "name": "mqt54__qpeexact_54q",
+      "source": "114new",
+      "suite": "pub_scout8",
+      "family": "mqt54",
+      "qubits": 54,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 54,
+        "t_count": 2706,
+        "two_qubit_basic": 2940,
+        "two_qubit_native": 2940,
+        "total_basic": 7340,
+        "total_native": 7340,
+        "depth": 630
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 48252.13213637471,
+        "stage2_ms": 27773.574125021696,
+        "elapsed_ms": 76025.70626139641,
+        "qubits": 54,
+        "t_count": 715,
+        "two_qubit_basic": 1883,
+        "two_qubit_native": 1831,
+        "total_basic": 2898,
+        "total_native": 2846,
+        "depth": 493
+      }
+    },
+    {
+      "name": "bp__qft_100q",
+      "source": "114new",
+      "suite": "pub_scout5",
+      "family": "bp",
+      "qubits": 100,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 100,
+        "t_count": 5130,
+        "two_qubit_basic": 10050,
+        "two_qubit_native": 10050,
+        "total_basic": 25300,
+        "total_native": 25300,
+        "depth": 898
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240053.53314429522,
+        "error": "TIMEOUT (240s)"
+      }
+    },
+    {
+      "name": "mqt__ae_42q",
+      "source": "114new",
+      "suite": "pub_scout5",
+      "family": "mqt",
+      "qubits": 42,
+      "is_clifford_t": false,
+      "init": {
+        "qubits": 42,
+        "t_count": 1913,
+        "two_qubit_basic": 1722,
+        "two_qubit_native": 1722,
+        "total_basic": 4761,
+        "total_native": 4761,
+        "depth": 809
+      },
+      "result": {
+        "ok": true,
+        "timeout": false,
+        "stage1_ms": 21887.297086417675,
+        "stage2_ms": 17336.741141974926,
+        "elapsed_ms": 39224.0382283926,
+        "qubits": 42,
+        "t_count": 512,
+        "two_qubit_basic": 1302,
+        "two_qubit_native": 1302,
+        "total_basic": 2033,
+        "total_native": 2033,
+        "depth": 387
+      }
+    },
+    {
+      "name": "mqt__qwalk_33q",
+      "source": "114new",
+      "suite": "pub_scout5",
+      "family": "mqt",
+      "qubits": 33,
+      "is_clifford_t": true,
+      "init": {
+        "qubits": 33,
+        "t_count": 6432,
+        "two_qubit_basic": 4902,
+        "two_qubit_native": 4902,
+        "total_basic": 14517,
+        "total_native": 14517,
+        "depth": 11394
+      },
+      "result": {
+        "ok": false,
+        "timeout": true,
+        "elapsed_ms": 240065.94819575548,
+        "error": "TIMEOUT (240s)"
+      }
+    }
+  ]
+}

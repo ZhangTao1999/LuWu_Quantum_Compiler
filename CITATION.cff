@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+title: "LuWu: An Efficient, Universal and Scalable Quantum Circuit Optimizer"
+message: "If you use LuWu in your research, please cite the accompanying preprint."
+type: software
+version: "2.0.0"
+license: MIT
+repository-code: "https://github.com/ZhangTao1999/LuWu_Quantum_Compiler"
+authors:
+  - family-names: Zhang
+    given-names: Tao
+  - family-names: Chen
+    given-names: Linghui
+  - family-names: Zhai
+    given-names: Hui
+preferred-citation:
+  type: article
+  title: "An Efficient, Universal and Scalable Quantum Circuit Optimizer"
+  authors:
+    - family-names: Zhang
+      given-names: Tao
+    - family-names: Chen
+      given-names: Linghui
+    - family-names: Zhai
+      given-names: Hui
+  year: 2026
+  identifiers:
+    - type: other
+      value: "arXiv:2612.04231"
+      description: "arXiv preprint"
+  url: "https://arxiv.org/abs/2612.04231"
